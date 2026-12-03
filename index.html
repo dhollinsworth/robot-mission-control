@@ -87,11 +87,46 @@
     .section-title { margin: 38px 0 17px; }
     .map { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
     .mapbtn { min-height: 75px; text-align: left; border: 1px solid var(--line); background: white; border-radius: 14px; padding: 12px 15px; box-shadow: 0 3px 10px rgba(19,45,57,.07); color: var(--ink); }
-    .mapbtn:hover { border-color: #7aa4aa; transform: translateY(-1px); }
+    .mapbtn:hover { border-color: #7aa4aa; transform: translateY(-2px) scale(1.01); box-shadow: 0 8px 18px rgba(19,45,57,.12); }
+    .mapbtn.cleared { border-color: #83c9a6; background: linear-gradient(135deg,#fff,#effbf4); }
+    .mapbtn.next-up { outline: 2px solid #f1b943; outline-offset: 1px; }
     .mapbtn span { display: block; }
     .mapbtn .map-kicker { color: var(--teal); font-size: 12px; font-weight: 900; text-transform: uppercase; letter-spacing: .07em; }
     .mapbtn .map-title { font-size: 16px; font-weight: 850; }
     .mapbtn .map-stars { color: #d68a00; letter-spacing: .05em; font-size: 14px; font-weight: 900; }
+    .campaign-dock { margin: 0 0 36px; padding: 22px 24px; border: 0; color: #f1fbf8; background: radial-gradient(circle at 90% 8%,#347b7d 0,transparent 28%),linear-gradient(115deg,#102c35,#14515a); overflow: hidden; }
+    .campaign-top,.campaign-footer { display: flex; align-items: center; justify-content: space-between; gap: 18px; }
+    .campaign-dock .eyebrow { color: #9debd3; margin-bottom: 5px; }
+    .campaign-dock h4 { margin: 0 0 4px; font-size: 22px; color: #fff; }
+    .campaign-dock p { margin: 0; color: #c3d9d7; }
+    .campaign-counter { min-width: 86px; text-align: center; padding: 9px 14px; border: 1px solid #84cbb9; border-radius: 16px; background: #0c242b88; }
+    .campaign-counter strong { display: block; color: #ffd36b; font-size: 30px; line-height: 1; }
+    .campaign-counter span { color: #cde4df; font-size: 12px; font-weight: 800; }
+    .campaign-track { height: 13px; margin: 17px 0 12px; overflow: hidden; border: 1px solid #78a9a5; border-radius: 99px; background: #0a2229; }
+    .campaign-track span { display: block; width: 0; height: 100%; border-radius: inherit; background: linear-gradient(90deg,#38d39f,#f5d56f); box-shadow: 0 0 15px #62e7bd99; transition: width .7s cubic-bezier(.2,.8,.3,1); }
+    .campaign-footer { color: #c3d9d7; font-size: 14px; font-weight: 800; }
+    .campaign-footer .btn { flex-shrink: 0; }
+    .mission-win { position: fixed; z-index: 60; inset: 0; display: grid; place-items: center; padding: 20px; background: rgba(8,25,31,.76); backdrop-filter: blur(8px); }
+    .mission-win.hidden { display: none; }
+    .mission-win-card { position: relative; width: min(100%,520px); overflow: hidden; padding: 36px 30px 28px; border: 2px solid #8de6c8; border-radius: 26px; background: radial-gradient(circle at 50% 0,#eafff5 0,#fff 42%); box-shadow: 0 25px 90px #0008; text-align: center; animation: win-pop .38s cubic-bezier(.18,.9,.28,1.25); }
+    @keyframes win-pop { from { opacity: 0; transform: translateY(18px) scale(.88); } to { opacity: 1; transform: translateY(0) scale(1); } }
+    .win-close { position: absolute; top: 12px; right: 13px; width: 38px; height: 38px; border: 1px solid var(--line); border-radius: 50%; background: #fff; color: var(--ink); font-size: 23px; font-weight: 900; }
+    .win-icon { display: grid; place-items: center; width: 82px; height: 82px; margin: 2px auto 16px; border: 3px solid #f3c64d; border-radius: 50%; background: linear-gradient(145deg,#fff6cb,#ffd662); box-shadow: 0 8px 22px #eab83a66; font-size: 39px; }
+    .mission-win-card .eyebrow { color: var(--teal); margin-bottom: 6px; }
+    .mission-win-card h2 { margin-bottom: 9px; font-size: clamp(27px,5vw,38px); }
+    .mission-win-card p { color: var(--muted); }
+    .win-reward { display: flex; justify-content: center; flex-wrap: wrap; gap: 9px; margin: 16px 0 8px; }
+    .win-reward span { padding: 7px 12px; border: 1px solid #d7c065; border-radius: 999px; background: #fff8d8; color: #775509; font-size: 14px; font-weight: 900; }
+    .win-sparks { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+    .win-sparks span { position: absolute; top: -24px; color: var(--spark,#f39a37); font-size: 18px; animation: spark-drop 1.8s ease-in forwards; }
+    .win-sparks span:nth-child(1) { left: 7%; --spark:#31b98b; animation-delay: .05s; }
+    .win-sparks span:nth-child(2) { left: 18%; --spark:#f36c48; animation-delay: .22s; }
+    .win-sparks span:nth-child(3) { left: 31%; --spark:#e8b932; animation-delay: .1s; }
+    .win-sparks span:nth-child(4) { left: 68%; --spark:#31b98b; animation-delay: .3s; }
+    .win-sparks span:nth-child(5) { left: 81%; --spark:#f36c48; animation-delay: .16s; }
+    .win-sparks span:nth-child(6) { left: 93%; --spark:#e8b932; animation-delay: .26s; }
+    @keyframes spark-drop { to { transform: translateY(370px) rotate(240deg); opacity: 0; } }
+    body.modal-open { overflow: hidden; }
     .scene { position: relative; min-height: 342px; overflow: hidden; border-radius: 24px; border: 1px solid #b8cbd2; background: linear-gradient(180deg, #113b43 0%, #14505a 51%, #d4e2e3 51%, #e7eff0 100%); box-shadow: var(--shadow); }
     .scene .hud { position: absolute; z-index: 2; left: 16px; top: 16px; color: white; font-size: 12px; font-weight: 900; background: rgba(8,23,29,.82); border-radius: 13px; padding: 11px 14px; min-width: 170px; }
     .batteryline { height: 12px; margin-top: 6px; border-radius: 99px; background: #213942; overflow: hidden; }
@@ -203,6 +238,11 @@
       .range-row { grid-template-columns: 1fr auto; }
       .range-row input { grid-column: 1 / -1; grid-row: 2; width: 100%; }
       .range-row output { grid-column: 2; grid-row: 1; }
+      .campaign-dock { padding: 18px; }
+      .campaign-top { align-items: flex-start; }
+      .campaign-footer { align-items: flex-start; flex-direction: column; }
+      .campaign-footer .btn { width: 100%; }
+      .mission-win-card { padding: 34px 20px 22px; }
     }
     @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; } }
   </style>
@@ -219,6 +259,18 @@
     </div>
     <nav class="navrail" aria-label="Missions"><div class="navrail-inner" id="nav"></div></nav>
   </header>
+  <div class="mission-win hidden" id="missionWin" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="missionWinTitle" aria-describedby="missionWinText">
+    <div class="mission-win-card">
+      <div class="win-sparks" aria-hidden="true"><span>✦</span><span>✦</span><span>★</span><span>✦</span><span>★</span><span>✦</span></div>
+      <button class="win-close" id="missionWinClose" aria-label="Close mission reward">×</button>
+      <div class="win-icon" aria-hidden="true">🏆</div>
+      <p class="eyebrow">MISSION CLEARED</p>
+      <h2 id="missionWinTitle">Mission complete!</h2>
+      <p id="missionWinText">Three stars secured. The rover is one step closer to its target.</p>
+      <div class="win-reward"><span>★★★ Three stars</span><span>⚡ Rover power up</span></div>
+      <div class="button-row" style="justify-content:center;margin-top:20px"><button class="btn primary" id="missionWinContinue">Continue campaign</button><button class="btn subtle" id="missionWinReview">Replay mission</button></div>
+    </div>
+  </div>
   <main>
     <section class="view active" id="v-home">
       <div class="hero">
@@ -227,7 +279,7 @@
           <h2>A museum rover has lost its controller.</h2>
           <p class="lead">Can you get it to the target? Clear each mission to earn <strong>points</strong> and <strong>stars</strong>. Wrong answers never cost you points — every mistake comes with a clue so you can fix it and try again.</p>
           <div class="pilot-row"><label for="pilotName">Pilot name</label><input id="pilotName" type="text" maxlength="24" placeholder="Type your first name" autocomplete="given-name"></div>
-          <div class="button-row"><button class="btn primary" data-go="warmup">Start the mission</button><button class="btn" data-go="lab">Jump to the code lab</button></div>
+          <div class="button-row"><button class="btn primary" data-go="warmup" id="startCampaign">Launch first mission</button><button class="btn" data-go="lab">Jump to the code lab</button></div>
         </div>
         <div class="scene" aria-label="Museum rover waiting to reach the target">
           <div class="hud">BATTERY <span id="homeBattery">72</span>%<div class="batteryline"><span id="homeBatteryBar"></span></div></div>
@@ -236,6 +288,14 @@
           <div class="rover" id="homeRover"><div class="antenna"></div><div class="window"></div><div class="body"></div><div class="wheel w1"></div><div class="wheel w2"></div><div class="wheel w3"></div></div>
           <div class="track"><span>10</span><span>9</span><span>8</span><span>7</span><span>6</span><span class="mark">5 m</span><span>4</span><span>3</span><span>2</span><span>1</span><span>0</span></div>
         </div>
+      </div>
+      <div class="card campaign-dock">
+        <div class="campaign-top">
+          <div><p class="eyebrow">ROVER RECOVERY CAMPAIGN</p><h4 id="campaignHeadline">Systems offline. Earn stars to bring the rover online.</h4><p id="campaignMessage">Clear missions in order, collect the robot’s lost signal, and reach the museum target.</p></div>
+          <div class="campaign-counter"><strong id="campaignCleared">0</strong><span>of 11 cleared</span></div>
+        </div>
+        <div class="campaign-track" id="campaignProgress" role="progressbar" aria-label="Campaign missions cleared" aria-valuemin="0" aria-valuemax="11" aria-valuenow="0"><span id="campaignProgressFill"></span></div>
+        <div class="campaign-footer"><span id="campaignNext">Next up: Fizz or Buzz</span><button class="btn primary" data-go="warmup" id="continueCampaign">Launch first mission</button></div>
       </div>
       <h3 class="section-title">What will you be able to do?</h3>
       <div class="cards3">
@@ -260,7 +320,7 @@
       </div>
       <div class="grid2" style="margin-top:18px">
         <div class="card"><h4>Comparison cheat sheet</h4><div class="table-wrap"><table><tbody><tr><th>&lt;</th><td>less than (equal is not enough)</td></tr><tr><th>&lt;=</th><td>less than or equal to</td></tr><tr><th>&gt;</th><td>greater than</td></tr><tr><th>&gt;=</th><td>greater than or equal to</td></tr><tr><th>==</th><td>is equal to (two = signs)</td></tr><tr><th>!=</th><td>is not equal to</td></tr></tbody></table></div></div>
-        <div class="card"><h4>Memory trick</h4><p>The line under <span class="token">&lt;=</span> is like an “or equals” floor — it lets the edge value in.</p><div class="button-row"><button class="btn teal" data-go="words">Next mission</button></div></div>
+        <div class="card"><h4>Memory trick</h4><p>The line under <span class="token">&lt;=</span> is like an “or equals” floor — it lets the edge value in.</p><div class="button-row"><button class="btn teal" data-go="input">Next mission</button></div></div>
       </div>
     </section>
 
@@ -268,7 +328,7 @@
       <div class="mission-head"><div><p class="mission-label">Keywords · Mission vocabulary</p><h2>Learn the words, then match them</h2></div><span class="points-callout">7 key words</span></div>
       <div class="card"><p class="instruction">Tap a card to flip it. When you feel ready, play the matching game below.</p><div class="flip-grid" id="flipGrid"></div></div>
       <div class="card" style="margin-top:18px"><h4>Matching game</h4><p class="instruction">Tap a word, then tap its meaning.</p><div class="grid2"><div class="word-grid" id="matchWords"></div><div class="word-grid" id="matchMeanings"></div></div><div class="feedback" id="matchFeedback" role="status"></div></div>
-      <div class="button-row"><button class="btn teal" data-go="input">Next mission</button></div>
+      <div class="button-row"><button class="btn teal" data-go="trace">Next mission</button></div>
     </section>
 
     <section class="view" id="v-input">
@@ -295,7 +355,7 @@ print(battery + 1)</textarea>
         <div class="grid2"><label>Battery <input id="inBattery" type="number" value="19"></label><label>Distance <input id="inDistance" type="number" value="4"></label></div>
         <div class="button-row"><button class="btn teal" id="inRun">Run</button><button class="btn subtle" id="inHint">Hint</button></div><div class="output" id="inOutput"># output appears here</div><div class="feedback" id="inFeedback" role="status"></div>
       </div>
-      <div class="button-row"><button class="btn teal" data-go="trace">Next mission</button></div>
+      <div class="button-row"><button class="btn teal" data-go="words">Next mission</button></div>
     </section>
 
     <section class="view" id="v-trace">
@@ -442,8 +502,8 @@ else:
     const missions = [
       {id:"home",name:"Mission base",kicker:"Start here"},
       {id:"warmup",name:"Fizz or Buzz",kicker:"Starter"},
-      {id:"words",name:"Vocabulary",kicker:"Keywords"},
       {id:"input",name:"Input & int()",kicker:"I do"},
+      {id:"words",name:"Vocabulary",kicker:"Keywords"},
       {id:"trace",name:"Predict & trace",kicker:"We do"},
       {id:"complete",name:"Complete the code",kicker:"We do"},
       {id:"briefing",name:"Mission briefing",kicker:"We do"},
@@ -454,7 +514,7 @@ else:
       {id:"exit",name:"Exit ticket",kicker:"Check"},
       {id:"reflect",name:"Reflect",kicker:"Feedback"}
     ];
-    const missionIds = ["warmup","words","input","trace","complete","briefing","debug","lab","bonus","exam","exit"];
+    const missionIds = ["warmup","input","words","trace","complete","briefing","debug","lab","bonus","exam","exit"];
     const words = [
       ["integer","Integer","A whole number. int() converts input text to an integer."],
       ["variable","Variable","A name such as battery that stores a value."],
@@ -481,9 +541,14 @@ else:
     function loadProgress() {
       try {
         const raw = localStorage.getItem("robotMissionControlProgress");
-        return raw ? JSON.parse(raw) : {pilot:"",points:0,stars:{},events:{},matched:[],best:0};
+        const data = raw ? JSON.parse(raw) : {pilot:"",points:0,stars:{},events:{},matched:[],best:0};
+        data.stars = data.stars || {};
+        data.events = data.events || {};
+        data.matched = data.matched || [];
+        data.completed = data.completed || {};
+        return data;
       } catch (_) {
-        return {pilot:"",points:0,stars:{},events:{},matched:[],best:0};
+        return {pilot:"",points:0,stars:{},events:{},matched:[],completed:{},best:0};
       }
     }
     function persist() {
@@ -496,8 +561,17 @@ else:
       if (saved.events[event]) return;
       saved.events[event] = true;
       saved.points += points || 1;
-      if (star !== false) saved.stars[mission] = Math.min(3, (saved.stars[mission] || 0) + 1);
+      let justCompleted = false;
+      if (star !== false) {
+        const before = saved.stars[mission] || 0;
+        saved.stars[mission] = Math.min(3, before + 1);
+        if (before < 3 && saved.stars[mission] === 3 && !saved.completed[mission]) {
+          saved.completed[mission] = true;
+          justCompleted = true;
+        }
+      }
       persist();
+      if (justCompleted) showMissionClear(mission);
     }
     function renderStats() {
       const stars = Object.values(saved.stars).reduce((a,b)=>a+b,0);
@@ -508,6 +582,7 @@ else:
       document.getElementById("reportTitle").textContent = "Pilot · " + (saved.pilot || "Cadet");
       document.getElementById("reportStats").textContent = (saved.points || 0) + " points · " + stars + " of 33 stars · " + complete + " of 11 missions complete · Boundary Blaster best: " + (saved.best || 0);
       document.getElementById("blBest").textContent = saved.best || 0;
+      updateCampaign(stars,complete);
       renderMap();
     }
     function renderNav() {
@@ -525,14 +600,63 @@ else:
       const map = document.getElementById("homeMap");
       if (!map) return;
       map.innerHTML = "";
+      const next = nextMissionId();
       missions.filter(m=>missionIds.includes(m.id)).forEach(m => {
         const btn = document.createElement("button");
         const n = saved.stars[m.id] || 0;
-        btn.className = "mapbtn";
+        const number = missionIds.indexOf(m.id) + 1;
+        btn.className = "mapbtn" + (n >= 3 ? " cleared" : "") + (m.id === next ? " next-up" : "");
         btn.setAttribute("data-go",m.id);
-        btn.innerHTML = "<span class=\"map-kicker\">" + m.kicker + "</span><span class=\"map-title\">" + m.name + "</span><span class=\"map-stars\">" + "★".repeat(n) + "☆".repeat(3-n) + "</span>";
+        btn.setAttribute("aria-label","Mission " + number + ": " + m.name + ", " + n + " of 3 stars" + (n >= 3 ? ", cleared" : ""));
+        btn.innerHTML = "<span class=\"map-kicker\">MISSION " + String(number).padStart(2,"0") + " · " + m.kicker + "</span><span class=\"map-title\">" + m.name + "</span><span class=\"map-stars\">" + "★".repeat(n) + "☆".repeat(3-n) + (n >= 3 ? "  ✓" : "") + "</span>";
         map.appendChild(btn);
       });
+    }
+    function nextMissionId() {
+      return missionIds.find(id => (saved.stars[id] || 0) < 3) || "reflect";
+    }
+    function updateCampaign(stars,complete) {
+      const nextId = nextMissionId();
+      const next = missions.find(m => m.id === nextId);
+      const allClear = nextId === "reflect";
+      const percent = Math.round((complete / missionIds.length) * 100);
+      document.getElementById("campaignCleared").textContent = complete;
+      document.getElementById("campaignProgressFill").style.width = percent + "%";
+      document.getElementById("campaignProgress").setAttribute("aria-valuenow",complete);
+      document.getElementById("campaignHeadline").textContent = allClear ? "Rover recovered. The museum is open!" : complete === 0 ? "Systems offline. Earn stars to bring the rover online." : complete + " of 11 missions cleared — keep the signal moving.";
+      document.getElementById("campaignMessage").textContent = allClear ? "You rebuilt the controller, tested the boundaries and reached the target." : "Every correct answer adds progress. Mistakes cost nothing — retry, collect stars and keep going.";
+      document.getElementById("campaignNext").textContent = allClear ? "Campaign complete · view your report" : "Next up: " + next.name;
+      const label = allClear ? "View mission report" : complete === 0 ? "Launch: " + next.name : "Continue: " + next.name;
+      ["continueCampaign","startCampaign"].forEach(id => {
+        const button = document.getElementById(id);
+        button.textContent = label;
+        button.dataset.go = nextId;
+      });
+      const battery = Math.min(100,72 + Math.round((stars / 33) * 28));
+      document.getElementById("homeBattery").textContent = battery;
+      document.getElementById("homeBatteryBar").style.width = battery + "%";
+      document.getElementById("homeRover").style.left = (24 + (stars / 33) * 54) + "%";
+      document.getElementById("homeSceneState").textContent = allClear ? "TARGET REACHED" : stars ? "SIGNAL: " + stars + " / 33" : "AWAITING CODE";
+    }
+    function closeMissionWin() {
+      const modal = document.getElementById("missionWin");
+      modal.classList.add("hidden");
+      modal.setAttribute("aria-hidden","true");
+      document.body.classList.remove("modal-open");
+      const active = document.querySelector(".navbtn.active");
+      if (active) active.focus();
+    }
+    function showMissionClear(mission) {
+      const item = missions.find(m => m.id === mission);
+      const next = nextMissionId();
+      const allClear = next === "reflect";
+      document.getElementById("missionWinTitle").textContent = allClear ? "Campaign complete!" : (item ? item.name : "Mission") + " cleared!";
+      document.getElementById("missionWinText").textContent = allClear ? "You rebuilt the controller and guided the rover to its target. Your report is ready." : "Three stars secured. Your rover powers up and the next mission is ready.";
+      document.getElementById("missionWinContinue").textContent = allClear ? "Open mission report" : "Continue to " + missions.find(m => m.id === next).name;
+      document.getElementById("missionWin").classList.remove("hidden");
+      document.getElementById("missionWin").setAttribute("aria-hidden","false");
+      document.body.classList.add("modal-open");
+      document.getElementById("missionWinContinue").focus();
     }
     function go(id) {
       if (!document.getElementById("v-" + id)) return;
@@ -603,6 +727,7 @@ else:
     function selectMatchMeaning(id) { if(matched.has(id))return; selectedMatchMeaning=id; refreshMatches(); compareMatch(); }
     function compareMatch() {
       if(!selectedMatchWord||!selectedMatchMeaning)return;
+      let justCompleted=false;
       if(selectedMatchWord===selectedMatchMeaning){
         matched.add(selectedMatchWord);
         saved.events["words:match-"+selectedMatchWord]=true;
@@ -610,9 +735,11 @@ else:
         if(matched.size>=3 && !saved.events["words:matches-3"]){saved.events["words:matches-3"]=true;saved.stars.words=Math.min(3,(saved.stars.words||0)+1);}
         if(matched.size>=5 && !saved.events["words:matches-5"]){saved.events["words:matches-5"]=true;saved.stars.words=Math.min(3,(saved.stars.words||0)+1);}
         if(matched.size===7 && !saved.events["words:matches-7"]){saved.events["words:matches-7"]=true;saved.stars.words=Math.min(3,(saved.stars.words||0)+1);}
+        if(matched.size===7 && (saved.stars.words||0)>=3 && !saved.completed.words){saved.completed.words=true;justCompleted=true;}
         showFeedback("matchFeedback","Matched. " + matched.size + " of 7 words complete.","good");
       } else showFeedback("matchFeedback","Not quite. Think about what the word describes, then try again.","bad");
       selectedMatchWord="";selectedMatchMeaning="";persist();refreshMatches();
+      if(justCompleted)showMissionClear("words");
     }
     function refreshMatches(){
       document.querySelectorAll("#matchWords button").forEach(b=>{b.classList.toggle("selected",b.dataset.word===selectedMatchWord);b.classList.toggle("matched",matched.has(b.dataset.word));});
@@ -823,6 +950,16 @@ else:
     document.getElementById("resetProgress").addEventListener("click",()=>{
       if(!confirm("Reset all Robot Mission Control progress on this device?"))return;
       localStorage.removeItem("robotMissionControlProgress");location.reload();
+    });
+    document.getElementById("missionWinClose").addEventListener("click",closeMissionWin);
+    document.getElementById("missionWinReview").addEventListener("click",closeMissionWin);
+    document.getElementById("missionWinContinue").addEventListener("click",()=>{
+      const next=nextMissionId();
+      closeMissionWin();
+      go(next);
+    });
+    document.addEventListener("keydown",ev=>{
+      if(ev.key==="Escape"&&!document.getElementById("missionWin").classList.contains("hidden"))closeMissionWin();
     });
     function initFromHash(){
       const h=location.hash.slice(1);
