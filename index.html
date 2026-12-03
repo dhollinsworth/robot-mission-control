@@ -1,0 +1,834 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e9f0f5">
+  <meta name="description" content="A Year 9 Python selection mission. Help a museum rover reach its target by writing and testing conditions.">
+  <title>Robot Mission Control</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #17242d;
+      --muted: #52636d;
+      --teal: #0f6b72;
+      --teal-dark: #084f58;
+      --teal-pale: #e0f2f1;
+      --orange: #f45b28;
+      --orange-dark: #cf3e16;
+      --surface: #fff;
+      --canvas: #e8eff4;
+      --line: #d2dce3;
+      --success: #18734e;
+      --success-bg: #e2f5eb;
+      --error: #9a3623;
+      --error-bg: #fff0eb;
+      --amber: #93610a;
+      --amber-bg: #fff4d8;
+      --shadow: 0 14px 30px rgba(22, 43, 54, .10), 0 2px 5px rgba(22, 43, 54, .07);
+      font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--canvas); color: var(--ink); font-size: 16px; line-height: 1.55; }
+    button, input, textarea, select { font: inherit; }
+    button { cursor: pointer; }
+    button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible, summary:focus-visible {
+      outline: 3px solid #f7a34d; outline-offset: 2px;
+    }
+    .topbar { position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,.97); border-bottom: 1px solid var(--line); box-shadow: 0 3px 10px rgba(24, 47, 59, .06); }
+    .toprow { min-height: 78px; max-width: 1240px; padding: 12px 24px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { display: flex; align-items: center; gap: 12px; min-width: 0; }
+    .brand-icon { font-size: 28px; line-height: 1; filter: saturate(.85); }
+    .brand h1 { margin: 0; font-size: 21px; letter-spacing: -.03em; white-space: nowrap; }
+    .scorebar { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+    .pill { background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 7px 13px; min-height: 38px; font-size: 14px; font-weight: 800; box-shadow: 0 2px 5px rgba(20, 42, 52, .05); white-space: nowrap; }
+    .pill b { color: var(--ink); }
+    .rank { background: var(--teal); border-color: var(--teal); color: #fff; padding-inline: 16px; }
+    .navrail { display: flex; overflow-x: auto; gap: 6px; padding: 0 20px 13px; scrollbar-width: thin; scrollbar-color: #9aaab4 transparent; }
+    .navrail::-webkit-scrollbar { height: 5px; }
+    .navrail::-webkit-scrollbar-thumb { background: #a9b7bf; border-radius: 99px; }
+    .navrail-inner { display: flex; gap: 6px; width: max-content; margin: 0 auto; }
+    .navbtn { border: 1px solid var(--line); background: #fff; color: var(--ink); border-radius: 13px; padding: 9px 14px; font-size: 14px; font-weight: 800; white-space: nowrap; transition: transform .14s, background .14s, color .14s, border-color .14s; }
+    .navbtn:hover { transform: translateY(-1px); border-color: #9ab3bc; }
+    .navbtn.active { color: #fff; background: var(--teal); border-color: var(--teal); }
+    main { max-width: 1240px; padding: 34px 24px 72px; margin: 0 auto; }
+    .view { display: none; animation: rise .22s ease-out; }
+    .view.active { display: block; }
+    @keyframes rise { from { opacity: .55; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+    .hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(360px, .96fr); gap: 38px; align-items: center; padding: 18px 0 28px; }
+    .eyebrow { margin: 0 0 12px; text-transform: none; color: var(--teal); font-size: 14px; font-weight: 900; letter-spacing: .02em; }
+    h2, h3, h4 { line-height: 1.16; letter-spacing: -.025em; }
+    h2 { margin: 0 0 16px; font-size: clamp(30px, 4vw, 48px); }
+    h3 { margin: 0 0 12px; font-size: clamp(24px, 3vw, 34px); }
+    h4 { margin: 0 0 10px; font-size: 20px; }
+    p { margin: 0 0 14px; }
+    .lead { max-width: 640px; font-size: 18px; line-height: 1.65; }
+    .pilot-row { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; margin: 20px 0 12px; font-weight: 800; }
+    input, select, textarea { color: var(--ink); background: #fff; border: 1px solid #c8d4dc; border-radius: 11px; }
+    input, select { min-height: 44px; padding: 8px 12px; }
+    input[type=number] { width: 92px; }
+    input[type=range] { accent-color: var(--teal); padding: 0; width: min(100%, 380px); border: 0; }
+    input[type=checkbox] { width: 18px; min-height: 18px; accent-color: var(--teal); vertical-align: middle; }
+    textarea { width: 100%; min-height: 190px; padding: 16px; resize: vertical; background: #10252d; border-color: #263f49; color: #e5f1ed; font: 15px/1.55 ui-monospace, SFMono-Regular, Consolas, monospace; tab-size: 4; }
+    .btn { border: 0; border-radius: 12px; min-height: 45px; padding: 10px 16px; color: var(--ink); background: #fff; font-weight: 850; box-shadow: 0 4px 9px rgba(25, 47, 57, .12); transition: transform .14s, box-shadow .14s; }
+    .btn:hover { transform: translateY(-1px); box-shadow: 0 7px 14px rgba(25, 47, 57, .15); }
+    .btn.primary { color: #fff; background: var(--orange); box-shadow: 0 5px 0 var(--orange-dark), 0 8px 12px rgba(207, 62, 22, .14); }
+    .btn.primary:hover { background: #f04f1c; }
+    .btn.teal { color: #fff; background: var(--teal); }
+    .btn.subtle { background: #f4f8fa; box-shadow: none; border: 1px solid var(--line); }
+    .btn.small { min-height: 36px; padding: 6px 11px; font-size: 14px; }
+    .button-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 14px 0; }
+    .card { background: var(--surface); border: 1px solid rgba(195, 210, 219, .82); border-radius: 18px; padding: 22px; box-shadow: var(--shadow); }
+    .cards3 { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 18px; }
+    .objective-card { border-top: 6px solid var(--teal); padding: 22px 22px 24px; min-height: 150px; }
+    .objective-card h4 { color: var(--teal-dark); }
+    .objective-card p { margin: 0; }
+    .section-title { margin: 38px 0 17px; }
+    .map { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .mapbtn { min-height: 75px; text-align: left; border: 1px solid var(--line); background: white; border-radius: 14px; padding: 12px 15px; box-shadow: 0 3px 10px rgba(19,45,57,.07); color: var(--ink); }
+    .mapbtn:hover { border-color: #7aa4aa; transform: translateY(-1px); }
+    .mapbtn span { display: block; }
+    .mapbtn .map-kicker { color: var(--teal); font-size: 12px; font-weight: 900; text-transform: uppercase; letter-spacing: .07em; }
+    .mapbtn .map-title { font-size: 16px; font-weight: 850; }
+    .mapbtn .map-stars { color: #d68a00; letter-spacing: .05em; font-size: 14px; font-weight: 900; }
+    .scene { position: relative; min-height: 342px; overflow: hidden; border-radius: 24px; border: 1px solid #b8cbd2; background: linear-gradient(180deg, #113b43 0%, #14505a 51%, #d4e2e3 51%, #e7eff0 100%); box-shadow: var(--shadow); }
+    .scene .hud { position: absolute; z-index: 2; left: 16px; top: 16px; color: white; font-size: 12px; font-weight: 900; background: rgba(8,23,29,.82); border-radius: 13px; padding: 11px 14px; min-width: 170px; }
+    .batteryline { height: 12px; margin-top: 6px; border-radius: 99px; background: #213942; overflow: hidden; }
+    .batteryline span { display: block; height: 100%; width: 72%; border-radius: inherit; background: linear-gradient(90deg, #31c88b, #9df0be); }
+    .scene .state { position: absolute; right: 16px; top: 16px; color: #98f1c8; background: rgba(4,22,28,.8); padding: 8px 13px; border-radius: 11px; font: 800 12px ui-monospace, monospace; letter-spacing: .06em; }
+    .wall-detail { position: absolute; top: 72px; width: 60px; height: 90px; border: 4px solid #d5a84f; border-radius: 3px; opacity: .9; left: 10%; box-shadow: inset 0 0 0 3px rgba(255,255,255,.12); }
+    .wall-detail.two { left: 48%; top: 68px; width: 64px; height: 92px; }
+    .floor { position: absolute; inset: 51% 0 0; background-image: linear-gradient(rgba(42,93,102,.22) 1px, transparent 1px), linear-gradient(90deg, rgba(42,93,102,.22) 1px, transparent 1px); background-size: 100% 34px, 58px 100%; transform: perspective(240px) rotateX(7deg); transform-origin: top; }
+    .target { position: absolute; bottom: 21px; right: 15%; z-index: 2; color: white; background: var(--orange); border-radius: 5px; padding: 2px 7px; font-size: 11px; font-weight: 900; }
+    .rover { position: absolute; z-index: 3; width: 143px; height: 110px; bottom: 47px; left: 42%; transform: translateX(-50%); transition: left .65s cubic-bezier(.2,.8,.3,1); }
+    .rover .body { position: absolute; left: 15px; top: 38px; width: 114px; height: 45px; border-radius: 12px 15px 9px 9px; background: linear-gradient(180deg,#ff713e,#e94b24); border: 3px solid #b8361c; box-shadow: 0 7px 9px #19374055; }
+    .rover .body::before { content: "NES-9"; position: absolute; left: 16px; top: 13px; color: #8e2a18; font: 900 12px ui-monospace,monospace; }
+    .rover .window { position: absolute; z-index: 2; width: 40px; height: 24px; top: 18px; left: 52px; border-radius: 8px 8px 4px 4px; background: #d9f4ef; border: 3px solid #8bbfc4; }
+    .rover .window::before, .rover .window::after { content: ""; position: absolute; top: 5px; width: 7px; height: 7px; border-radius: 50%; background: #41d0dd; }
+    .rover .window::before { left: 6px; } .rover .window::after { right: 6px; }
+    .rover .antenna { position: absolute; z-index: 3; left: 37px; top: 16px; height: 26px; width: 3px; background: #8ea4a7; transform: rotate(-18deg); }
+    .rover .antenna::after { content: ""; position: absolute; left: -3px; top: -3px; width: 9px; height: 9px; border-radius: 50%; background: #f46438; }
+    .wheel { position: absolute; z-index: 4; bottom: 13px; width: 30px; height: 30px; border-radius: 50%; border: 4px solid #18242a; background: radial-gradient(circle at 50% 50%, #8b989c 0 17%, #28383d 20% 42%, #859397 45% 56%, #25333a 62%); }
+    .wheel.w1 { left: 17px; } .wheel.w2 { left: 56px; } .wheel.w3 { left: 95px; }
+    .track { position: absolute; bottom: 17px; left: 19%; right: 19%; display: flex; justify-content: space-between; color: #27404a; font: 800 11px ui-monospace,monospace; z-index: 2; }
+    .track .mark { color: var(--orange); }
+    .mission-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 20px; margin-bottom: 18px; }
+    .mission-head h2 { margin-bottom: 4px; font-size: clamp(27px, 3vw, 37px); }
+    .mission-label { color: var(--teal); font-size: 14px; font-weight: 900; }
+    .points-callout { flex-shrink: 0; border: 1px solid #b7d5d6; color: var(--teal-dark); background: var(--teal-pale); padding: 7px 12px; border-radius: 999px; font-size: 13px; font-weight: 900; }
+    .grid2 { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 18px; }
+    .gridwide { display: grid; grid-template-columns: minmax(0,1.2fr) minmax(280px,.8fr); gap: 18px; }
+    .instruction { color: var(--muted); margin: 0 0 16px; }
+    .feedback { display: none; border-radius: 12px; padding: 11px 14px; margin: 12px 0; font-weight: 750; }
+    .feedback.show { display: block; }
+    .feedback.good { background: var(--success-bg); color: var(--success); }
+    .feedback.bad { background: var(--error-bg); color: var(--error); }
+    .feedback.info { background: var(--amber-bg); color: var(--amber); }
+    .quiz-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 13px 0; border-bottom: 1px solid var(--line); }
+    .quiz-row:last-child { border-bottom: 0; }
+    .quiz-row strong { font-size: 18px; }
+    .choice { display: flex; flex-wrap: wrap; gap: 8px; }
+    .choice button { background: #fff; color: var(--ink); border: 1px solid #bdcbd3; border-radius: 10px; padding: 8px 12px; font-weight: 800; }
+    .choice button:hover { border-color: var(--teal); background: #f1f8f7; }
+    .choice button.chosen { background: var(--teal-pale); border-color: var(--teal); color: var(--teal-dark); }
+    .choice button.correct { background: var(--success-bg); border-color: #86c9a8; color: var(--success); }
+    .choice button.incorrect { background: var(--error-bg); border-color: #e4a897; color: var(--error); }
+    .table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 13px; }
+    table { border-collapse: collapse; width: 100%; background: #fff; }
+    th, td { padding: 11px 13px; text-align: left; border-bottom: 1px solid #e5ebef; vertical-align: middle; }
+    th { color: var(--teal-dark); background: #f1f7f8; font-size: 13px; }
+    tr:last-child td { border-bottom: 0; }
+    td select { width: 100%; min-width: 155px; }
+    .code-card { overflow: hidden; background: #10252d; border-radius: 16px; border: 1px solid #233d47; color: #e4f1ed; }
+    .code-card .code-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 11px 15px; color: #9dd8cf; background: #19343d; font-size: 12px; text-transform: uppercase; letter-spacing: .08em; font-weight: 900; }
+    pre.code { overflow-x: auto; margin: 0; padding: 17px; color: #e4f1ed; font: 14px/1.65 ui-monospace,SFMono-Regular,Consolas,monospace; }
+    .token { display: inline-block; padding: 3px 7px; border-radius: 6px; background: #f0f4f6; color: #1c373d; font: 700 14px ui-monospace,monospace; }
+    .tagrow { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; }
+    .tag { border-radius: 99px; padding: 5px 10px; color: #155b62; background: #dff1ef; font-size: 12px; font-weight: 900; }
+    .small-muted { color: var(--muted); font-size: 14px; }
+    .flash { animation: flash .5s ease; }
+    @keyframes flash { 50% { box-shadow: 0 0 0 4px #f8b26699; } }
+    .flip-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 10px; }
+    .flip-card { min-height: 102px; border: 1px solid var(--line); border-radius: 13px; padding: 12px; background: #f8fbfc; color: var(--ink); text-align: left; font-weight: 900; }
+    .flip-card small { display: block; margin-top: 6px; color: var(--muted); font-weight: 500; line-height: 1.35; }
+    .flip-card.flipped { background: var(--teal-pale); border-color: #a9d5d4; }
+    .word-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; }
+    .word-grid button { text-align: left; min-height: 42px; background: white; border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; font-size: 13px; }
+    .word-grid button.selected { background: #e2f3f1; border-color: var(--teal); }
+    .word-grid button.matched { background: var(--success-bg); color: var(--success); border-color: #a9d8bc; }
+    .range-row { display: grid; grid-template-columns: minmax(120px,180px) 1fr 44px; align-items: center; gap: 12px; margin: 13px 0; font-weight: 850; }
+    .output { min-height: 50px; margin-top: 11px; padding: 13px 15px; background: #10252d; color: #a2f2ca; border: 1px solid #26444c; border-radius: 11px; font: 14px/1.45 ui-monospace,monospace; white-space: pre-wrap; }
+    details { border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; background: #fbfdfe; }
+    summary { font-weight: 850; color: var(--teal-dark); cursor: pointer; }
+    .checklist { list-style: none; margin: 0; padding: 0; }
+    .checklist li { padding: 9px 0; border-bottom: 1px solid #e5ebef; }
+    .checklist li:last-child { border: 0; }
+    .tick { display: inline-block; width: 24px; color: var(--muted); font-weight: 900; }
+    .tick.done { color: var(--success); }
+    .mission-map-note { margin-top: 15px; color: var(--muted); }
+    .report { background: #10252d; color: #edf7f4; border-radius: 17px; padding: 20px; }
+    .report h3 { font-size: 22px; margin: 0 0 7px; }
+    .report p { margin: 0; color: #bdcfcd; }
+    .badge-list { color: #ffc85a; margin: 14px 0 2px; font-weight: 850; line-height: 1.8; }
+    .tl button { flex: 1 1 200px; min-height: 100px; text-align: left; white-space: normal; padding: 16px; border-radius: 14px; border: 1px solid var(--line); background: #fff; font-weight: 750; color: var(--ink); }
+    .tl button.selected { outline: 3px solid var(--teal); outline-offset: 1px; }
+    .tl b { display: block; font-size: 17px; margin-bottom: 4px; }
+    .green b { color: var(--success); } .amber b { color: var(--amber); } .red b { color: var(--error); }
+    .timer { font: 900 20px ui-monospace,monospace; border-radius: 10px; padding: 7px 11px; background: #eef4f7; color: var(--teal-dark); }
+    .footer-note { text-align: center; color: #63747d; padding: 8px 0 0; font-size: 13px; }
+    .hidden { display: none !important; }
+    @media (max-width: 900px) {
+      .hero, .gridwide { grid-template-columns: 1fr; }
+      .scene { min-height: 320px; }
+      .cards3, .map { grid-template-columns: repeat(2,minmax(0,1fr)); }
+      .toprow { padding-inline: 16px; }
+      main { padding-inline: 16px; }
+      .navrail { padding-inline: 12px; }
+    }
+    @media (max-width: 620px) {
+      .toprow { align-items: flex-start; flex-direction: column; gap: 10px; }
+      .scorebar { width: 100%; gap: 7px; }
+      .pill { padding: 6px 10px; font-size: 12px; min-height: 34px; }
+      .navrail-inner { margin-left: 0; }
+      main { padding: 22px 14px 50px; }
+      .hero { gap: 22px; }
+      .lead { font-size: 16px; }
+      .scene { min-height: 290px; }
+      .cards3, .map, .grid2 { grid-template-columns: 1fr; }
+      .flip-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+      .word-grid { grid-template-columns: 1fr; }
+      .mission-head { display: block; }
+      .points-callout { display: inline-block; margin-top: 6px; }
+      .range-row { grid-template-columns: 1fr auto; }
+      .range-row input { grid-column: 1 / -1; grid-row: 2; width: 100%; }
+      .range-row output { grid-column: 2; grid-row: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="toprow">
+      <div class="brand"><span class="brand-icon" aria-hidden="true">🤖</span><h1>Robot Mission Control</h1></div>
+      <div class="scorebar" aria-label="Mission progress">
+        <div class="pill">⭐ <b id="starCount">0</b> /33</div>
+        <div class="pill"><b id="pointCount">0</b> pts</div>
+        <div class="pill rank" id="rankName">Cadet</div>
+      </div>
+    </div>
+    <nav class="navrail" aria-label="Missions"><div class="navrail-inner" id="nav"></div></nav>
+  </header>
+  <main>
+    <section class="view active" id="v-home">
+      <div class="hero">
+        <div>
+          <p class="eyebrow">Year 9 Computer Science · Selection in Python</p>
+          <h2>A museum rover has lost its controller.</h2>
+          <p class="lead">Can you get it to the target? Clear each mission to earn <strong>points</strong> and <strong>stars</strong>. Wrong answers never cost you points — every mistake comes with a clue so you can fix it and try again.</p>
+          <div class="pilot-row"><label for="pilotName">Pilot name</label><input id="pilotName" type="text" maxlength="24" placeholder="Type your first name" autocomplete="given-name"></div>
+          <div class="button-row"><button class="btn primary" data-go="warmup">Start the mission</button><button class="btn" data-go="lab">Jump to the code lab</button></div>
+        </div>
+        <div class="scene" aria-label="Museum rover waiting to reach the target">
+          <div class="hud">BATTERY <span id="homeBattery">72</span>%<div class="batteryline"><span id="homeBatteryBar"></span></div></div>
+          <div class="state" id="homeSceneState">AWAITING CODE</div><div class="wall-detail"></div><div class="wall-detail two"></div>
+          <div class="floor"></div><div class="target">TARGET</div>
+          <div class="rover" id="homeRover"><div class="antenna"></div><div class="window"></div><div class="body"></div><div class="wheel w1"></div><div class="wheel w2"></div><div class="wheel w3"></div></div>
+          <div class="track"><span>10</span><span>9</span><span>8</span><span>7</span><span>6</span><span class="mark">5 m</span><span>4</span><span>3</span><span>2</span><span>1</span><span>0</span></div>
+        </div>
+      </div>
+      <h3 class="section-title">What will you be able to do?</h3>
+      <div class="cards3">
+        <article class="card objective-card"><h4>Understand</h4><p>Explain why <span class="token">input()</span> needs <span class="token">int()</span> when reading a number.</p></article>
+        <article class="card objective-card"><h4>Apply</h4><p>Write Python that reads two integers and chooses one outcome.</p></article>
+        <article class="card objective-card"><h4>Analyse</h4><p>Trace all three branches and explain a boundary case.</p></article>
+      </div>
+      <h3 class="section-title">Mission map</h3>
+      <p class="instruction">Follow the order — it matches the lesson: I do, We do, You do — or revisit any mission to improve your stars.</p>
+      <div class="map" id="homeMap"></div>
+    </section>
+
+    <section class="view" id="v-warmup">
+      <div class="mission-head"><div><p class="mission-label">Starter · Mini-whiteboards</p><h2>Fizz or Buzz?</h2></div><span class="points-callout">3 quick checks</span></div>
+      <div class="card"><p class="instruction">Answer <strong>Fizz</strong> if the condition is <strong>True</strong> or <strong>Buzz</strong> if it is <strong>False</strong>. Read each symbol carefully.</p>
+        <div class="quiz-row"><strong>1. <span class="token">19 &lt; 20</span></strong><div class="choice" data-choice-group="fz0"><button data-value="Fizz">Fizz (True)</button><button data-value="Buzz">Buzz (False)</button></div></div>
+        <div class="feedback" id="fz0fb" role="status"></div>
+        <div class="quiz-row"><strong>2. <span class="token">20 &lt; 20</span></strong><div class="choice" data-choice-group="fz1"><button data-value="Fizz">Fizz (True)</button><button data-value="Buzz">Buzz (False)</button></div></div>
+        <div class="feedback" id="fz1fb" role="status"></div>
+        <div class="quiz-row"><strong>3. <span class="token">5 &lt;= 5</span></strong><div class="choice" data-choice-group="fz2"><button data-value="Fizz">Fizz (True)</button><button data-value="Buzz">Buzz (False)</button></div></div>
+        <div class="feedback" id="fz2fb" role="status"></div>
+      </div>
+      <div class="grid2" style="margin-top:18px">
+        <div class="card"><h4>Comparison cheat sheet</h4><div class="table-wrap"><table><tbody><tr><th>&lt;</th><td>less than (equal is not enough)</td></tr><tr><th>&lt;=</th><td>less than or equal to</td></tr><tr><th>&gt;</th><td>greater than</td></tr><tr><th>&gt;=</th><td>greater than or equal to</td></tr><tr><th>==</th><td>is equal to (two = signs)</td></tr><tr><th>!=</th><td>is not equal to</td></tr></tbody></table></div></div>
+        <div class="card"><h4>Memory trick</h4><p>The line under <span class="token">&lt;=</span> is like an “or equals” floor — it lets the edge value in.</p><div class="button-row"><button class="btn teal" data-go="words">Next mission</button></div></div>
+      </div>
+    </section>
+
+    <section class="view" id="v-words">
+      <div class="mission-head"><div><p class="mission-label">Keywords · Mission vocabulary</p><h2>Learn the words, then match them</h2></div><span class="points-callout">7 key words</span></div>
+      <div class="card"><p class="instruction">Tap a card to flip it. When you feel ready, play the matching game below.</p><div class="flip-grid" id="flipGrid"></div></div>
+      <div class="card" style="margin-top:18px"><h4>Matching game</h4><p class="instruction">Tap a word, then tap its meaning.</p><div class="grid2"><div class="word-grid" id="matchWords"></div><div class="word-grid" id="matchMeanings"></div></div><div class="feedback" id="matchFeedback" role="status"></div></div>
+      <div class="button-row"><button class="btn teal" data-go="input">Next mission</button></div>
+    </section>
+
+    <section class="view" id="v-input">
+      <div class="mission-head"><div><p class="mission-label">I do · Live code</p><h2>Read a number and use it</h2></div><span class="points-callout">input() → int() → output</span></div>
+      <div class="gridwide">
+        <div class="card">
+          <div class="code-card"><div class="code-head"><span>Live code</span><span>Python</span></div><pre class="code">battery = int(input("Battery (%): "))
+print(battery + 1)</pre></div>
+          <div class="tagrow"><span class="tag">INPUT / int()</span><span class="tag">OUTPUT / print()</span></div>
+          <p class="small-muted">Line 1 reads an integer. Line 2 displays a result.</p>
+        </div>
+        <div class="card"><h4>See inside int()</h4><label for="demoValue">You type</label><div class="pilot-row"><input id="demoValue" type="number" value="19"><label><input id="demoInt" type="checkbox" checked> use int()</label></div><div class="output" id="demoPipe"></div></div>
+      </div>
+      <div class="grid2" style="margin-top:18px">
+        <div class="card"><h4>Predict: the teacher types 19. What is displayed?</h4><div class="choice" data-choice-group="inQ1"><button data-value="20">20</button><button data-value="191">191</button><button data-value="19 1">19 1</button><button data-value="error">An error</button></div><div class="feedback" id="inQ1fb" role="status"></div></div>
+        <div class="card"><h4>What if we delete int() and type 19?</h4><div class="choice" data-choice-group="inQ2"><button data-value="20">20</button><button data-value="191">191</button><button data-value="error">TypeError — Python cannot add text and a number</button></div><div class="feedback" id="inQ2fb" role="status"></div></div>
+      </div>
+      <div class="card" style="margin-top:18px">
+        <h4>Your turn: add a second input called distance</h4><p class="instruction">Add a line that reads <span class="token">distance</span> as an integer, then print it. Type test values, then press Run.</p>
+        <label for="inputEditor" class="small-muted">Python code editor</label>
+        <textarea id="inputEditor" spellcheck="false">battery = int(input("Battery (%): "))
+print(battery + 1)</textarea>
+        <div class="button-row"><button class="btn subtle" data-insert="inputEditor" data-text="distance = int(input(&quot;Distance (m): &quot;))">Add int(input())</button><button class="btn subtle" data-insert="inputEditor" data-text="print(distance)">Add print()</button></div>
+        <div class="grid2"><label>Battery <input id="inBattery" type="number" value="19"></label><label>Distance <input id="inDistance" type="number" value="4"></label></div>
+        <div class="button-row"><button class="btn teal" id="inRun">Run</button><button class="btn subtle" id="inHint">Hint</button></div><div class="output" id="inOutput"># output appears here</div><div class="feedback" id="inFeedback" role="status"></div>
+      </div>
+      <div class="button-row"><button class="btn teal" data-go="trace">Next mission</button></div>
+    </section>
+
+    <section class="view" id="v-trace">
+      <div class="mission-head"><div><p class="mission-label">We do · Predict and trace</p><h2>Which ticket message appears?</h2></div><span class="points-callout">Predict before you run</span></div>
+      <div class="gridwide">
+        <div class="card"><div class="code-card"><div class="code-head"><span>Python trace</span><span>ticket check</span></div><pre class="code">tickets = int(input("Tickets: "))
+
+if tickets &lt; 3:
+    print("Collect more tickets")
+else:
+    print("Play the game")</pre></div><div class="tagrow"><span class="tag">INPUT / int()</span><span class="tag">DECISION / if, else</span><span class="tag">OUTPUT / print()</span></div><div class="output" id="trTrace"># watch the trace here</div></div>
+        <div class="card"><h4>1. Predict first</h4><p class="instruction">Choose what you think each test displays. Then run the tests and watch Python follow the code line by line.</p><div class="table-wrap"><table><thead><tr><th>Tickets</th><th>Your prediction</th><th>Result</th></tr></thead><tbody><tr><td>2</td><td><select id="trPred0"><option value="">choose…</option><option>Collect more tickets</option><option>Play the game</option></select></td><td id="trRes0">–</td></tr><tr><td>3</td><td><select id="trPred1"><option value="">choose…</option><option>Collect more tickets</option><option>Play the game</option></select></td><td id="trRes1">–</td></tr><tr><td>4</td><td><select id="trPred2"><option value="">choose…</option><option>Collect more tickets</option><option>Play the game</option></select></td><td id="trRes2">–</td></tr></tbody></table></div><div class="button-row"><button class="btn teal" id="trRun">Run each test</button></div><div class="feedback" id="trFeedback" role="status"></div></div>
+      </div>
+      <div class="card" style="margin-top:18px"><h4>2. Point to the condition. Why does 3 reach else?</h4><div class="choice" data-choice-group="trWhy"><button data-value="condition">3 &lt; 3 is False — 3 is not less than itself</button><button data-value="odd">3 is an odd number</button><button data-value="else">else always runs last</button><button data-value="text">The input was text</button></div><div class="feedback" id="trWhyfb" role="status"></div></div>
+      <div class="button-row"><button class="btn teal" data-go="complete">Next mission</button></div>
+    </section>
+
+    <section class="view" id="v-complete">
+      <div class="mission-head"><div><p class="mission-label">We do · Complete the code</p><h2>Finish the stamp rule</h2></div><span class="points-callout">Watch the boundary: 5</span></div>
+      <div class="gridwide">
+        <div class="card"><div class="code-card"><div class="code-head"><span>Complete the code</span><span>Python</span></div><pre class="code">stamps = int(input("Stamps: "))
+if stamps <select id="cpOp" aria-label="comparison"><option value="">___</option><option value="&lt;">&lt;</option><option value="&lt;=">&lt;=</option><option value="&gt;">&gt;</option><option value="&gt;=">&gt;=</option><option value="==">==</option></select> 5:
+    print(" <select id="cpMsg" aria-label="message"><option value="">________</option><option>Keep collecting</option><option>Claim a prize</option><option>Play the game</option></select> ")
+else:
+    print("Claim a prize")</pre></div><div class="button-row"><button class="btn teal" id="cpRun">Test 4, 5 and 6</button></div><div class="feedback" id="cpFeedback" role="status"></div></div>
+        <div class="card"><h4>The rule</h4><ul><li>Below five stamps: <strong>Keep collecting</strong></li><li>At five or more: <strong>Claim a prize</strong></li></ul><div class="tagrow"><span class="tag">4 stamps → Keep collecting</span><span class="tag">5 stamps → Claim a prize</span></div><p class="small-muted">The operator decides whether the boundary value 5 stays in the first branch.</p></div>
+      </div>
+      <div class="table-wrap" style="margin-top:18px"><table><thead><tr><th>Stamps</th><th>Expected</th><th>Your code</th></tr></thead><tbody><tr><td>4</td><td>Keep collecting</td><td id="cpRes4">–</td></tr><tr><td>5</td><td>Claim a prize</td><td id="cpRes5">–</td></tr><tr><td>6</td><td>Claim a prize</td><td id="cpRes6">–</td></tr></tbody></table></div>
+      <div class="button-row"><button class="btn teal" data-go="briefing">Next mission</button></div>
+    </section>
+
+    <section class="view" id="v-briefing">
+      <div class="mission-head"><div><p class="mission-label">We do · Mission briefing</p><h2>One command only</h2><p class="instruction">Read top to bottom. Stop at the first rule that applies.</p></div><span class="points-callout">Rover simulator</span></div>
+      <div class="cards3">
+        <div class="card"><h4>1 · RECHARGE</h4><p>Battery below <strong>20%</strong></p></div>
+        <div class="card"><h4>2 · START MISSION</h4><p>Otherwise, distance is <strong>5 m or less</strong></p></div>
+        <div class="card"><h4>3 · MOVE CLOSER</h4><p>Otherwise, distance is <strong>over 5 m</strong></p></div>
+      </div>
+      <div class="gridwide" style="margin-top:18px">
+        <div class="card"><div class="scene" style="min-height:270px"><div class="hud">BATTERY <span id="simBatteryText">45</span>%<div class="batteryline"><span id="simBatteryBar" style="width:45%"></span></div></div><div class="state" id="simState">NEXT: MOVE CLOSER</div><div class="wall-detail"></div><div class="wall-detail two"></div><div class="floor"></div><div class="target">TARGET</div><div class="rover" id="simRover"><div class="antenna"></div><div class="window"></div><div class="body"></div><div class="wheel w1"></div><div class="wheel w2"></div><div class="wheel w3"></div></div><div class="track"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span class="mark">5 m</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span></div></div>
+          <h4 style="margin-top:16px">Rover simulator</h4>
+          <label class="range-row"><span>Battery</span><input id="simBattery" type="range" min="0" max="100" value="45"><output id="simBatteryOut">45%</output></label>
+          <label class="range-row"><span>Distance</span><input id="simDistance" type="range" min="0" max="10" value="8"><output id="simDistanceOut">8 m</output></label>
+          <div class="button-row"><button class="btn primary" id="simGo">Send command</button><label><input id="simBonus" type="checkbox"> include bonus rule</label></div><div class="feedback" id="simFeedback" role="status"></div>
+        </div>
+        <div class="card"><h4>Command trace</h4><p class="small-muted">Highlighted lines are the ones Python actually runs for these values.</p><div class="code-card"><div class="code-head"><span>Controller</span><span>if / elif / else</span></div><pre class="code" id="simCode">battery = int(input("Battery (%): "))
+distance = int(input("Distance (m): "))
+
+if battery &lt; 20:
+    print("Recharge")
+elif distance &lt;= 5:
+    print("Start mission")
+else:
+    print("Move closer")</pre></div><ol class="checklist" id="simSteps" style="margin-top:12px"><li>1. Rule 1: is 45 &lt; 20? False → check the next rule.</li><li>2. Rule 2: is 8 &lt;= 5? False → next rule.</li><li>3. Rule 3: else → MOVE CLOSER.</li></ol></div>
+      </div>
+      <div class="card" style="margin-top:18px"><h4>Launch, recharge or move closer?</h4><p class="instruction">Lock in one command per case, then reveal your choices together.</p>
+        <div class="quiz-row"><strong>Case A — Battery 19%, distance 4 m</strong><div class="choice" data-choice-group="caseA"><button data-value="Recharge">Recharge</button><button data-value="Start mission">Start mission</button><button data-value="Move closer">Move closer</button></div></div>
+        <div class="quiz-row"><strong>Case B — Battery 20%, distance 5 m</strong><div class="choice" data-choice-group="caseB"><button data-value="Recharge">Recharge</button><button data-value="Start mission">Start mission</button><button data-value="Move closer">Move closer</button></div></div>
+        <div class="quiz-row"><strong>Case C — Battery 20%, distance 6 m</strong><div class="choice" data-choice-group="caseC"><button data-value="Recharge">Recharge</button><button data-value="Start mission">Start mission</button><button data-value="Move closer">Move closer</button></div></div>
+        <button class="btn teal" id="caseReveal">Reveal together</button><div class="feedback" id="caseFeedback" role="status"></div>
+      </div>
+      <div class="card" style="margin-top:18px"><h4>Case A: the rover is close. Which condition gets priority?</h4><div class="choice" data-choice-group="priority"><button data-value="battery">The battery check — it is rule 1, and Python stops at the first True condition</button><button data-value="distance">The distance check — the rover is close</button><button data-value="both">Both run, so it does both</button></div><div class="feedback" id="priorityfb" role="status"></div></div>
+      <div class="card" style="margin-top:18px"><h4>Game: Boundary Blaster</h4><p class="instruction">60 seconds. Pick the correct command for each rover. Watch out for 20% and 5 m — the boundaries!</p><div class="button-row"><span class="timer" id="blTimer">60s</span><span class="pill">Best score: <b id="blBest">0</b></span><button class="btn primary" id="blStart">Start game</button></div><div id="blGame" class="hidden"><div class="card" style="box-shadow:none"><p id="blCase" style="font-size:20px;font-weight:900"></p><div class="choice" data-choice-group="blChoice"><button data-value="Recharge">Recharge</button><button data-value="Start mission">Start mission</button><button data-value="Move closer">Move closer</button></div><div class="feedback" id="blFeedback" role="status"></div></div></div></div>
+      <div class="button-row"><button class="btn teal" data-go="debug">Next mission</button></div>
+    </section>
+
+    <section class="view" id="v-debug">
+      <div class="mission-head"><div><p class="mission-label">You do · Debug</p><h2>Debug sprint: repair three faults</h2></div><span class="points-callout">Test with 5 and 6</span></div>
+      <div class="gridwide"><div class="card"><label for="dbEditor" class="small-muted">Python code editor</label><textarea id="dbEditor" spellcheck="false">steps = input("Steps: ")
+if steps &lt;= 5
+print("Nearby")
+else:
+    print("Far away")</textarea><div class="button-row"><button class="btn teal" id="dbRun">Test with 5 and 6</button><button class="btn subtle" id="dbHint">Hint</button><button class="btn subtle" id="dbReset">Reset</button></div><div class="output" id="dbOutput"># output appears here</div><div class="feedback" id="dbFeedback" role="status"></div></div>
+        <div class="card"><h4>Fault checklist</h4><p class="small-muted">Ticks appear as you fix each fault.</p><ul class="checklist"><li><span class="tick" id="dbTick0">○</span>Add int() around input()</li><li><span class="tick" id="dbTick1">○</span>Add the missing colon after the if condition</li><li><span class="tick" id="dbTick2">○</span>Indent print("Nearby") by four spaces</li></ul><p style="margin-top:16px"><strong>Expected:</strong> <span class="token">5 → Nearby</span> <span class="token">6 → Far away</span></p></div>
+      </div>
+      <div class="button-row"><button class="btn teal" data-go="lab">Next mission</button></div>
+    </section>
+
+    <section class="view" id="v-lab">
+      <div class="mission-head"><div><p class="mission-label">You do · Code lab</p><h2>Build the robot controller</h2></div><span class="points-callout">Mission control awaits</span></div>
+      <div class="cards3">
+        <div class="card"><h4>1. Read</h4><p>Read <span class="token">battery</span> and <span class="token">distance</span> as integers.</p></div>
+        <div class="card"><h4>2. Decide</h4><p>Follow the robot rules in order: Recharge, Start mission, Move closer.</p></div>
+        <div class="card"><h4>3. Test</h4><p>Pass mission control: predict, run and log all three tests.</p></div>
+      </div>
+      <div class="gridwide" style="margin-top:18px">
+        <div class="card"><label for="labEditor" class="small-muted">Python code editor</label><textarea id="labEditor" spellcheck="false"># Robot controller
+# 1. Read battery and distance as integers
+# 2. Recharge, Start mission, Move closer — in that order</textarea><div class="button-row"><button class="btn subtle" data-insert="labEditor" data-text="battery = int(input(&quot;Battery (%): &quot;))">Add input()</button><button class="btn subtle" data-insert="labEditor" data-text="if battery &lt; 20:">Add if</button><button class="btn subtle" data-insert="labEditor" data-text="elif distance &lt;= 5:">Add elif</button></div>
+          <div class="grid2"><label>Battery <input id="labBattery" type="number" value="30"></label><label>Distance <input id="labDistance" type="number" value="8"></label></div><div class="button-row"><button class="btn teal" id="labOne">Run once</button></div><div class="output" id="labOutput"># output appears here</div><div class="feedback" id="labFeedback" role="status"></div></div>
+        <div class="card"><h4>Mission control test log</h4><p class="instruction">Predict each output first, then run all tests.</p><div class="table-wrap"><table><thead><tr><th>Test</th><th>Prediction</th><th>Actual</th></tr></thead><tbody><tr><td>19%, 4 m</td><td><select class="labPred"><option value="">predict…</option><option>Recharge</option><option>Start mission</option><option>Move closer</option></select></td><td class="labRes">–</td></tr><tr><td>20%, 5 m</td><td><select class="labPred"><option value="">predict…</option><option>Recharge</option><option>Start mission</option><option>Move closer</option></select></td><td class="labRes">–</td></tr><tr><td>20%, 6 m</td><td><select class="labPred"><option value="">predict…</option><option>Recharge</option><option>Start mission</option><option>Move closer</option></select></td><td class="labRes">–</td></tr></tbody></table></div><button class="btn teal" id="labRun">Run &amp; log tests</button><div class="feedback" id="labTestFeedback" role="status"></div><h4 style="margin-top:20px">Need help?</h4><p class="small-muted">Use the learning mat and code frame. Then rebuild one line from memory.</p><div class="button-row"><button class="btn small subtle" id="labFrame">Load code frame</button><button class="btn small subtle" id="labMem">Memory challenge</button><button class="btn small subtle" id="labSol">Worked solution</button></div><details><summary>Learning mat</summary><p style="margin-top:10px"><strong>Read:</strong> <code>name = int(input("prompt"))</code></p><p><strong>Choose one branch:</strong> <code>if condition:</code>, then <code>elif condition:</code>, then <code>else:</code>. Indent each print line by four spaces.</p><p><strong>Boundary checks:</strong> test 19%, 20%, 5 m and 6 m so you can tell which comparison includes the edge value.</p></details></div>
+      </div>
+      <div class="card" style="margin-top:18px"><h4>Bonus tests</h4><p class="instruction">Added “Already at target”? Check all four outcomes.</p><button class="btn teal" id="labBonus">Run bonus tests</button><div class="feedback" id="labBonusFeedback" role="status"></div></div>
+      <div class="button-row"><button class="btn teal" data-go="bonus">Next mission</button></div>
+    </section>
+
+    <section class="view" id="v-bonus">
+      <div class="mission-head"><div><p class="mission-label">Extension · Create and evaluate</p><h2>Bonus mission: the robot is already there</h2></div><span class="points-callout">Stretch challenge</span></div>
+      <div class="card"><p>Add <strong>Already at target</strong> for a distance of 0 when the battery is at least 20%. Keep <strong>Recharge</strong> as the first priority.</p><h4 style="margin-top:18px">1. Where should the new check go?</h4><div class="code-card"><div class="code-head"><span>Choose the slot</span><span>Python</span></div><pre class="code"># slot A
+if battery &lt; 20:
+    print("Recharge")
+# slot B
+elif distance &lt;= 5:
+    print("Start mission")
+# slot C
+else:
+    print("Move closer")</pre></div><div class="choice" data-choice-group="slot"><button data-value="A">Slot A — before Recharge</button><button data-value="B">Slot B — after Recharge, before Start mission</button><button data-value="C">Slot C — after Start mission</button></div><div class="feedback" id="slotfb" role="status"></div></div>
+      <div class="card" style="margin-top:18px"><h4>2. Create one test for each of the four outcomes</h4><p class="instruction">Type a battery and distance that would produce each outcome with the new rule in place.</p><div class="table-wrap"><table><thead><tr><th>Outcome</th><th>Battery %</th><th>Distance m</th><th>Check</th></tr></thead><tbody><tr><td>Recharge</td><td><input type="number" value="19" data-bat="0"></td><td><input type="number" value="4" data-dist="0"></td><td id="t4Res0">–</td></tr><tr><td>Already at target</td><td><input type="number" value="25" data-bat="1"></td><td><input type="number" value="0" data-dist="1"></td><td id="t4Res1">–</td></tr><tr><td>Start mission</td><td><input type="number" value="25" data-bat="2"></td><td><input type="number" value="5" data-dist="2"></td><td id="t4Res2">–</td></tr><tr><td>Move closer</td><td><input type="number" value="25" data-bat="3"></td><td><input type="number" value="8" data-dist="3"></td><td id="t4Res3">–</td></tr></tbody></table></div><button class="btn teal" id="t4Go" style="margin-top:12px">Check my tests</button><div class="feedback" id="t4Feedback" role="status"></div></div>
+      <div class="card" style="margin-top:18px"><h4>3. Which test would catch the new check being placed too late?</h4><div class="choice" data-choice-group="late"><button data-value="25-0">Battery 25%, distance 0 m</button><button data-value="19-0">Battery 19%, distance 0 m</button><button data-value="25-8">Battery 25%, distance 8 m</button><button data-value="20-5">Battery 20%, distance 5 m</button></div><div class="feedback" id="latefb" role="status"></div></div>
+      <div class="button-row"><button class="btn teal" data-go="exam">Next mission</button></div>
+    </section>
+
+    <section class="view" id="v-exam">
+      <div class="mission-head"><div><p class="mission-label">You do · Independent paper challenge</p><h2>Exam-style practice: museum kiosk <span class="token">[10]</span></h2></div><span class="points-callout">10 minutes · closed book</span></div>
+      <div class="card"><p class="instruction">Close the learning mat. Work on your own for 10 minutes, then mark it.</p><p>Write a Python program that asks for the visitor’s <strong>age</strong> and <strong>number of tickets</strong> as integers. Display exactly one message.</p><ul><li>If the visitor is under 12, display <strong>“Ask an adult”</strong>.</li><li>Otherwise, if they have zero tickets, display <strong>“Buy a ticket”</strong>.</li><li>Otherwise, display <strong>“Enter museum”</strong>.</li></ul></div>
+      <div class="gridwide" style="margin-top:18px">
+        <div class="card"><h4>Worksheet: trace three cases first</h4><div class="table-wrap"><table><thead><tr><th>Age</th><th>Tickets</th><th>Message</th></tr></thead><tbody><tr><td>8</td><td>2</td><td><select class="examPred"><option value="">choose…</option><option>Ask an adult</option><option>Buy a ticket</option><option>Enter museum</option></select></td></tr><tr><td>15</td><td>0</td><td><select class="examPred"><option value="">choose…</option><option>Ask an adult</option><option>Buy a ticket</option><option>Enter museum</option></select></td></tr><tr><td>15</td><td>2</td><td><select class="examPred"><option value="">choose…</option><option>Ask an adult</option><option>Buy a ticket</option><option>Enter museum</option></select></td></tr></tbody></table></div><button class="btn teal" id="examTrace" style="margin-top:12px">Check trace</button><div class="feedback" id="examTraceFeedback" role="status"></div><p class="small-muted" style="margin-top:20px">Marks follow a suggested scheme of ten checkpoints, written for this practice page.</p></div>
+        <div class="card"><label for="examEditor" class="small-muted">Python code editor</label><textarea id="examEditor" spellcheck="false"># Museum kiosk</textarea><div class="button-row"><button class="btn subtle" data-insert="examEditor" data-text="age = int(input(&quot;Age: &quot;))">Add age input</button><button class="btn subtle" data-insert="examEditor" data-text="tickets = int(input(&quot;Tickets: &quot;))">Add tickets input</button><button class="btn subtle" data-insert="examEditor" data-text="if age &lt; 12:">Add if</button></div><div class="grid2"><label>Age <input id="examAge" type="number" value="10"></label><label>Tickets <input id="examTickets" type="number" value="2"></label></div><div class="button-row"><button class="btn teal" id="examRun">Run once</button><button class="btn primary" id="examMark">Mark my answer</button></div><div class="output" id="examOutput"># output appears here</div><div class="feedback" id="examFeedback" role="status"></div></div>
+      </div>
+      <div class="card" style="margin-top:18px"><h4>Your mark</h4><div id="examMarkBreakdown">Press “Mark my answer” to see a breakdown.</div></div>
+      <div class="button-row"><button class="btn teal" data-go="exit">Next mission</button></div>
+    </section>
+
+    <section class="view" id="v-exit">
+      <div class="mission-head"><div><p class="mission-label">Exit ticket</p><h2>Show what you can do independently</h2></div><span class="points-callout">3 quick checks</span></div>
+      <div class="card"><h4>1. Battery 19%, distance 0 m. What prints and why?</h4><div class="choice" data-choice-group="ex1"><button data-value="Recharge">Recharge — 19 &lt; 20 is True, so the battery rule runs first and Python stops</button><button data-value="Start mission">Start mission — 0 m is close enough</button><button data-value="Already at target">Already at target — distance is 0</button><button data-value="Move closer">Move closer</button></div><div class="feedback" id="ex1fb" role="status"></div></div>
+      <div class="card" style="margin-top:16px"><h4>2. Battery 25%, distance 5 m. What prints and why?</h4><div class="choice" data-choice-group="ex2"><button data-value="Recharge">Recharge</button><button data-value="Start mission">Start mission — 25 &lt; 20 is False, then 5 &lt;= 5 is True</button><button data-value="Move closer">Move closer — 5 is not less than 5</button></div><div class="feedback" id="ex2fb" role="status"></div></div>
+      <div class="card" style="margin-top:16px"><h4>3. Write the Python line that reads an integer distance.</h4><input id="exitLine" type="text" style="width:min(100%,560px)" placeholder="Write one line of Python"><div class="button-row"><button class="btn teal" id="exitCheck">Check</button></div><div class="feedback" id="exitFeedback" role="status"></div></div>
+      <div class="button-row"><button class="btn teal" data-go="reflect">Next</button></div>
+    </section>
+
+    <section class="view" id="v-reflect">
+      <div class="mission-head"><div><p class="mission-label">Traffic-light feedback</p><h2>How confident are you?</h2></div><span class="points-callout">Your mission report</span></div>
+      <div class="choice tl" id="trafficLights">
+        <button class="green" data-value="green"><b>GREEN</b>I can write and test all three branches independently.</button>
+        <button class="amber" data-value="amber"><b>AMBER</b>I can get some cases working. My next check is ____.</button>
+        <button class="red" data-value="red"><b>RED</b>I need another example of ____.</button>
+      </div><div class="feedback" id="tlFeedback" role="status"></div>
+      <div class="report" style="margin-top:20px"><h3 id="reportTitle">Pilot · Cadet</h3><p id="reportStats">0 points · 0 of 33 stars · 0 of 11 missions complete · Boundary Blaster best: 0</p><div class="badge-list">★ Word Wizard　★ Bug Hunter　★ Controller Coder　★ Boundary Boss　★ Target Finder　★ Exam Ace　★ Mission Commander</div><div class="button-row"><button class="btn" id="copyReport">Copy my report</button><button class="btn subtle" id="resetProgress">Reset progress</button></div><div class="feedback" id="reportFeedback" role="status"></div></div>
+    </section>
+    <p class="footer-note">Robot Mission Control · Year 9 Computer Science · Selection in Python</p>
+  </main>
+  <script>
+    const missions = [
+      {id:"home",name:"Mission base",kicker:"Start here"},
+      {id:"warmup",name:"Fizz or Buzz",kicker:"Starter"},
+      {id:"words",name:"Vocabulary",kicker:"Keywords"},
+      {id:"input",name:"Input & int()",kicker:"I do"},
+      {id:"trace",name:"Predict & trace",kicker:"We do"},
+      {id:"complete",name:"Complete the code",kicker:"We do"},
+      {id:"briefing",name:"Mission briefing",kicker:"We do"},
+      {id:"debug",name:"Debug sprint",kicker:"You do"},
+      {id:"lab",name:"Code lab",kicker:"You do"},
+      {id:"bonus",name:"Bonus mission",kicker:"Extension"},
+      {id:"exam",name:"Exam practice",kicker:"You do"},
+      {id:"exit",name:"Exit ticket",kicker:"Check"},
+      {id:"reflect",name:"Reflect",kicker:"Feedback"}
+    ];
+    const missionIds = ["warmup","words","input","trace","complete","briefing","debug","lab","bonus","exam","exit"];
+    const words = [
+      ["integer","Integer","A whole number. int() converts input text to an integer."],
+      ["variable","Variable","A name such as battery that stores a value."],
+      ["condition","Condition","A test such as battery < 20 that gives True or False."],
+      ["selection","Selection","if, elif and else choose which branch runs."],
+      ["branch","Branch","A block of code that runs for a particular outcome."],
+      ["boundary","Boundary","An edge value to test, such as 20% or 5 m."],
+      ["indentation","Indentation","The spaces that show which lines belong to a branch."]
+    ];
+    const meanings = words.slice().reverse();
+    const saved = loadProgress();
+    let activeView = "home";
+    let selectedMatchWord = "";
+    let selectedMatchMeaning = "";
+    let matched = new Set(saved.matched || []);
+    let timerHandle = null;
+    let gameSeconds = 60;
+    let gameScore = 0;
+    let gamePair = null;
+    let isGameRunning = false;
+    let currentCaseAnswers = {};
+    let currentChoices = {};
+
+    function loadProgress() {
+      try {
+        const raw = localStorage.getItem("robotMissionControlProgress");
+        return raw ? JSON.parse(raw) : {pilot:"",points:0,stars:{},events:{},matched:[],best:0};
+      } catch (_) {
+        return {pilot:"",points:0,stars:{},events:{},matched:[],best:0};
+      }
+    }
+    function persist() {
+      saved.matched = Array.from(matched);
+      localStorage.setItem("robotMissionControlProgress", JSON.stringify(saved));
+      renderStats();
+    }
+    function credit(mission, key, points, star) {
+      const event = mission + ":" + key;
+      if (saved.events[event]) return;
+      saved.events[event] = true;
+      saved.points += points || 1;
+      if (star !== false) saved.stars[mission] = Math.min(3, (saved.stars[mission] || 0) + 1);
+      persist();
+    }
+    function renderStats() {
+      const stars = Object.values(saved.stars).reduce((a,b)=>a+b,0);
+      const complete = missionIds.filter(id => (saved.stars[id] || 0) >= 3).length;
+      document.getElementById("starCount").textContent = stars;
+      document.getElementById("pointCount").textContent = saved.points || 0;
+      document.getElementById("rankName").textContent = stars >= 25 ? "Mission Commander" : stars >= 14 ? "Pilot" : stars >= 6 ? "Navigator" : "Cadet";
+      document.getElementById("reportTitle").textContent = "Pilot · " + (saved.pilot || "Cadet");
+      document.getElementById("reportStats").textContent = (saved.points || 0) + " points · " + stars + " of 33 stars · " + complete + " of 11 missions complete · Boundary Blaster best: " + (saved.best || 0);
+      document.getElementById("blBest").textContent = saved.best || 0;
+      renderMap();
+    }
+    function renderNav() {
+      const nav = document.getElementById("nav");
+      nav.innerHTML = "";
+      missions.forEach(m => {
+        const btn = document.createElement("button");
+        btn.className = "navbtn" + (m.id === activeView ? " active" : "");
+        btn.textContent = m.name;
+        btn.setAttribute("data-go",m.id);
+        nav.appendChild(btn);
+      });
+    }
+    function renderMap() {
+      const map = document.getElementById("homeMap");
+      if (!map) return;
+      map.innerHTML = "";
+      missions.filter(m=>missionIds.includes(m.id)).forEach(m => {
+        const btn = document.createElement("button");
+        const n = saved.stars[m.id] || 0;
+        btn.className = "mapbtn";
+        btn.setAttribute("data-go",m.id);
+        btn.innerHTML = "<span class=\"map-kicker\">" + m.kicker + "</span><span class=\"map-title\">" + m.name + "</span><span class=\"map-stars\">" + "★".repeat(n) + "☆".repeat(3-n) + "</span>";
+        map.appendChild(btn);
+      });
+    }
+    function go(id) {
+      if (!document.getElementById("v-" + id)) return;
+      activeView = id;
+      document.querySelectorAll(".view").forEach(v => v.classList.toggle("active",v.id === "v-" + id));
+      renderNav();
+      const active = document.querySelector(".navbtn.active");
+      if (active) active.scrollIntoView({block:"nearest",inline:"center"});
+      if (id === "reflect") renderStats();
+      window.scrollTo({top:0,behavior:"smooth"});
+      if (id) history.replaceState(null,"","#" + id);
+    }
+    function showFeedback(id,msg,type) {
+      const el = document.getElementById(id);
+      if (!el) return;
+      el.textContent = msg;
+      el.className = "feedback show " + (type || "info");
+    }
+    function clearFeedback(id) {
+      const el=document.getElementById(id);
+      if (el) { el.textContent=""; el.className="feedback"; }
+    }
+    function setChoice(group,value,fbId,answer,success,clue,creditKey,mission) {
+      currentChoices[group] = value;
+      const container = document.querySelector('[data-choice-group="' + group + '"]');
+      if (container) container.querySelectorAll("button").forEach(b=>b.classList.toggle("chosen",b.dataset.value===value));
+      if (value === answer) {
+        if (fbId) showFeedback(fbId,success || "Correct. You have the right answer.", "good");
+        if (mission && creditKey) credit(mission,creditKey,1,true);
+        if (container) container.querySelectorAll("button").forEach(b=>{ if (b.dataset.value===answer) b.classList.add("correct"); });
+      } else if (fbId) {
+        showFeedback(fbId,clue || "Try again. Check the condition and test the boundary value.", "bad");
+        if (container) container.querySelectorAll("button").forEach(b=>{ if (b.dataset.value===answer) b.classList.remove("correct"); });
+      }
+    }
+    function currentRoute(battery,distance,bonus) {
+      if (battery < 20) return "Recharge";
+      if (bonus && distance === 0) return "Already at target";
+      if (distance <= 5) return "Start mission";
+      return "Move closer";
+    }
+    function reportRun(code,battery,distance,bonus) {
+      const ok = validController(code,bonus);
+      if (!ok.valid) return "⚠ Check your code: " + (!ok.hasBattery || !ok.hasDistance ? "read both values with int(input()). " : "") + (!ok.hasRecharge ? "add the battery rule first. " : "") + (!ok.hasDistanceRule ? "add the distance rule with elif. " : "") + (!ok.hasElse ? "finish with else. " : "") + (bonus&&!ok.hasBonus ? "add the distance == 0 check after Recharge and before Start mission. " : "");
+      return currentRoute(battery,distance,bonus);
+    }
+    function createVocabulary() {
+      const flip=document.getElementById("flipGrid");
+      words.forEach(([id,name,meaning])=>{
+        const b=document.createElement("button"); b.className="flip-card"; b.dataset.word=id; b.innerHTML=name+"<small>tap to flip</small>";
+        b.addEventListener("click",()=>{
+          const on=b.classList.toggle("flipped");
+          b.innerHTML=on ? name+"<small>"+meaning+"</small>" : name+"<small>tap to flip</small>";
+          if (words.every(w=>document.querySelector('[data-word="'+w[0]+'"]').classList.contains("flipped"))) credit("words","all-flipped",1,true);
+        });
+        flip.appendChild(b);
+      });
+      const left=document.getElementById("matchWords"), right=document.getElementById("matchMeanings");
+      words.forEach(([id,name])=>{
+        const b=document.createElement("button"); b.textContent=name; b.dataset.word=id; b.addEventListener("click",()=>selectMatchWord(id)); left.appendChild(b);
+      });
+      meanings.forEach(([id,name,meaning])=>{
+        const b=document.createElement("button"); b.textContent=meaning; b.dataset.meaning=id; b.addEventListener("click",()=>selectMatchMeaning(id)); right.appendChild(b);
+      });
+      refreshMatches();
+    }
+    function selectMatchWord(id) { if(matched.has(id))return; selectedMatchWord=id; refreshMatches(); compareMatch(); }
+    function selectMatchMeaning(id) { if(matched.has(id))return; selectedMatchMeaning=id; refreshMatches(); compareMatch(); }
+    function compareMatch() {
+      if(!selectedMatchWord||!selectedMatchMeaning)return;
+      if(selectedMatchWord===selectedMatchMeaning){
+        matched.add(selectedMatchWord);
+        saved.events["words:match-"+selectedMatchWord]=true;
+        saved.points=(saved.points||0)+1;
+        if(matched.size>=3 && !saved.events["words:matches-3"]){saved.events["words:matches-3"]=true;saved.stars.words=Math.min(3,(saved.stars.words||0)+1);}
+        if(matched.size>=5 && !saved.events["words:matches-5"]){saved.events["words:matches-5"]=true;saved.stars.words=Math.min(3,(saved.stars.words||0)+1);}
+        if(matched.size===7 && !saved.events["words:matches-7"]){saved.events["words:matches-7"]=true;saved.stars.words=Math.min(3,(saved.stars.words||0)+1);}
+        showFeedback("matchFeedback","Matched. " + matched.size + " of 7 words complete.","good");
+      } else showFeedback("matchFeedback","Not quite. Think about what the word describes, then try again.","bad");
+      selectedMatchWord="";selectedMatchMeaning="";persist();refreshMatches();
+    }
+    function refreshMatches(){
+      document.querySelectorAll("#matchWords button").forEach(b=>{b.classList.toggle("selected",b.dataset.word===selectedMatchWord);b.classList.toggle("matched",matched.has(b.dataset.word));});
+      document.querySelectorAll("#matchMeanings button").forEach(b=>{b.classList.toggle("selected",b.dataset.meaning===selectedMatchMeaning);b.classList.toggle("matched",matched.has(b.dataset.meaning));});
+    }
+    function insertAtCursor(id,text){
+      const ta=document.getElementById(id); if(!ta)return; const start=ta.selectionStart,end=ta.selectionEnd; const before=ta.value.slice(0,start),after=ta.value.slice(end); const needsNewline=before.length>0&&!before.endsWith("\n"); ta.value=before+(needsNewline?"\n":"")+text+"\n"+after; ta.focus(); ta.selectionStart=ta.selectionEnd=start+text.length+1;
+    }
+    document.addEventListener("click",ev=>{
+      const goBtn=ev.target.closest("[data-go]");
+      if(goBtn){go(goBtn.dataset.go);return;}
+      const insert=ev.target.closest("[data-insert]");
+      if(insert){insertAtCursor(insert.dataset.insert,insert.dataset.text.replaceAll("&quot;","\"").replaceAll("&lt;","<").replaceAll("&gt;",">"));return;}
+      const choice=ev.target.closest("[data-choice-group] button");
+      if(choice){handleChoice(choice);return;}
+    });
+    function handleChoice(btn){
+      const g=btn.closest("[data-choice-group]").dataset.choiceGroup;
+      const v=btn.dataset.value;
+      const cfg={
+        fz0:{answer:"Fizz",fb:"fz0fb",mission:"warmup",key:"q0",good:"Fizz — 19 is less than 20.",clue:"The result of 19 < 20 is True."},
+        fz1:{answer:"Buzz",fb:"fz1fb",mission:"warmup",key:"q1",good:"Buzz — 20 is not less than 20.",clue:"The strict < operator does not include equality."},
+        fz2:{answer:"Fizz",fb:"fz2fb",mission:"warmup",key:"q2",good:"Fizz — <= includes equality.",clue:"The line under < means “or equal to”."},
+        trWhy:{answer:"condition",fb:"trWhyfb",mission:"trace",key:"why",good:"Correct. The condition is False at the boundary, so Python runs else.",clue:"Check whether 3 is less than 3. The condition is not true."},
+        priority:{answer:"battery",fb:"priorityfb",mission:"briefing",key:"priority",good:"Correct. Python stops at the first True condition, so the battery rule wins.",clue:"The battery condition is checked first and it is True for 19%."},
+        slot:{answer:"B",fb:"slotfb",mission:"bonus",key:"slot",good:"Correct. Check distance == 0 after Recharge has been ruled out, before the broader distance <= 5 rule.",clue:"Keep Recharge first. The new check must run before the wider distance <= 5 check."},
+        late:{answer:"25-0",fb:"latefb",mission:"bonus",key:"late",good:"Correct. With battery 25 and distance 0, the broad distance <= 5 rule would run first if the new check were too late.",clue:"Choose a value that meets both distance == 0 and distance <= 5, after the battery check is False."},
+        ex1:{answer:"Recharge",fb:"ex1fb",mission:"exit",key:"q1",good:"Correct. 19 < 20 is True, so the battery rule runs first and Python stops.",clue:"The battery check is the first rule. Is 19 below 20?"},
+        ex2:{answer:"Start mission",fb:"ex2fb",mission:"exit",key:"q2",good:"Correct. Battery check is False, then 5 <= 5 is True.",clue:"5 is included by <=, and the battery rule is False."}
+      };
+      if(g==="caseA"||g==="caseB"||g==="caseC"){
+        currentCaseAnswers[g]=v;btn.parentElement.querySelectorAll("button").forEach(b=>b.classList.toggle("chosen",b===btn));return;
+      }
+      const c=cfg[g]; if(c)setChoice(g,v,c.fb,c.answer,c.good,c.clue,c.key,c.mission);
+      else if(g==="blChoice") answerBlaster(v,btn);
+    }
+    document.getElementById("pilotName").value=saved.pilot||"";
+    document.getElementById("pilotName").addEventListener("input",ev=>{saved.pilot=ev.target.value.trim();persist();});
+    document.getElementById("demoValue").addEventListener("input",updateDemo);
+    document.getElementById("demoInt").addEventListener("change",updateDemo);
+    function updateDemo(){
+      const v=document.getElementById("demoValue").value||"0"; const int=document.getElementById("demoInt").checked; const n=Number(v);
+      document.getElementById("demoPipe").textContent="input() gives "+(int?"text (str)":"text (str)")+"\n"+JSON.stringify(String(v))+" → "+(int?"int() gives a number\n"+n:"without int(), it stays text")+"\n"+(int?"battery + 1\n"+(n+1):"battery + 1\n"+String(v)+"1 (text concatenation)");
+    }
+    document.querySelectorAll('[data-choice-group="inQ1"] button').forEach(b=>b.addEventListener("click",()=>setChoice("inQ1",b.dataset.value,"inQ1fb","20","Correct. int() makes 19 a number, so 19 + 1 is 20.","Because input() gives text, int() converts it before addition.","q1","input")));
+    document.querySelectorAll('[data-choice-group="inQ2"] button').forEach(b=>b.addEventListener("click",()=>setChoice("inQ2",b.dataset.value,"inQ2fb","error","Correct. Without int(), Python cannot add a number to the text '19'.","Python will not add a string and an integer.","q2","input")));
+    document.getElementById("inRun").addEventListener("click",()=>{
+      const c=document.getElementById("inputEditor").value;const b=document.getElementById("inBattery").value;const d=document.getElementById("inDistance").value;let out=[];
+      if(!/battery\s*=\s*int\s*\(\s*input\s*\(/i.test(c)) {showFeedback("inFeedback","Check line 1: use int(input()) to convert the input text into a whole number.","bad");return;}
+      if(/print\s*\(\s*battery\s*\+\s*1\s*\)/i.test(c))out.push(String(Number(b)+1));
+      if(/distance\s*=\s*int\s*\(\s*input\s*\(/i.test(c)&&/print\s*\(\s*distance\s*\)/i.test(c))out.push(String(Number(d)));
+      document.getElementById("inOutput").textContent=out.length?out.join("\n"):"# no output: add print(distance) to display the second value";
+      if(/distance\s*=\s*int\s*\(\s*input\s*\(/i.test(c)&&/print\s*\(\s*distance\s*\)/i.test(c)){showFeedback("inFeedback","Both integer inputs run successfully. Your second value is displayed.","good");credit("input","build",1,true);}else showFeedback("inFeedback","Add distance = int(input(...)) and print(distance) to finish the task.","info");
+    });
+    document.getElementById("inHint").addEventListener("click",()=>showFeedback("inFeedback",'Use distance = int(input("Distance (m): ")) on its own line, then print(distance).',"info"));
+    const traceExpected=["Collect more tickets","Play the game","Play the game"];
+    document.getElementById("trRun").addEventListener("click",()=>{
+      let got=0;
+      [2,3,4].forEach((n,i)=>{
+        const result=n<3?"Collect more tickets":"Play the game";
+        document.getElementById("trRes"+i).textContent=result;
+        const select=document.getElementById("trPred"+i);
+        if(select.value===result){got++;credit("trace","case"+i,1,true);}
+      });
+      document.getElementById("trTrace").textContent="tickets = 2  →  Collect more tickets\n"+'tickets = 3  →  Play the game\n'+'tickets = 4  →  Play the game\n\nAt 3, 3 < 3 is False, so else runs.';
+      showFeedback("trFeedback",got===3?"All three predictions match the trace.":"You matched "+got+" of 3. Compare each value with tickets < 3.","info");
+    });
+    document.getElementById("cpRun").addEventListener("click",()=>{
+      const op=document.getElementById("cpOp").value,msg=document.getElementById("cpMsg").value;
+      const correct=op==="<"&&msg==="Keep collecting";
+      [4,5,6].forEach((n,i)=>{
+        const display=(op && msg) ? ((op==="<" ? n<5 : op==="<=" ? n<=5 : op===">" ? n>5 : op===">=" ? n>=5 : op==="==" ? n===5 : false) ? msg : "Claim a prize") : "–";
+        document.getElementById("cpRes"+n).textContent=display;
+        if(display===(n===4?"Keep collecting":"Claim a prize"))credit("complete","case"+n,1,true);
+      });
+      showFeedback("cpFeedback",correct?"Correct. With < 5, 4 stays in the first branch and 5 reaches the prize branch.":"Check the boundary. You need < and Keep collecting for the first branch.","info");
+    });
+    function updateSim(){
+      const b=Number(document.getElementById("simBattery").value),d=Number(document.getElementById("simDistance").value);
+      document.getElementById("simBatteryText").textContent=b;document.getElementById("simBatteryOut").textContent=b+"%";document.getElementById("simBatteryBar").style.width=b+"%";document.getElementById("simDistanceOut").textContent=d+" m";document.getElementById("simRover").style.left=(23+d*5.2)+"%";
+      document.getElementById("simState").textContent="NEXT: "+currentRoute(b,d,document.getElementById("simBonus").checked).toUpperCase();
+    }
+    document.getElementById("simBattery").addEventListener("input",updateSim);
+    document.getElementById("simDistance").addEventListener("input",updateSim);
+    document.getElementById("simBonus").addEventListener("change",updateSim);
+    document.getElementById("simGo").addEventListener("click",()=>{
+      const b=Number(document.getElementById("simBattery").value),d=Number(document.getElementById("simDistance").value),bonus=document.getElementById("simBonus").checked,route=currentRoute(b,d,bonus);
+      document.getElementById("simState").textContent=route.toUpperCase();
+      document.getElementById("simRover").style.left=route==="Start mission"||route==="Already at target"?"78%":route==="Move closer"?"55%":"30%";
+      const s=[];
+      s.push("1  Rule 1: is "+b+" < 20?  "+(b<20?"True → "+(route==="Recharge"?"Recharge. Stop.":"stop."):"False → check the next rule."));
+      if(b>=20&&bonus){s.push("2  Bonus rule: is "+d+" == 0?  "+(d===0?"True → Already at target. Stop.":"False → check the next rule."));}
+      else if(b>=20)s.push("2  Rule 2: is "+d+" <= 5?  "+(d<=5?"True → Start mission. Stop.":"False → next rule."));
+      if(route==="Move closer")s.push("3  Rule 3: else → Move closer.");
+      document.getElementById("simSteps").innerHTML=s.map(x=>"<li>"+x+"</li>").join("");
+      showFeedback("simFeedback","The rover’s command is "+route+". Python checks each branch in order and stops at the first True condition.","good");
+      credit("briefing","sim",1,true);
+    });
+    document.getElementById("caseReveal").addEventListener("click",()=>{
+      const expected={caseA:"Recharge",caseB:"Start mission",caseC:"Move closer"};let got=0;
+      Object.keys(expected).forEach(k=>{const g=k.slice(-1);const c=document.querySelector('[data-choice-group="'+k+'"]');const val=currentCaseAnswers[k];if(val===expected[k]){got++;credit("briefing","case-"+g,1,true);c.querySelectorAll("button").forEach(b=>{if(b.dataset.value===expected[k])b.classList.add("correct");});}else if(c){c.querySelectorAll("button").forEach(b=>{if(b.dataset.value===expected[k])b.classList.add("correct");});}});
+      showFeedback("caseFeedback",got===3?"All three are correct. Case A checks Recharge first; B uses the inclusive 5 m boundary; C reaches else.":"You got "+got+" of 3. Compare the battery rule first, then the distance rule.","info");
+    });
+    document.getElementById("blStart").addEventListener("click",startBlaster);
+    function startBlaster(){
+      clearInterval(timerHandle);gameSeconds=60;gameScore=0;isGameRunning=true;document.getElementById("blTimer").textContent="60s";document.getElementById("blGame").classList.remove("hidden");showFeedback("blFeedback","Choose the command for this rover.","info");nextBlaster();
+      timerHandle=setInterval(()=>{gameSeconds--;document.getElementById("blTimer").textContent=gameSeconds+"s";if(gameSeconds<=0){clearInterval(timerHandle);isGameRunning=false;document.getElementById("blCase").textContent="Time. You scored "+gameScore+".";document.getElementById("blTimer").textContent="0s";if(gameScore>(saved.best||0)){saved.best=gameScore;persist();}credit("briefing","game",1,true);showFeedback("blFeedback","Game over. Best score: "+saved.best+".","good");}},1000);
+    }
+    function nextBlaster(){const cases=[[19,4],[20,5],[20,6],[19,5],[25,0],[20,4],[18,10],[25,8],[20,0],[19,6]];gamePair=cases[Math.floor(Math.random()*cases.length)];document.getElementById("blCase").textContent="Battery "+gamePair[0]+"%, distance "+gamePair[1]+" m — which command?";document.querySelectorAll('[data-choice-group="blChoice"] button').forEach(b=>b.classList.remove("chosen","correct","incorrect"));}
+    function answerBlaster(v,btn){if(!isGameRunning||!gamePair)return;const expected=currentRoute(gamePair[0],gamePair[1],false);if(v===expected){gameScore++;showFeedback("blFeedback","Correct — "+expected+". Score: "+gameScore,"good");}else showFeedback("blFeedback","Not quite. Check the first True condition. Score: "+gameScore,"bad");nextBlaster();}
+    const debugStart='steps = input("Steps: ")\nif steps <= 5\nprint("Nearby")\nelse:\n    print("Far away")';
+    function debugStatus(){
+      const c=document.getElementById("dbEditor").value;
+      const flags=[/steps\s*=\s*int\s*\(\s*input\s*\(/.test(c),/if\s+steps\s*<=\s*5\s*:/.test(c),/^\s{4}print\s*\(\s*["']Nearby["']\s*\)/m.test(c)];
+      flags.forEach((f,i)=>{const el=document.getElementById("dbTick"+i);el.textContent=f?"✓":"○";el.classList.toggle("done",f);});
+      return flags;
+    }
+    document.getElementById("dbEditor").addEventListener("input",debugStatus);
+    document.getElementById("dbRun").addEventListener("click",()=>{
+      const f=debugStatus(),c=document.getElementById("dbEditor").value;const body=/^\s{4}print\s*\(\s*["']Far away["']\s*\)/m.test(c);
+      if(f.every(Boolean)&&body){document.getElementById("dbOutput").textContent="Steps: 5 → Nearby\nSteps: 6 → Far away";showFeedback("dbFeedback","All three faults are fixed. The boundary value 5 is Nearby; 6 is Far away.","good");credit("debug","fault1",1,true);credit("debug","fault2",1,true);credit("debug","fault3",1,true);}
+      else {document.getElementById("dbOutput").textContent="⚠ Python could not run both boundary tests yet.";showFeedback("dbFeedback","Use int(input()), add the colon after the condition, and indent each print statement by four spaces.","bad");f.forEach((ok,i)=>{if(ok)credit("debug","fault"+(i+1),1,true);});}
+    });
+    document.getElementById("dbHint").addEventListener("click",()=>showFeedback("dbFeedback",'Three fixes: steps = int(input("Steps: ")), add : after if steps <= 5, and indent print("Nearby") by four spaces.',"info"));
+    document.getElementById("dbReset").addEventListener("click",()=>{document.getElementById("dbEditor").value=debugStart;document.getElementById("dbOutput").textContent="# output appears here";clearFeedback("dbFeedback");debugStatus();});
+    const frameCode='# Robot controller\nbattery = int(input("Battery (%): "))\ndistance = int(input("Distance (m): "))\n\nif battery < 20:\n    print("Recharge")\nelif distance <= 5:\n    print("Start mission")\nelse:\n    print("Move closer")';
+    const solutionCode=frameCode;
+    function validController(code,bonus) {
+      const c=code.toLowerCase();
+      const hasBattery=/battery\s*=\s*int\s*\(\s*input\s*\(/.test(c);
+      const hasDistance=/distance\s*=\s*int\s*\(\s*input\s*\(/.test(c);
+      const hasRecharge=/if\s+battery\s*<\s*20\s*:/.test(c);
+      const hasDistanceRule=/elif\s+distance\s*<=\s*5\s*:/.test(c);
+      const hasElse=/else\s*:/.test(c);
+      const hasBonus=/elif\s+distance\s*==\s*0\s*:/.test(c)||/elif\s+distance\s*<=\s*0\s*:/.test(c);
+      return {valid:hasBattery&&hasDistance&&hasRecharge&&hasDistanceRule&&hasElse&&(!bonus||hasBonus),hasBattery,hasDistance,hasRecharge,hasDistanceRule,hasElse,hasBonus};
+    }
+    document.getElementById("labOne").addEventListener("click",()=>{
+      const code=document.getElementById("labEditor").value,b=Number(document.getElementById("labBattery").value),d=Number(document.getElementById("labDistance").value),result=reportRun(code,b,d,false);
+      document.getElementById("labOutput").textContent=result;
+      if(result.startsWith("⚠"))showFeedback("labFeedback",result,"bad");else {showFeedback("labFeedback","Controller output: "+result,"good");credit("lab","run-once",1,true);}
+    });
+    document.getElementById("labRun").addEventListener("click",()=>{
+      const code=document.getElementById("labEditor").value, rows=[[19,4],[20,5],[20,6]], selects=[...document.querySelectorAll(".labPred")], results=[...document.querySelectorAll(".labRes")];let got=0;
+      rows.forEach((x,i)=>{const result=reportRun(code,x[0],x[1],false);results[i].textContent=result;if(result===currentRoute(x[0],x[1],false)&&selects[i].value===result){got++;credit("lab","test"+i,1,true);}});
+      showFeedback("labTestFeedback",got===3?"All three tests passed.":"You matched "+got+" of 3. Complete the controller and check your predictions.","info");
+    });
+    document.getElementById("labFrame").addEventListener("click",()=>{document.getElementById("labEditor").value=frameCode;showFeedback("labFeedback","Code frame loaded. Read both values, then write the branches in order.","info");});
+    document.getElementById("labMem").addEventListener("click",()=>{document.getElementById("labEditor").value='# Robot controller\nbattery = int(input("Battery (%): "))\ndistance = int(input("Distance (m): "))\n\nif battery < 20:\n    print("________")\nelif distance <= 5:\n    print("________")\nelse:\n    print("________")';showFeedback("labFeedback","Memory challenge: fill the three messages without looking at the worked solution.","info");});
+    document.getElementById("labSol").addEventListener("click",()=>{document.getElementById("labEditor").value=solutionCode;showFeedback("labFeedback","Worked solution loaded. Change the test values and explain why each branch runs.","info");});
+    document.getElementById("labBonus").addEventListener("click",()=>{
+      const code=document.getElementById("labEditor").value,tests=[[19,4,"Recharge"],[25,0,"Already at target"],[25,5,"Start mission"],[25,8,"Move closer"]];const ok=validController(code,true);
+      if(!ok.valid){showFeedback("labBonusFeedback","Add the distance == 0 branch after Recharge and before distance <= 5. Then check all four cases.","bad");return;}
+      const passed=tests.every(t=>reportRun(code,t[0],t[1],true)===t[2]);showFeedback("labBonusFeedback",passed?"All four bonus outcomes pass. The battery rule keeps priority.":"Check the order of your new rule and all four boundary cases.",passed?"good":"bad");if(passed)credit("lab","bonus",1,true);
+    });
+    document.getElementById("t4Go").addEventListener("click",()=>{
+      const bats=[...document.querySelectorAll("[data-bat]")],dists=[...document.querySelectorAll("[data-dist]")],expected=["Recharge","Already at target","Start mission","Move closer"];let got=0;
+      expected.forEach((out,i)=>{const b=Number(bats[i].value),d=Number(dists[i].value),actual=currentRoute(b,d,true),ok=actual===out;document.getElementById("t4Res"+i).textContent=ok?"✓ "+actual:"Try "+actual;if(ok)got++;});
+      if(got===4)credit("bonus","tests",1,true);
+      showFeedback("t4Feedback",got===4?"All four tests match their outcomes.":"You have "+got+" of 4. Check battery < 20 first, then distance == 0, then distance <= 5.","info");
+    });
+    function examMessage(age,tickets){if(age<12)return "Ask an adult";if(tickets===0)return "Buy a ticket";return "Enter museum";}
+    document.getElementById("examTrace").addEventListener("click",()=>{
+      const expected=["Ask an adult","Buy a ticket","Enter museum"],sel=[...document.querySelectorAll(".examPred")];let got=0;
+      sel.forEach((s,i)=>{if(s.value===expected[i]){got++;credit("exam","trace"+i,1,true);}});
+      showFeedback("examTraceFeedback",got===3?"All three cases are correct. The under-12 rule takes priority.":"You matched "+got+" of 3. Check the age condition before checking tickets.","info");
+    });
+    document.getElementById("examRun").addEventListener("click",()=>{
+      const c=document.getElementById("examEditor").value,age=Number(document.getElementById("examAge").value),tickets=Number(document.getElementById("examTickets").value);
+      if(!/age\s*=\s*int\s*\(\s*input\s*\(/i.test(c)||!/tickets\s*=\s*int\s*\(\s*input\s*\(/i.test(c)){document.getElementById("examOutput").textContent="⚠ Read age and tickets as integers first.";showFeedback("examFeedback","The program needs both integer inputs.","bad");return;}
+      if(!/if\s+age\s*<\s*12\s*:/i.test(c)||!/elif\s+tickets\s*==\s*0\s*:/i.test(c)||!/else\s*:/i.test(c)){document.getElementById("examOutput").textContent="⚠ Check your if, elif and else branches.";showFeedback("examFeedback","Check the conditions, their order and the colon at the end of each branch.","bad");return;}
+      const out=examMessage(age,tickets);document.getElementById("examOutput").textContent=out;showFeedback("examFeedback","The kiosk displays: "+out,"good");
+    });
+    document.getElementById("examMark").addEventListener("click",()=>{
+      const c=document.getElementById("examEditor").value,low=c.toLowerCase();
+      const criteria=[
+        /age\s*=\s*int\s*\(\s*input\s*\(/.test(low),
+        /tickets\s*=\s*int\s*\(\s*input\s*\(/.test(low),
+        /if\s+age\s*<\s*12\s*:/.test(low),
+        /print\s*\(\s*["']ask an adult["']\s*\)/.test(low),
+        /elif\s+tickets\s*==\s*0\s*:/.test(low),
+        /print\s*\(\s*["']buy a ticket["']\s*\)/.test(low),
+        /else\s*:/.test(low),
+        /print\s*\(\s*["']enter museum["']\s*\)/.test(low),
+        /^\s{4}print\s*\(/m.test(c),
+        !/print\s*\(\s*["']ask an adult["']\s*\)\s*\n\s*print/m.test(low)
+      ];
+      const mark=criteria.filter(Boolean).length;
+      document.getElementById("examMarkBreakdown").innerHTML="<p><strong>"+mark / 10 * 10+"/10 checkpoints</strong></p><ul>"+criteria.map((ok,i)=>"<li>"+(ok?"✓":"○")+" "+["Read age as an integer","Read ticket count as an integer","Check under 12 first","Display Ask an adult","Otherwise check zero tickets","Display Buy a ticket","Use a final else branch","Display Enter museum","Indent branch outputs","Display exactly one message"][i]+"</li>").join("")+"</ul>";
+      if(mark>=6)credit("exam","mark",1,true);
+      if(mark===10){credit("exam","mark2",1,true);credit("exam","mark3",1,true);}
+      showFeedback("examFeedback","Suggested mark: "+mark+"/10. Use the checklist to improve one checkpoint at a time.",mark>=8?"good":"info");
+    });
+    document.getElementById("exitCheck").addEventListener("click",()=>{
+      const v=document.getElementById("exitLine").value.trim().replaceAll(" ","").toLowerCase();
+      const ok=/^distance=int\(input\(["'].*["']\)\)$/.test(v);
+      if(ok){showFeedback("exitFeedback","Correct. distance = int(input(...)) reads the input as a whole number.","good");credit("exit","q3",1,true);}
+      else showFeedback("exitFeedback",'Try: distance = int(input("Distance (m): ")). input() returns text, so int() converts it.',"bad");
+    });
+    document.getElementById("trafficLights").addEventListener("click",ev=>{
+      const b=ev.target.closest("button");if(!b)return;document.querySelectorAll("#trafficLights button").forEach(x=>x.classList.toggle("selected",x===b));showFeedback("tlFeedback","Confidence recorded. Use your mission report to choose your next revision step.","good");
+    });
+    document.getElementById("copyReport").addEventListener("click",async()=>{
+      const text=document.getElementById("reportTitle").textContent+"\n"+document.getElementById("reportStats").textContent;
+      try{await navigator.clipboard.writeText(text);showFeedback("reportFeedback","Mission report copied to your clipboard.","good");}
+      catch(_){showFeedback("reportFeedback",text,"info");}
+    });
+    document.getElementById("resetProgress").addEventListener("click",()=>{
+      if(!confirm("Reset all Robot Mission Control progress on this device?"))return;
+      localStorage.removeItem("robotMissionControlProgress");location.reload();
+    });
+    function initFromHash(){
+      const h=location.hash.slice(1);
+      if(h&&document.getElementById("v-"+h))go(h);
+    }
+    renderNav();renderStats();createVocabulary();updateDemo();updateSim();debugStatus();initFromHash();
+  </script>
+</body>
+</html>
