@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:08.000
+1. Two possible states. Logic gates use binary inputs and outputs: 0 means False; 1 means True. Follow each wire into the symbol. Diagram: AND with input 1 and 1 gives output 1.
+
+2
+00:00:08.000 --> 00:00:16.000
+2. AND needs both. AND outputs 1 only when both inputs are 1. A zero on either input makes the output zero. Rows A, B, output: 0, 0, 0; 0, 1, 0; 1, 0, 0; 1, 1, 1
+
+3
+00:00:16.000 --> 00:00:24.000
+3. OR needs at least one. OR outputs 1 when either input, or both inputs, are 1. Only two zero inputs give zero. Rows A, B, output: 0, 0, 0; 0, 1, 1; 1, 0, 1; 1, 1, 1
+
+4
+00:00:24.000 --> 00:00:32.000
+4. NOT flips one input. NOT has one input. It changes 0 into 1 and 1 into 0. The small circle means inversion. Diagram: NOT with input 0 gives output 1.
+
+5
+00:00:32.000 --> 00:00:40.000
+5. Build a truth table. List every input combination systematically: 00, 01, 10, 11. Then apply the gate rule to each row. Diagram: OR with input 1 and 0 gives output 1.

@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:08.000
+1. Compare two values. Comparisons produce a Boolean result: True or False. Read the expression from left to right. >: Greater than; <: Less than
+
+2
+00:00:08.000 --> 00:00:16.000
+2. Include the boundary. The equals bar includes the boundary itself. An exact match makes >= and <= True. >=: Greater than or equal to; <=: Less than or equal to
+
+3
+00:00:16.000 --> 00:00:24.000
+3. Equal or different?. Python uses == to test equality and != to test difference. One = sign is assignment. ==: Equal to; !=: Not equal to; =: Store a value
+
+4
+00:00:24.000 --> 00:00:32.000
+4. Evaluate carefully. Substitute the actual values. Check the equality boundary before you decide True or False. Code: print(8 >= 8) print(8 > 8) print(8 != 5). Output/check: True False True
+
+5
+00:00:32.000 --> 00:00:40.000
+5. Use a condition. Write the comparison after if or while. Finish the header with a colon and indent the body. Code: score = 8 if score != 5:     print("Different"). Output/check: Different

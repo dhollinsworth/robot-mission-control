@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:08.000
+1. Whole or decimal?. An integer stores a whole number. A float stores a number with a fractional part or decimal representation. Integer: -6, 0, 28; Float: 3.75, 11.0
+
+2
+00:00:08.000 --> 00:00:16.000
+2. Text or truth?. A string stores text inside quotes. A Boolean stores True or False, without quotes. String: "Mina", "28"; Boolean: True, False
+
+3
+00:00:16.000 --> 00:00:24.000
+3. Digits can be text. The quotes matter. "9" and "2" are strings. Adding them joins the text instead of doing arithmetic. Code: print("9" + "2") print(9 + 2). Output/check: 92 11
+
+4
+00:00:24.000 --> 00:00:32.000
+4. Convert for arithmetic. input() gives a string. Convert suitable text with int() for whole numbers or float() for decimal numbers. Code: count = int("9") price = float("3.75"). Output/check: count: integer   price: float
+
+5
+00:00:32.000 --> 00:00:40.000
+5. Choose a sensible type. Match the type to the information. A count, a measurement, a label and a yes/no state need different types. Books counted: Integer; Mass in kg: Float; Book title: String; Available?: Boolean

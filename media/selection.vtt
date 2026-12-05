@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:08.000
+1. Read a whole number. Selection means choosing which block runs. Begin by reading the value you will test. Code: level = int(input("Level? ")). Output/check: Example input: 40
+
+2
+00:00:08.000 --> 00:00:16.000
+2. Test the first case. if tests a condition. Run its indented block only when the condition is True. Code: if level > 40:     print("High"). Output/check: 40 > 40 is False
+
+3
+00:00:16.000 --> 00:00:24.000
+3. Test another case. elif means "otherwise, if". Test equality with ==, using two equals signs. Code: elif level == 40:     print("On target"). Output/check: 40 == 40 is True
+
+4
+00:00:24.000 --> 00:00:32.000
+4. Cover what remains. else has no condition. It handles the remaining case. Only one branch of this chain runs. Code: if level > 40:     print("High") elif level == 40:     print("On target") else:     print("Low"). Output/check: On target
+
+5
+00:00:32.000 --> 00:00:40.000
+5. Test all branches. Try a value above 40, exactly 40, and below 40. With two inputs, test each direction and equality. 41, 40, 39. High     On target     Low

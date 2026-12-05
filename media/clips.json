@@ -1,0 +1,249 @@
+[
+  {
+    "id": "basics",
+    "title": "Your first Python program",
+    "question": "Why does input() need int() before whole-number arithmetic?",
+    "answer": "input() returns text. int() converts suitable text into an integer so + adds numbers.",
+    "topic": "basics",
+    "seconds": 40,
+    "src": "media/basics.mp4",
+    "poster": "media/basics.webp",
+    "captions": "media/basics.vtt",
+    "transcript": [
+      "1. Store a value. A variable is a named place for a value. The = sign stores the value on the right. Code: distance = 14\nprint(distance). Output/check: 14",
+      "2. Ask the user. input() pauses for an answer. Its result is text, even when you type digits. Code: distance = input(\"Distance? \"). Output/check: Typing 14 gives the string \"14\"",
+      "3. Convert the answer. Wrap input() in int() when you need a whole number. Keep every closing bracket. Code: distance = int(input(\"Distance? \")). Output/check: Now distance holds the integer 14",
+      "4. Calculate. Addition uses +. Division uses /. A variable can store the result of a calculation. Code: total = 14 + 8\naverage = total / 2\nprint(average). Output/check: 11.0",
+      "5. Predict, run, check. Predict the output first. Then run the program. If it differs, trace one line at a time. Code: cost = 7\nquantity = 3\nprint(cost * quantity). Output/check: Prediction: 21"
+    ],
+    "silent": true
+  },
+  {
+    "id": "for-loops",
+    "title": "For loops: count each turn",
+    "question": "What values does range(2, 6) give?",
+    "answer": "2, 3, 4 and 5. The stop value 6 is excluded.",
+    "topic": "for-loops",
+    "seconds": 40,
+    "src": "media/for-loops.mp4",
+    "poster": "media/for-loops.webp",
+    "captions": "media/for-loops.vtt",
+    "transcript": [
+      "1. Choose a fixed count. A for loop repeats its indented body for each value in a sequence. Code: for lap in range(2, 6):\n    print(lap). Output/check: Four turns",
+      "2. Read the range. range(start, stop) includes start and stops before stop. Here the values are 2, 3, 4 and 5. 2, 3, 4, 5. 6 is the stopping boundary",
+      "3. Trace the variable. On the first turn lap is 2. On the next turn it becomes 3. The same print line runs again. Code: for lap in range(2, 6):\n    print(lap). Output/check: 2\n3\n4\n5",
+      "4. Respect the block. The colon begins the loop block. Indentation shows which instructions repeat. Code: for turn in range(2):\n    print(\"Move\")\nprint(\"Done\"). Output/check: Move\nMove\nDone",
+      "5. Check the boundary. With one argument, range(stop) starts at zero. range(6) has six values: 0 through 5. 0, 1, 2, 3, 4, 5. Six values, not seven"
+    ],
+    "silent": true
+  },
+  {
+    "id": "while-loops",
+    "title": "While loops: know when to stop",
+    "question": "Why must a counting while loop usually update its counter?",
+    "answer": "The update can make the condition false. Without it, the loop may never finish.",
+    "topic": "while-loops",
+    "seconds": 40,
+    "src": "media/while-loops.mp4",
+    "poster": "media/while-loops.webp",
+    "captions": "media/while-loops.vtt",
+    "transcript": [
+      "1. Start with a value. A while loop checks its condition before every turn. Set a starting value first. Code: fuel = 6\nwhile fuel >= 2:\n    print(fuel)\n    fuel = fuel - 2. Output/check: Start: fuel is 6",
+      "2. Check before running. 6 >= 2 is True, so print 6 and subtract 2. The counter becomes 4. 6, 4, 2. Subtract 2 after each print",
+      "3. Check again. The body prints 4, then 2. After that the counter is 0. Now 0 >= 2 is False. Code: fuel = 6\nwhile fuel >= 2:\n    print(fuel)\n    fuel = fuel - 2. Output/check: 6\n4\n2",
+      "4. Stop on False. When the condition is False, Python skips the loop body and continues after it.Check condition Then: True: run body + update Then: False: leave the loop",
+      "5. Avoid endless loops. If the counter never changes, the condition can stay True forever. Use Stop if a run does not finish. Code: fuel = 6\nwhile fuel >= 2:\n    print(fuel)\n    # Missing update!. Output/check: This keeps printing 6"
+    ],
+    "silent": true
+  },
+  {
+    "id": "selection",
+    "title": "Make decisions with Python",
+    "question": "Why must a comparison program test the equal case too?",
+    "answer": "Neither value is greater when they are equal. An equality branch gives the correct result for that case.",
+    "topic": "selection",
+    "seconds": 40,
+    "src": "media/selection.mp4",
+    "poster": "media/selection.webp",
+    "captions": "media/selection.vtt",
+    "transcript": [
+      "1. Read a whole number. Selection means choosing which block runs. Begin by reading the value you will test. Code: level = int(input(\"Level? \")). Output/check: Example input: 40",
+      "2. Test the first case. if tests a condition. Run its indented block only when the condition is True. Code: if level > 40:\n    print(\"High\"). Output/check: 40 > 40 is False",
+      "3. Test another case. elif means \"otherwise, if\". Test equality with ==, using two equals signs. Code: elif level == 40:\n    print(\"On target\"). Output/check: 40 == 40 is True",
+      "4. Cover what remains. else has no condition. It handles the remaining case. Only one branch of this chain runs. Code: if level > 40:\n    print(\"High\")\nelif level == 40:\n    print(\"On target\")\nelse:\n    print(\"Low\"). Output/check: On target",
+      "5. Test all branches. Try a value above 40, exactly 40, and below 40. With two inputs, test each direction and equality. 41, 40, 39. High     On target     Low"
+    ],
+    "silent": true
+  },
+  {
+    "id": "data-types",
+    "title": "Data types change behaviour",
+    "question": "What is the difference between 9 + 2 and \"9\" + \"2\"?",
+    "answer": "9 + 2 gives the integer 11. \"9\" + \"2\" joins the strings and gives \"92\".",
+    "topic": "data-types",
+    "seconds": 40,
+    "src": "media/data-types.mp4",
+    "poster": "media/data-types.webp",
+    "captions": "media/data-types.vtt",
+    "transcript": [
+      "1. Whole or decimal?. An integer stores a whole number. A float stores a number with a fractional part or decimal representation. Integer: -6, 0, 28; Float: 3.75, 11.0",
+      "2. Text or truth?. A string stores text inside quotes. A Boolean stores True or False, without quotes. String: \"Mina\", \"28\"; Boolean: True, False",
+      "3. Digits can be text. The quotes matter. \"9\" and \"2\" are strings. Adding them joins the text instead of doing arithmetic. Code: print(\"9\" + \"2\")\nprint(9 + 2). Output/check: 92\n11",
+      "4. Convert for arithmetic. input() gives a string. Convert suitable text with int() for whole numbers or float() for decimal numbers. Code: count = int(\"9\")\nprice = float(\"3.75\"). Output/check: count: integer   price: float",
+      "5. Choose a sensible type. Match the type to the information. A count, a measurement, a label and a yes/no state need different types. Books counted: Integer; Mass in kg: Float; Book title: String; Available?: Boolean"
+    ],
+    "silent": true
+  },
+  {
+    "id": "operators",
+    "title": "Read comparison operators",
+    "question": "Which operator means \"not equal to\" in Python?",
+    "answer": "!= means not equal to. == tests equality; = stores a value.",
+    "topic": "operators",
+    "seconds": 40,
+    "src": "media/operators.mp4",
+    "poster": "media/operators.webp",
+    "captions": "media/operators.vtt",
+    "transcript": [
+      "1. Compare two values. Comparisons produce a Boolean result: True or False. Read the expression from left to right. >: Greater than; <: Less than",
+      "2. Include the boundary. The equals bar includes the boundary itself. An exact match makes >= and <= True. >=: Greater than or equal to; <=: Less than or equal to",
+      "3. Equal or different?. Python uses == to test equality and != to test difference. One = sign is assignment. ==: Equal to; !=: Not equal to; =: Store a value",
+      "4. Evaluate carefully. Substitute the actual values. Check the equality boundary before you decide True or False. Code: print(8 >= 8)\nprint(8 > 8)\nprint(8 != 5). Output/check: True\nFalse\nTrue",
+      "5. Use a condition. Write the comparison after if or while. Finish the header with a colon and indent the body. Code: score = 8\nif score != 5:\n    print(\"Different\"). Output/check: Different"
+    ],
+    "silent": true
+  },
+  {
+    "id": "logic-gates",
+    "title": "AND, OR and NOT",
+    "question": "If A = 1 and B = 0, what do AND and OR output?",
+    "answer": "AND outputs 0 because both inputs are not 1. OR outputs 1 because at least one input is 1.",
+    "topic": "logic-gates",
+    "seconds": 40,
+    "src": "media/logic-gates.mp4",
+    "poster": "media/logic-gates.webp",
+    "captions": "media/logic-gates.vtt",
+    "transcript": [
+      "1. Two possible states. Logic gates use binary inputs and outputs: 0 means False; 1 means True. Follow each wire into the symbol. Diagram: AND with input 1 and 1 gives output 1.",
+      "2. AND needs both. AND outputs 1 only when both inputs are 1. A zero on either input makes the output zero. Rows A, B, output: 0, 0, 0; 0, 1, 0; 1, 0, 0; 1, 1, 1",
+      "3. OR needs at least one. OR outputs 1 when either input, or both inputs, are 1. Only two zero inputs give zero. Rows A, B, output: 0, 0, 0; 0, 1, 1; 1, 0, 1; 1, 1, 1",
+      "4. NOT flips one input. NOT has one input. It changes 0 into 1 and 1 into 0. The small circle means inversion. Diagram: NOT with input 0 gives output 1.",
+      "5. Build a truth table. List every input combination systematically: 00, 01, 10, 11. Then apply the gate rule to each row. Diagram: OR with input 1 and 0 gives output 1."
+    ],
+    "silent": true
+  },
+  {
+    "id": "binary-denary",
+    "title": "Turn binary into denary",
+    "question": "What is 00010101 in denary?",
+    "answer": "21, because the 1 bits select 16 + 4 + 1.",
+    "topic": "binary-denary",
+    "seconds": 40,
+    "src": "media/binary-denary.mp4",
+    "poster": "media/binary-denary.webp",
+    "captions": "media/binary-denary.vtt",
+    "transcript": [
+      "1. Label the columns. Each place is worth twice the one to its right. For eight bits, the weights run from 128 down to 1. Place values: 128, 64, 32, 16, 8, 4, 2, 1. Bits: 00010101",
+      "2. Read the 1 bits. A 1 includes its place value. A 0 contributes nothing. Line each bit up carefully with its column. Place values: 128, 64, 32, 16, 8, 4, 2, 1. Bits: 00010101",
+      "3. Select the weights. Here the 1 bits sit under 16, 4 and 1. Ignore the columns containing zero. 16, 4, 1. Only the selected weights count",
+      "4. Add the weights. Add the selected place values. This addition is useful working to show in a written answer. 16 + 4 + 1 = 21",
+      "5. Check your answer. Leading zeros do not change the value. 10101 and 00010101 both represent denary 21. Place values: 128, 64, 32, 16, 8, 4, 2, 1. Bits: 00010101"
+    ],
+    "silent": true
+  },
+  {
+    "id": "denary-binary",
+    "title": "Build an eight-bit number",
+    "question": "Why does 22 need leading zeros in an eight-bit answer?",
+    "answer": "Its binary value is 10110, but eight bits must be written as 00010110.",
+    "topic": "denary-binary",
+    "seconds": 40,
+    "src": "media/denary-binary.mp4",
+    "poster": "media/denary-binary.webp",
+    "captions": "media/denary-binary.vtt",
+    "transcript": [
+      "1. Write eight columns. To convert denary 150, begin with the weights 128, 64, 32, 16, 8, 4, 2, 1. Place values: 128, 64, 32, 16, 8, 4, 2, 1. Bits: ????????",
+      "2. Choose the largest fit. 128 fits into 150. Write 1 under 128 and subtract: 150 - 128 = 22. Place values: 128, 64, 32, 16, 8, 4, 2, 1. Bits: 1???????",
+      "3. Continue left to right. 64 and 32 do not fit in 22, so write 0. 16 fits, leaving 6. 8 does not fit. Place values: 128, 64, 32, 16, 8, 4, 2, 1. Bits: 10010???",
+      "4. Finish the remainder. 4 fits, leaving 2. Then 2 fits, leaving 0. The final 1 column receives a zero. Place values: 128, 64, 32, 16, 8, 4, 2, 1. Bits: 10010110",
+      "5. Recheck by addition. 128 + 16 + 4 + 2 = 150. Count eight bits. Small values need leading zeros to fill all eight places. 10010110 = 150"
+    ],
+    "silent": true
+  },
+  {
+    "id": "binary-hex",
+    "title": "Binary to hexadecimal",
+    "question": "How many binary bits match one hexadecimal digit?",
+    "answer": "Four bits. Each group has a value from 0 to 15, written as 0–9 or A–F.",
+    "topic": "binary-hex",
+    "seconds": 40,
+    "src": "media/binary-hex.mp4",
+    "poster": "media/binary-hex.webp",
+    "captions": "media/binary-hex.vtt",
+    "transcript": [
+      "1. Split into nibbles. One hexadecimal digit represents four binary bits. Split 00111100 into two groups of four. 0011, 1100. Keep the left-to-right order",
+      "2. Value the first group. For each nibble, use weights 8, 4, 2, 1. The group 0011 selects 2 + 1, giving 3. Place values: 8, 4, 2, 1. Bits: 0011",
+      "3. Value the second. The group 1100 selects 8 + 4, giving 12. Hexadecimal uses a letter for values above 9. Place values: 8, 4, 2, 1. Bits: 1100",
+      "4. Use the hex letters. A, B, C, D, E and F stand for the values 10, 11, 12, 13, 14 and 15. So 12 becomes C. A B C: 10 11 12; D E F: 13 14 15",
+      "5. Join the two digits. The first group gives 3; the second gives C. Write 3C in the original group order. 0011 1100 = 3C"
+    ],
+    "silent": true
+  },
+  {
+    "id": "debugging",
+    "title": "Find and fix Python errors",
+    "question": "What three features should you check around an if line?",
+    "answer": "Check the comparison operator, a colon at the end of the header, and indentation of the body.",
+    "topic": "debugging",
+    "seconds": 40,
+    "src": "media/debugging.mp4",
+    "poster": "media/debugging.webp",
+    "captions": "media/debugging.vtt",
+    "transcript": [
+      "1. Read the error. Find the reported line, then inspect the lines near it. An earlier missing symbol can cause a later complaint. Code: if temperature > 28\n    print(\"Cooling\"). Output/check: Missing colon after the condition",
+      "2. Repair the header. An if, for or while header needs a colon at its end. Add the colon before checking the next issue. Code: if temperature > 28:\n    print(\"Cooling\"). Output/check: Colon repaired",
+      "3. Check equality. Use == when testing equality. A single = stores a value and is not the equality comparison. Code: if colour == \"blue\":\n    print(\"Matched\"). Output/check: Two equals signs test a match",
+      "4. Check indentation. Indent the statements belonging to the block. Use consistent spaces. A line outside the block does not belong to it. Code: if temperature > 28:\n    print(\"Cooling\")\nprint(\"Check complete\"). Output/check: Only Cooling depends on the condition",
+      "5. Test the meaning. Code can run and still do the wrong thing. Check numeric input conversion, boundaries and every branch.Predict the intended result Then: Run with a test value Then: Compare and fix one issue"
+    ],
+    "silent": true
+  },
+  {
+    "id": "devices",
+    "title": "Input, output and readers",
+    "question": "Is a barcode reader an input or output device, and why?",
+    "answer": "It is an input device because it sends the scanned code into the computer.",
+    "topic": "devices",
+    "seconds": 40,
+    "src": "media/devices.mp4",
+    "poster": "media/devices.webp",
+    "captions": "media/devices.vtt",
+    "transcript": [
+      "1. Follow the information. Input devices send data into a computer. Output devices send results from the computer to a person or the world.Input: data enters Then: Process: computer works Then: Output: result leaves",
+      "2. Spot input devices. A keyboard enters characters. A microphone enters sound. A camera enters images. Each supplies data to the computer. Keyboard: Characters in; Microphone: Sound in; Camera: Images in",
+      "3. Spot output devices. A monitor displays information. Speakers play sound. A projector displays an image on a larger surface. Monitor: Image out; Speakers: Sound out; Projector: Image out",
+      "4. Match the reader. A library can scan a barcode on a book. An RFID reader can read a compatible electronic tag. Choose the reader for the data format. Printed barcode: Barcode reader; Electronic tag: RFID reader; Magnetic stripe: Stripe reader",
+      "5. Explain the choice. Name a precise device and say what it reads or produces. A touchscreen combines display output with touch input.What data is needed? Then: Which device handles it? Then: Explain the direction of data"
+    ],
+    "silent": true
+  },
+  {
+    "id": "sensors",
+    "title": "Choose the right sensor",
+    "question": "Which sensor suits measuring water vapour in greenhouse air?",
+    "answer": "A humidity sensor. Humidity measures moisture in the air, not moisture in soil.",
+    "topic": "sensors",
+    "seconds": 40,
+    "src": "media/sensors.mp4",
+    "poster": "media/sensors.webp",
+    "captions": "media/sensors.vtt",
+    "transcript": [
+      "1. Sensors provide input. A sensor measures a physical condition and sends a reading to a system. The system can then decide what action is needed.Sensor measures Then: Computer compares Then: Actuator responds",
+      "2. Temperature. A temperature sensor measures how hot or cold something is. A refrigerator can use its reading to control cooling. Measure: Temperature; Example: Refrigerator; Possible response: Switch cooling on",
+      "3. Humidity. A humidity sensor measures water vapour in air. A greenhouse can use it to decide when the air needs more moisture. Measure: Moisture in air; Example: Greenhouse; Not the same as: Soil moisture",
+      "4. Infrared. A passive infrared sensor can detect changes in infrared radiation as a warm person moves. This can trigger a security light. Detect: Changing infrared; Example: Motion detection; Possible response: Switch a light on",
+      "5. Explain the purpose. Link the measured condition to the use. The sensor detects; the computer decides; an output device or actuator performs the action.Name the sensor Then: State what it measures Then: Link to a suitable use"
+    ],
+    "silent": true
+  }
+]

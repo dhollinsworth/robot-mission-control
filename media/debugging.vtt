@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:08.000
+1. Read the error. Find the reported line, then inspect the lines near it. An earlier missing symbol can cause a later complaint. Code: if temperature > 28     print("Cooling"). Output/check: Missing colon after the condition
+
+2
+00:00:08.000 --> 00:00:16.000
+2. Repair the header. An if, for or while header needs a colon at its end. Add the colon before checking the next issue. Code: if temperature > 28:     print("Cooling"). Output/check: Colon repaired
+
+3
+00:00:16.000 --> 00:00:24.000
+3. Check equality. Use == when testing equality. A single = stores a value and is not the equality comparison. Code: if colour == "blue":     print("Matched"). Output/check: Two equals signs test a match
+
+4
+00:00:24.000 --> 00:00:32.000
+4. Check indentation. Indent the statements belonging to the block. Use consistent spaces. A line outside the block does not belong to it. Code: if temperature > 28:     print("Cooling") print("Check complete"). Output/check: Only Cooling depends on the condition
+
+5
+00:00:32.000 --> 00:00:40.000
+5. Test the meaning. Code can run and still do the wrong thing. Check numeric input conversion, boundaries and every branch.Predict the intended result Then: Run with a test value Then: Compare and fix one issue

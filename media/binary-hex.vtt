@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:08.000
+1. Split into nibbles. One hexadecimal digit represents four binary bits. Split 00111100 into two groups of four. 0011, 1100. Keep the left-to-right order
+
+2
+00:00:08.000 --> 00:00:16.000
+2. Value the first group. For each nibble, use weights 8, 4, 2, 1. The group 0011 selects 2 + 1, giving 3. Place values: 8, 4, 2, 1. Bits: 0011
+
+3
+00:00:16.000 --> 00:00:24.000
+3. Value the second. The group 1100 selects 8 + 4, giving 12. Hexadecimal uses a letter for values above 9. Place values: 8, 4, 2, 1. Bits: 1100
+
+4
+00:00:24.000 --> 00:00:32.000
+4. Use the hex letters. A, B, C, D, E and F stand for the values 10, 11, 12, 13, 14 and 15. So 12 becomes C. A B C: 10 11 12; D E F: 13 14 15
+
+5
+00:00:32.000 --> 00:00:40.000
+5. Join the two digits. The first group gives 3; the second gives C. Write 3C in the original group order. 0011 1100 = 3C
