@@ -2,20 +2,20 @@ WEBVTT
 
 1
 00:00:00.000 --> 00:00:08.000
-1. Start with a value. A while loop checks its condition before every turn. Set a starting value first. Code: fuel = 6 while fuel >= 2:     print(fuel)     fuel = fuel - 2. Output/check: Start: fuel is 6
+Imagine a fuel counter starting at six. We'll keep going while there's enough fuel.
 
 2
 00:00:08.000 --> 00:00:16.000
-2. Check before running. 6 >= 2 is True, so print 6 and subtract 2. The counter becomes 4. 6, 4, 2. Subtract 2 after each print
+Six is at least two, so print six and take away two.
 
 3
 00:00:16.000 --> 00:00:24.000
-3. Check again. The body prints 4, then 2. After that the counter is 0. Now 0 >= 2 is False. Code: fuel = 6 while fuel >= 2:     print(fuel)     fuel = fuel - 2. Output/check: 6 4 2
+Now we've got four. The next turns print four, then two.
 
 4
 00:00:24.000 --> 00:00:32.000
-4. Stop on False. When the condition is False, Python skips the loop body and continues after it.Check condition Then: True: run body + update Then: False: leave the loop
+At zero, the condition becomes false. Python moves past the loop.
 
 5
 00:00:32.000 --> 00:00:40.000
-5. Avoid endless loops. If the counter never changes, the condition can stay True forever. Use Stop if a run does not finish. Code: fuel = 6 while fuel >= 2:     print(fuel)     # Missing update!. Output/check: This keeps printing 6
+What if we forgot to subtract the fuel? We'd keep printing six.

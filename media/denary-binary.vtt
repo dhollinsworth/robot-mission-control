@@ -2,20 +2,20 @@ WEBVTT
 
 1
 00:00:00.000 --> 00:00:08.000
-1. Write eight columns. To convert denary 150, begin with the weights 128, 64, 32, 16, 8, 4, 2, 1. Place values: 128, 64, 32, 16, 8, 4, 2, 1. Bits: ????????
+Let's write one hundred and fifty in binary. Set out eight place values first.
 
 2
 00:00:08.000 --> 00:00:16.000
-2. Choose the largest fit. 128 fits into 150. Write 1 under 128 and subtract: 150 - 128 = 22. Place values: 128, 64, 32, 16, 8, 4, 2, 1. Bits: 1???????
+One hundred and twenty-eight fits. Mark that column with a one. Twenty-two remains.
 
 3
 00:00:16.000 --> 00:00:24.000
-3. Continue left to right. 64 and 32 do not fit in 22, so write 0. 16 fits, leaving 6. 8 does not fit. Place values: 128, 64, 32, 16, 8, 4, 2, 1. Bits: 10010???
+Skip sixty-four and thirty-two. Sixteen fits, so now you've got six left.
 
 4
 00:00:24.000 --> 00:00:32.000
-4. Finish the remainder. 4 fits, leaving 2. Then 2 fits, leaving 0. The final 1 column receives a zero. Place values: 128, 64, 32, 16, 8, 4, 2, 1. Bits: 10010110
+Choose four, then two. You've reached zero, so leave the ones column off.
 
 5
 00:00:32.000 --> 00:00:40.000
-5. Recheck by addition. 128 + 16 + 4 + 2 = 150. Count eight bits. Small values need leading zeros to fill all eight places. 10010110 = 150
+Add your chosen columns back together. Do they make one hundred and fifty?

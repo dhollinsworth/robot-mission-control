@@ -2,20 +2,20 @@ WEBVTT
 
 1
 00:00:00.000 --> 00:00:08.000
-1. Label the columns. Each place is worth twice the one to its right. For eight bits, the weights run from 128 down to 1. Place values: 128, 64, 32, 16, 8, 4, 2, 1. Bits: 00010101
+Start on the right at one. Moving left, double the value of each column.
 
 2
 00:00:08.000 --> 00:00:16.000
-2. Read the 1 bits. A 1 includes its place value. A 0 contributes nothing. Line each bit up carefully with its column. Place values: 128, 64, 32, 16, 8, 4, 2, 1. Bits: 00010101
+A one means count this column. A zero means leave it out.
 
 3
 00:00:16.000 --> 00:00:24.000
-3. Select the weights. Here the 1 bits sit under 16, 4 and 1. Ignore the columns containing zero. 16, 4, 1. Only the selected weights count
+Here the ones line up with sixteen, four, and one.
 
 4
 00:00:24.000 --> 00:00:32.000
-4. Add the weights. Add the selected place values. This addition is useful working to show in a written answer. 16 + 4 + 1 = 21
+Add those three values together. Sixteen plus four plus one makes twenty-one.
 
 5
 00:00:32.000 --> 00:00:40.000
-5. Check your answer. Leading zeros do not change the value. 10101 and 00010101 both represent denary 21. Place values: 128, 64, 32, 16, 8, 4, 2, 1. Bits: 00010101
+The zeros at the front add nothing. The answer is still twenty-one.

@@ -2,20 +2,20 @@ WEBVTT
 
 1
 00:00:00.000 --> 00:00:08.000
-1. Sensors provide input. A sensor measures a physical condition and sends a reading to a system. The system can then decide what action is needed.Sensor measures Then: Computer compares Then: Actuator responds
+Think of a sensor as a measuring device. Its reading goes into the computer.
 
 2
 00:00:08.000 --> 00:00:16.000
-2. Temperature. A temperature sensor measures how hot or cold something is. A refrigerator can use its reading to control cooling. Measure: Temperature; Example: Refrigerator; Possible response: Switch cooling on
+Inside a fridge, a temperature sensor measures how warm the air is.
 
 3
 00:00:16.000 --> 00:00:24.000
-3. Humidity. A humidity sensor measures water vapour in air. A greenhouse can use it to decide when the air needs more moisture. Measure: Moisture in air; Example: Greenhouse; Not the same as: Soil moisture
+In a greenhouse, a humidity sensor measures water vapour in the air.
 
 4
 00:00:24.000 --> 00:00:32.000
-4. Infrared. A passive infrared sensor can detect changes in infrared radiation as a warm person moves. This can trigger a security light. Detect: Changing infrared; Example: Motion detection; Possible response: Switch a light on
+A passive infrared sensor detects changes as a warm person moves past.
 
 5
 00:00:32.000 --> 00:00:40.000
-5. Explain the purpose. Link the measured condition to the use. The sensor detects; the computer decides; an output device or actuator performs the action.Name the sensor Then: State what it measures Then: Link to a suitable use
+When explaining a sensor, say what it measures and how the system uses that reading.

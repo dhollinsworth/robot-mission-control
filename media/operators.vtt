@@ -2,20 +2,20 @@ WEBVTT
 
 1
 00:00:00.000 --> 00:00:08.000
-1. Compare two values. Comparisons produce a Boolean result: True or False. Read the expression from left to right. >: Greater than; <: Less than
+Read each comparison as a question. Its answer will be true or false.
 
 2
 00:00:08.000 --> 00:00:16.000
-2. Include the boundary. The equals bar includes the boundary itself. An exact match makes >= and <= True. >=: Greater than or equal to; <=: Less than or equal to
+At least includes the boundary. Forty is at least forty, even though it isn't greater.
 
 3
 00:00:16.000 --> 00:00:24.000
-3. Equal or different?. Python uses == to test equality and != to test difference. One = sign is assignment. ==: Equal to; !=: Not equal to; =: Store a value
+One equals sign stores a value. Two equals signs ask whether values match.
 
 4
 00:00:24.000 --> 00:00:32.000
-4. Evaluate carefully. Substitute the actual values. Check the equality boundary before you decide True or False. Code: print(8 >= 8) print(8 > 8) print(8 != 5). Output/check: True False True
+Put the actual numbers into the comparison. Is the statement still true?
 
 5
 00:00:32.000 --> 00:00:40.000
-5. Use a condition. Write the comparison after if or while. Finish the header with a colon and indent the body. Code: score = 8 if score != 5:     print("Different"). Output/check: Different
+Try saying this condition aloud. If the values differ, print the message.

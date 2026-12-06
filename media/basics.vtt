@@ -2,20 +2,20 @@ WEBVTT
 
 1
 00:00:00.000 --> 00:00:08.000
-1. Store a value. A variable is a named place for a value. The = sign stores the value on the right. Code: distance = 14 print(distance). Output/check: 14
+Imagine you're tracking a journey. Here, distance stores the number fourteen.
 
 2
 00:00:08.000 --> 00:00:16.000
-2. Ask the user. input() pauses for an answer. Its result is text, even when you type digits. Code: distance = input("Distance? "). Output/check: Typing 14 gives the string "14"
+What happens if you type fourteen yourself? Python reads your answer as text.
 
 3
 00:00:16.000 --> 00:00:24.000
-3. Convert the answer. Wrap input() in int() when you need a whole number. Keep every closing bracket. Code: distance = int(input("Distance? ")). Output/check: Now distance holds the integer 14
+To calculate with that answer, convert it to a whole number first.
 
 4
 00:00:24.000 --> 00:00:32.000
-4. Calculate. Addition uses +. Division uses /. A variable can store the result of a calculation. Code: total = 14 + 8 average = total / 2 print(average). Output/check: 11.0
+Now add fourteen and eight. Divide the total by two, and you get eleven.
 
 5
 00:00:32.000 --> 00:00:40.000
-5. Predict, run, check. Predict the output first. Then run the program. If it differs, trace one line at a time. Code: cost = 7 quantity = 3 print(cost * quantity). Output/check: Prediction: 21
+Before you run the last example, predict the answer. Did you get twenty-one?

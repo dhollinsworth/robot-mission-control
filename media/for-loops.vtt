@@ -2,20 +2,20 @@ WEBVTT
 
 1
 00:00:00.000 --> 00:00:08.000
-1. Choose a fixed count. A for loop repeats its indented body for each value in a sequence. Code: for lap in range(2, 6):     print(lap). Output/check: Four turns
+When you know how many turns you need, try a for loop.
 
 2
 00:00:08.000 --> 00:00:16.000
-2. Read the range. range(start, stop) includes start and stops before stop. Here the values are 2, 3, 4 and 5. 2, 3, 4, 5. 6 is the stopping boundary
+Start at two and stop before six. Which numbers will we visit?
 
 3
 00:00:16.000 --> 00:00:24.000
-3. Trace the variable. On the first turn lap is 2. On the next turn it becomes 3. The same print line runs again. Code: for lap in range(2, 6):     print(lap). Output/check: 2 3 4 5
+Follow the lap number as it changes. Two, three, four, then five.
 
 4
 00:00:24.000 --> 00:00:32.000
-4. Respect the block. The colon begins the loop block. Indentation shows which instructions repeat. Code: for turn in range(2):     print("Move") print("Done"). Output/check: Move Move Done
+Look at the indentation. Move repeats inside the loop. Done appears once, afterwards.
 
 5
 00:00:32.000 --> 00:00:40.000
-5. Check the boundary. With one argument, range(stop) starts at zero. range(6) has six values: 0 through 5. 0, 1, 2, 3, 4, 5. Six values, not seven
+What if the range just says six? Start at zero and finish at five.
