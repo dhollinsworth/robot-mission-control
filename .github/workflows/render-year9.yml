@@ -1,0 +1,30 @@
+name: Render Year 9 narration
+on:
+  push:
+    branches: [year9-natural-narration]
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      OMP_NUM_THREADS: 2
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg espeak-ng
+          pip install kokoro-onnx==0.4.9 soundfile
+          url=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
+          curl -fLsS --retry 3 "$url/kokoro-v1.0.onnx" -o /tmp/kokoro-v1.0.onnx
+          curl -fLsS --retry 3 "$url/voices-v1.0.bin" -o /tmp/voices-v1.0.bin
+          python render_narration.py
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add media/*.mp4
+          git commit -m 'Render synchronised British English neural narration'
+          git push
