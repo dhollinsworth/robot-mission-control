@@ -1,0 +1,509 @@
+{
+  "id": "devices",
+  "method": "known-transcript Whisper base.en cross-attention DTW",
+  "source": "media/devices.mp4",
+  "cues": [
+    {
+      "cue": 1,
+      "start": 0.0,
+      "end": 8.0,
+      "text": "Follow the information. Does it travel into the computer, or out to the user?",
+      "spoken_text": "Follow the information. Does it travel into the computer, or out to the user?",
+      "words": [
+        {
+          "word": " Follow",
+          "start": 0.0,
+          "end": 0.22,
+          "probability": 0.8361
+        },
+        {
+          "word": " the",
+          "start": 0.22,
+          "end": 0.42,
+          "probability": 0.998
+        },
+        {
+          "word": " information",
+          "start": 0.42,
+          "end": 0.8,
+          "probability": 0.9899
+        },
+        {
+          "word": ".",
+          "start": 0.8,
+          "end": 1.64,
+          "probability": 0.6475
+        },
+        {
+          "word": " Does",
+          "start": 1.64,
+          "end": 1.66,
+          "probability": 0.9907
+        },
+        {
+          "word": " it",
+          "start": 1.66,
+          "end": 1.74,
+          "probability": 0.9986
+        },
+        {
+          "word": " travel",
+          "start": 1.74,
+          "end": 1.96,
+          "probability": 0.9991
+        },
+        {
+          "word": " into",
+          "start": 1.96,
+          "end": 2.28,
+          "probability": 0.9861
+        },
+        {
+          "word": " the",
+          "start": 2.28,
+          "end": 2.38,
+          "probability": 0.9927
+        },
+        {
+          "word": " computer",
+          "start": 2.38,
+          "end": 2.8,
+          "probability": 0.9981
+        },
+        {
+          "word": ",",
+          "start": 2.8,
+          "end": 3.2,
+          "probability": 0.0559
+        },
+        {
+          "word": " or",
+          "start": 3.2,
+          "end": 3.32,
+          "probability": 0.9979
+        },
+        {
+          "word": " out",
+          "start": 3.32,
+          "end": 3.56,
+          "probability": 0.9936
+        },
+        {
+          "word": " to",
+          "start": 3.56,
+          "end": 3.84,
+          "probability": 0.9938
+        },
+        {
+          "word": " the",
+          "start": 3.84,
+          "end": 3.94,
+          "probability": 0.9984
+        },
+        {
+          "word": " user",
+          "start": 3.94,
+          "end": 4.18,
+          "probability": 0.9988
+        },
+        {
+          "word": "?",
+          "start": 4.18,
+          "end": 4.76,
+          "probability": 0.9519
+        }
+      ]
+    },
+    {
+      "cue": 2,
+      "start": 8.0,
+      "end": 16.0,
+      "text": "Think of typing a letter or speaking into a microphone. Both send information in.",
+      "spoken_text": "Think of typing a letter or speaking into a microphone. Both send information in.",
+      "words": [
+        {
+          "word": " Think",
+          "start": 8.0,
+          "end": 8.12,
+          "probability": 0.598
+        },
+        {
+          "word": " of",
+          "start": 8.12,
+          "end": 8.22,
+          "probability": 0.997
+        },
+        {
+          "word": " typing",
+          "start": 8.22,
+          "end": 8.48,
+          "probability": 0.999
+        },
+        {
+          "word": " a",
+          "start": 8.48,
+          "end": 8.7,
+          "probability": 0.9976
+        },
+        {
+          "word": " letter",
+          "start": 8.7,
+          "end": 8.9,
+          "probability": 0.9983
+        },
+        {
+          "word": " or",
+          "start": 8.9,
+          "end": 9.36,
+          "probability": 0.7684
+        },
+        {
+          "word": " speaking",
+          "start": 9.36,
+          "end": 9.66,
+          "probability": 0.9976
+        },
+        {
+          "word": " into",
+          "start": 9.66,
+          "end": 10.0,
+          "probability": 0.9914
+        },
+        {
+          "word": " a",
+          "start": 10.0,
+          "end": 10.14,
+          "probability": 0.9986
+        },
+        {
+          "word": " microphone",
+          "start": 10.14,
+          "end": 10.5,
+          "probability": 0.997
+        },
+        {
+          "word": ".",
+          "start": 10.5,
+          "end": 11.34,
+          "probability": 0.6072
+        },
+        {
+          "word": " Both",
+          "start": 11.34,
+          "end": 11.48,
+          "probability": 0.9894
+        },
+        {
+          "word": " send",
+          "start": 11.48,
+          "end": 11.78,
+          "probability": 0.9944
+        },
+        {
+          "word": " information",
+          "start": 11.78,
+          "end": 12.18,
+          "probability": 0.9967
+        },
+        {
+          "word": " in",
+          "start": 12.18,
+          "end": 12.7,
+          "probability": 0.996
+        },
+        {
+          "word": ".",
+          "start": 12.7,
+          "end": 13.08,
+          "probability": 0.9895
+        }
+      ]
+    },
+    {
+      "cue": 3,
+      "start": 16.0,
+      "end": 24.0,
+      "text": "Now picture a monitor or a speaker. Both send information out.",
+      "spoken_text": "Now picture a monitor or a speaker. Both send information out.",
+      "words": [
+        {
+          "word": " Now",
+          "start": 16.0,
+          "end": 16.16,
+          "probability": 0.817
+        },
+        {
+          "word": " picture",
+          "start": 16.16,
+          "end": 16.46,
+          "probability": 0.9735
+        },
+        {
+          "word": " a",
+          "start": 16.46,
+          "end": 16.74,
+          "probability": 0.9891
+        },
+        {
+          "word": " monitor",
+          "start": 16.74,
+          "end": 17.02,
+          "probability": 0.9927
+        },
+        {
+          "word": " or",
+          "start": 17.02,
+          "end": 17.52,
+          "probability": 0.942
+        },
+        {
+          "word": " a",
+          "start": 17.52,
+          "end": 17.66,
+          "probability": 0.9729
+        },
+        {
+          "word": " speaker",
+          "start": 17.66,
+          "end": 17.92,
+          "probability": 0.9966
+        },
+        {
+          "word": ".",
+          "start": 17.92,
+          "end": 18.74,
+          "probability": 0.538
+        },
+        {
+          "word": " Both",
+          "start": 18.74,
+          "end": 18.74,
+          "probability": 0.9836
+        },
+        {
+          "word": " send",
+          "start": 18.74,
+          "end": 19.02,
+          "probability": 0.9965
+        },
+        {
+          "word": " information",
+          "start": 19.02,
+          "end": 19.44,
+          "probability": 0.9939
+        },
+        {
+          "word": " out",
+          "start": 19.44,
+          "end": 19.96,
+          "probability": 0.9992
+        },
+        {
+          "word": ".",
+          "start": 19.96,
+          "end": 20.4,
+          "probability": 0.9905
+        }
+      ]
+    },
+    {
+      "cue": 4,
+      "start": 24.0,
+      "end": 32.0,
+      "text": "At a library desk, a barcode scanner reads the code on the book.",
+      "spoken_text": "At a library desk, a barcode scanner reads the code on the book.",
+      "words": [
+        {
+          "word": " At",
+          "start": 24.0,
+          "end": 24.1,
+          "probability": 0.8595
+        },
+        {
+          "word": " a",
+          "start": 24.1,
+          "end": 24.16,
+          "probability": 0.996
+        },
+        {
+          "word": " library",
+          "start": 24.16,
+          "end": 24.36,
+          "probability": 0.9422
+        },
+        {
+          "word": " desk",
+          "start": 24.36,
+          "end": 24.88,
+          "probability": 0.9969
+        },
+        {
+          "word": ",",
+          "start": 24.88,
+          "end": 25.28,
+          "probability": 0.8138
+        },
+        {
+          "word": " a",
+          "start": 25.28,
+          "end": 25.3,
+          "probability": 0.9838
+        },
+        {
+          "word": " barcode",
+          "start": 25.3,
+          "end": 25.68,
+          "probability": 0.6624
+        },
+        {
+          "word": " scanner",
+          "start": 25.68,
+          "end": 25.94,
+          "probability": 0.9987
+        },
+        {
+          "word": " reads",
+          "start": 25.94,
+          "end": 26.36,
+          "probability": 0.9969
+        },
+        {
+          "word": " the",
+          "start": 26.36,
+          "end": 26.62,
+          "probability": 0.996
+        },
+        {
+          "word": " code",
+          "start": 26.62,
+          "end": 26.86,
+          "probability": 0.9961
+        },
+        {
+          "word": " on",
+          "start": 26.86,
+          "end": 27.14,
+          "probability": 0.9969
+        },
+        {
+          "word": " the",
+          "start": 27.14,
+          "end": 27.26,
+          "probability": 0.9991
+        },
+        {
+          "word": " book",
+          "start": 27.26,
+          "end": 27.46,
+          "probability": 0.9889
+        },
+        {
+          "word": ".",
+          "start": 27.46,
+          "end": 27.9,
+          "probability": 0.9929
+        }
+      ]
+    },
+    {
+      "cue": 5,
+      "start": 32.0,
+      "end": 40.0,
+      "text": "A touchscreen works both ways. It displays a picture and detects your touch.",
+      "spoken_text": "A touchscreen works both ways. It displays a picture and detects your touch.",
+      "words": [
+        {
+          "word": " A",
+          "start": 32.0,
+          "end": 32.08,
+          "probability": 0.8488
+        },
+        {
+          "word": " touchscreen",
+          "start": 32.08,
+          "end": 32.3,
+          "probability": 0.6831
+        },
+        {
+          "word": " works",
+          "start": 32.3,
+          "end": 32.84,
+          "probability": 0.9986
+        },
+        {
+          "word": " both",
+          "start": 32.84,
+          "end": 33.12,
+          "probability": 0.9989
+        },
+        {
+          "word": " ways",
+          "start": 33.12,
+          "end": 33.48,
+          "probability": 0.9988
+        },
+        {
+          "word": ".",
+          "start": 33.48,
+          "end": 34.08,
+          "probability": 0.5108
+        },
+        {
+          "word": " It",
+          "start": 34.08,
+          "end": 34.08,
+          "probability": 0.9948
+        },
+        {
+          "word": " displays",
+          "start": 34.08,
+          "end": 34.36,
+          "probability": 0.9993
+        },
+        {
+          "word": " a",
+          "start": 34.36,
+          "end": 34.6,
+          "probability": 0.9972
+        },
+        {
+          "word": " picture",
+          "start": 34.6,
+          "end": 34.88,
+          "probability": 0.9998
+        },
+        {
+          "word": " and",
+          "start": 34.88,
+          "end": 35.38,
+          "probability": 0.9597
+        },
+        {
+          "word": " detects",
+          "start": 35.38,
+          "end": 35.58,
+          "probability": 0.9757
+        },
+        {
+          "word": " your",
+          "start": 35.58,
+          "end": 35.92,
+          "probability": 0.9969
+        },
+        {
+          "word": " touch",
+          "start": 35.92,
+          "end": 36.2,
+          "probability": 0.9984
+        },
+        {
+          "word": ".",
+          "start": 36.2,
+          "end": 36.66,
+          "probability": 0.9941
+        }
+      ]
+    }
+  ],
+  "source_sha256": "116b1e4a569165c1dd32606cbdf13c44b013fadbe3dbe3ac97fd0c8c4a9a4c71"
+}

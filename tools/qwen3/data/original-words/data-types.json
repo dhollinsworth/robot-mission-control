@@ -1,0 +1,557 @@
+{
+  "id": "data-types",
+  "method": "known-transcript Whisper base.en cross-attention DTW",
+  "source": "media/data-types.mp4",
+  "cues": [
+    {
+      "cue": 1,
+      "start": 0.0,
+      "end": 8.0,
+      "text": "Counting people? Use an integer. Measuring someone's height? A float can hold the decimal part.",
+      "spoken_text": "Counting people? Use an integer. Measuring someone's height? A float can hold the decimal part.",
+      "words": [
+        {
+          "word": " Counting",
+          "start": 0.0,
+          "end": 0.38,
+          "probability": 0.9447
+        },
+        {
+          "word": " people",
+          "start": 0.38,
+          "end": 0.7,
+          "probability": 0.9974
+        },
+        {
+          "word": "?",
+          "start": 0.7,
+          "end": 1.12,
+          "probability": 0.0008
+        },
+        {
+          "word": " Use",
+          "start": 1.12,
+          "end": 1.18,
+          "probability": 0.9939
+        },
+        {
+          "word": " an",
+          "start": 1.18,
+          "end": 1.34,
+          "probability": 0.9956
+        },
+        {
+          "word": " integer",
+          "start": 1.34,
+          "end": 1.64,
+          "probability": 0.9869
+        },
+        {
+          "word": ".",
+          "start": 1.64,
+          "end": 2.24,
+          "probability": 0.3
+        },
+        {
+          "word": " Measuring",
+          "start": 2.24,
+          "end": 2.48,
+          "probability": 0.9527
+        },
+        {
+          "word": " someone's",
+          "start": 2.48,
+          "end": 3.1,
+          "probability": 0.9874
+        },
+        {
+          "word": " height",
+          "start": 3.1,
+          "end": 3.32,
+          "probability": 0.998
+        },
+        {
+          "word": "?",
+          "start": 3.32,
+          "end": 3.82,
+          "probability": 0.206
+        },
+        {
+          "word": " A",
+          "start": 3.82,
+          "end": 3.84,
+          "probability": 0.9705
+        },
+        {
+          "word": " float",
+          "start": 3.84,
+          "end": 4.04,
+          "probability": 0.9946
+        },
+        {
+          "word": " can",
+          "start": 4.04,
+          "end": 4.3,
+          "probability": 0.997
+        },
+        {
+          "word": " hold",
+          "start": 4.3,
+          "end": 4.56,
+          "probability": 0.9986
+        },
+        {
+          "word": " the",
+          "start": 4.56,
+          "end": 4.76,
+          "probability": 0.9915
+        },
+        {
+          "word": " decimal",
+          "start": 4.76,
+          "end": 5.0,
+          "probability": 0.9985
+        },
+        {
+          "word": " part",
+          "start": 5.0,
+          "end": 5.5,
+          "probability": 0.9983
+        },
+        {
+          "word": ".",
+          "start": 5.5,
+          "end": 5.92,
+          "probability": 0.942
+        }
+      ]
+    },
+    {
+      "cue": 2,
+      "start": 8.0,
+      "end": 16.0,
+      "text": "A name is text. A yes-or-no answer can be stored as a Boolean.",
+      "spoken_text": "A name is text. A yes-or-no answer can be stored as a Boolean.",
+      "words": [
+        {
+          "word": " A",
+          "start": 8.0,
+          "end": 8.08,
+          "probability": 0.7306
+        },
+        {
+          "word": " name",
+          "start": 8.08,
+          "end": 8.3,
+          "probability": 0.9938
+        },
+        {
+          "word": " is",
+          "start": 8.3,
+          "end": 8.54,
+          "probability": 0.9934
+        },
+        {
+          "word": " text",
+          "start": 8.54,
+          "end": 8.76,
+          "probability": 0.5973
+        },
+        {
+          "word": ".",
+          "start": 8.76,
+          "end": 9.42,
+          "probability": 0.3386
+        },
+        {
+          "word": " A",
+          "start": 9.42,
+          "end": 9.42,
+          "probability": 0.9851
+        },
+        {
+          "word": " yes",
+          "start": 9.42,
+          "end": 9.6,
+          "probability": 0.9133
+        },
+        {
+          "word": "-or",
+          "start": 9.6,
+          "end": 9.76,
+          "probability": 0.5367
+        },
+        {
+          "word": "-no",
+          "start": 9.76,
+          "end": 9.92,
+          "probability": 0.9864
+        },
+        {
+          "word": " answer",
+          "start": 9.92,
+          "end": 10.32,
+          "probability": 0.9735
+        },
+        {
+          "word": " can",
+          "start": 10.32,
+          "end": 10.52,
+          "probability": 0.9974
+        },
+        {
+          "word": " be",
+          "start": 10.52,
+          "end": 10.62,
+          "probability": 0.9989
+        },
+        {
+          "word": " stored",
+          "start": 10.62,
+          "end": 10.88,
+          "probability": 0.997
+        },
+        {
+          "word": " as",
+          "start": 10.88,
+          "end": 11.26,
+          "probability": 0.9976
+        },
+        {
+          "word": " a",
+          "start": 11.26,
+          "end": 11.32,
+          "probability": 0.9723
+        },
+        {
+          "word": " Boolean",
+          "start": 11.32,
+          "end": 11.6,
+          "probability": 0.5455
+        },
+        {
+          "word": ".",
+          "start": 11.6,
+          "end": 12.2,
+          "probability": 0.981
+        }
+      ]
+    },
+    {
+      "cue": 3,
+      "start": 16.0,
+      "end": 24.0,
+      "text": "Watch the quotes. As text, nine followed by two becomes ninety-two.",
+      "spoken_text": "Watch the quotes. As text, nine followed by two becomes ninety-two.",
+      "words": [
+        {
+          "word": " Watch",
+          "start": 16.0,
+          "end": 16.22,
+          "probability": 0.8607
+        },
+        {
+          "word": " the",
+          "start": 16.22,
+          "end": 16.36,
+          "probability": 0.9842
+        },
+        {
+          "word": " quotes",
+          "start": 16.36,
+          "end": 16.6,
+          "probability": 0.9506
+        },
+        {
+          "word": ".",
+          "start": 16.6,
+          "end": 17.18,
+          "probability": 0.0068
+        },
+        {
+          "word": " As",
+          "start": 17.18,
+          "end": 17.24,
+          "probability": 0.8713
+        },
+        {
+          "word": " text",
+          "start": 17.24,
+          "end": 17.46,
+          "probability": 0.9608
+        },
+        {
+          "word": ",",
+          "start": 17.46,
+          "end": 17.9,
+          "probability": 0.6339
+        },
+        {
+          "word": " nine",
+          "start": 17.9,
+          "end": 18.18,
+          "probability": 0.2903
+        },
+        {
+          "word": " followed",
+          "start": 18.18,
+          "end": 18.6,
+          "probability": 0.9461
+        },
+        {
+          "word": " by",
+          "start": 18.6,
+          "end": 18.84,
+          "probability": 0.9972
+        },
+        {
+          "word": " two",
+          "start": 18.84,
+          "end": 19.08,
+          "probability": 0.9052
+        },
+        {
+          "word": " becomes",
+          "start": 19.08,
+          "end": 19.44,
+          "probability": 0.9949
+        },
+        {
+          "word": " ninety",
+          "start": 19.44,
+          "end": 19.74,
+          "probability": 0.5283
+        },
+        {
+          "word": "-two",
+          "start": 19.74,
+          "end": 20.14,
+          "probability": 0.8559
+        },
+        {
+          "word": ".",
+          "start": 20.14,
+          "end": 20.58,
+          "probability": 0.9831
+        }
+      ]
+    },
+    {
+      "cue": 4,
+      "start": 24.0,
+      "end": 32.0,
+      "text": "For addition, convert the text first. Nine plus two now gives eleven.",
+      "spoken_text": "For addition, convert the text first. Nine plus two now gives eleven.",
+      "words": [
+        {
+          "word": " For",
+          "start": 24.0,
+          "end": 24.1,
+          "probability": 0.8468
+        },
+        {
+          "word": " addition",
+          "start": 24.1,
+          "end": 24.36,
+          "probability": 0.925
+        },
+        {
+          "word": ",",
+          "start": 24.36,
+          "end": 24.8,
+          "probability": 0.9282
+        },
+        {
+          "word": " convert",
+          "start": 24.8,
+          "end": 25.0,
+          "probability": 0.9807
+        },
+        {
+          "word": " the",
+          "start": 25.0,
+          "end": 25.26,
+          "probability": 0.9962
+        },
+        {
+          "word": " text",
+          "start": 25.26,
+          "end": 25.38,
+          "probability": 0.9883
+        },
+        {
+          "word": " first",
+          "start": 25.38,
+          "end": 25.76,
+          "probability": 0.9636
+        },
+        {
+          "word": ".",
+          "start": 25.76,
+          "end": 26.58,
+          "probability": 0.5925
+        },
+        {
+          "word": " Nine",
+          "start": 26.58,
+          "end": 26.62,
+          "probability": 0.1098
+        },
+        {
+          "word": " plus",
+          "start": 26.62,
+          "end": 26.9,
+          "probability": 0.9287
+        },
+        {
+          "word": " two",
+          "start": 26.9,
+          "end": 27.22,
+          "probability": 0.969
+        },
+        {
+          "word": " now",
+          "start": 27.22,
+          "end": 27.5,
+          "probability": 0.9754
+        },
+        {
+          "word": " gives",
+          "start": 27.5,
+          "end": 27.76,
+          "probability": 0.9944
+        },
+        {
+          "word": " eleven",
+          "start": 27.76,
+          "end": 28.1,
+          "probability": 0.5109
+        },
+        {
+          "word": ".",
+          "start": 28.1,
+          "end": 28.68,
+          "probability": 0.9914
+        }
+      ]
+    },
+    {
+      "cue": 5,
+      "start": 32.0,
+      "end": 40.0,
+      "text": "Think about a price, a name, and a count. Which type suits each one?",
+      "spoken_text": "Think about a price, a name, and a count. Which type suits each one?",
+      "words": [
+        {
+          "word": " Think",
+          "start": 32.0,
+          "end": 32.12,
+          "probability": 0.7856
+        },
+        {
+          "word": " about",
+          "start": 32.12,
+          "end": 32.26,
+          "probability": 0.9965
+        },
+        {
+          "word": " a",
+          "start": 32.26,
+          "end": 32.38,
+          "probability": 0.9861
+        },
+        {
+          "word": " price",
+          "start": 32.38,
+          "end": 32.7,
+          "probability": 0.9868
+        },
+        {
+          "word": ",",
+          "start": 32.7,
+          "end": 33.06,
+          "probability": 0.9743
+        },
+        {
+          "word": " a",
+          "start": 33.06,
+          "end": 33.12,
+          "probability": 0.9946
+        },
+        {
+          "word": " name",
+          "start": 33.12,
+          "end": 33.4,
+          "probability": 0.9975
+        },
+        {
+          "word": ",",
+          "start": 33.4,
+          "end": 33.66,
+          "probability": 0.4378
+        },
+        {
+          "word": " and",
+          "start": 33.66,
+          "end": 33.7,
+          "probability": 0.9795
+        },
+        {
+          "word": " a",
+          "start": 33.7,
+          "end": 33.78,
+          "probability": 0.5461
+        },
+        {
+          "word": " count",
+          "start": 33.78,
+          "end": 34.08,
+          "probability": 0.9387
+        },
+        {
+          "word": ".",
+          "start": 34.08,
+          "end": 34.64,
+          "probability": 0.0141
+        },
+        {
+          "word": " Which",
+          "start": 34.64,
+          "end": 34.66,
+          "probability": 0.9634
+        },
+        {
+          "word": " type",
+          "start": 34.66,
+          "end": 34.94,
+          "probability": 0.8305
+        },
+        {
+          "word": " suits",
+          "start": 34.94,
+          "end": 35.26,
+          "probability": 0.9914
+        },
+        {
+          "word": " each",
+          "start": 35.26,
+          "end": 35.6,
+          "probability": 0.9993
+        },
+        {
+          "word": " one",
+          "start": 35.6,
+          "end": 35.86,
+          "probability": 0.999
+        },
+        {
+          "word": "?",
+          "start": 35.86,
+          "end": 36.26,
+          "probability": 0.8349
+        }
+      ]
+    }
+  ],
+  "source_sha256": "3a15ca4b636aba2710ac26205a3625815e92dbae044d3dfc29bc21d3a452d8ae"
+}

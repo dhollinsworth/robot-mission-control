@@ -1,0 +1,563 @@
+{
+  "id": "logic-gates",
+  "method": "known-transcript Whisper base.en cross-attention DTW",
+  "source": "media/logic-gates.mp4",
+  "cues": [
+    {
+      "cue": 1,
+      "start": 0.0,
+      "end": 8.0,
+      "text": "Each input is either zero or one. The gate decides which output you get.",
+      "spoken_text": "Each input is either zero or one. The gate decides which output you get.",
+      "words": [
+        {
+          "word": " Each",
+          "start": 0.0,
+          "end": 0.18,
+          "probability": 0.9191
+        },
+        {
+          "word": " input",
+          "start": 0.18,
+          "end": 0.48,
+          "probability": 0.9987
+        },
+        {
+          "word": " is",
+          "start": 0.48,
+          "end": 0.78,
+          "probability": 0.9959
+        },
+        {
+          "word": " either",
+          "start": 0.78,
+          "end": 0.96,
+          "probability": 0.9966
+        },
+        {
+          "word": " zero",
+          "start": 0.96,
+          "end": 1.4,
+          "probability": 0.5362
+        },
+        {
+          "word": " or",
+          "start": 1.4,
+          "end": 1.74,
+          "probability": 0.9845
+        },
+        {
+          "word": " one",
+          "start": 1.74,
+          "end": 1.98,
+          "probability": 0.9571
+        },
+        {
+          "word": ".",
+          "start": 1.98,
+          "end": 2.56,
+          "probability": 0.7929
+        },
+        {
+          "word": " The",
+          "start": 2.56,
+          "end": 2.58,
+          "probability": 0.9944
+        },
+        {
+          "word": " gate",
+          "start": 2.58,
+          "end": 2.76,
+          "probability": 0.9794
+        },
+        {
+          "word": " decides",
+          "start": 2.76,
+          "end": 3.22,
+          "probability": 0.9954
+        },
+        {
+          "word": " which",
+          "start": 3.22,
+          "end": 3.58,
+          "probability": 0.9933
+        },
+        {
+          "word": " output",
+          "start": 3.58,
+          "end": 3.9,
+          "probability": 0.9978
+        },
+        {
+          "word": " you",
+          "start": 3.9,
+          "end": 4.2,
+          "probability": 0.9987
+        },
+        {
+          "word": " get",
+          "start": 4.2,
+          "end": 4.42,
+          "probability": 0.9992
+        },
+        {
+          "word": ".",
+          "start": 4.42,
+          "end": 4.84,
+          "probability": 0.9949
+        }
+      ]
+    },
+    {
+      "cue": 2,
+      "start": 8.0,
+      "end": 16.0,
+      "text": "An AND gate needs both inputs to be one. One zero switches the output off.",
+      "spoken_text": "An AND gate needs both inputs to be one. One zero switches the output off.",
+      "words": [
+        {
+          "word": " An",
+          "start": 8.0,
+          "end": 8.08,
+          "probability": 0.2451
+        },
+        {
+          "word": " AND",
+          "start": 8.08,
+          "end": 8.14,
+          "probability": 0.0094
+        },
+        {
+          "word": " gate",
+          "start": 8.14,
+          "end": 8.38,
+          "probability": 0.5053
+        },
+        {
+          "word": " needs",
+          "start": 8.38,
+          "end": 8.72,
+          "probability": 0.9899
+        },
+        {
+          "word": " both",
+          "start": 8.72,
+          "end": 9.1,
+          "probability": 0.9974
+        },
+        {
+          "word": " inputs",
+          "start": 9.1,
+          "end": 9.46,
+          "probability": 0.991
+        },
+        {
+          "word": " to",
+          "start": 9.46,
+          "end": 9.84,
+          "probability": 0.9967
+        },
+        {
+          "word": " be",
+          "start": 9.84,
+          "end": 9.96,
+          "probability": 0.9987
+        },
+        {
+          "word": " one",
+          "start": 9.96,
+          "end": 10.18,
+          "probability": 0.3242
+        },
+        {
+          "word": ".",
+          "start": 10.18,
+          "end": 10.8,
+          "probability": 0.7643
+        },
+        {
+          "word": " One",
+          "start": 10.8,
+          "end": 10.8,
+          "probability": 0.5046
+        },
+        {
+          "word": " zero",
+          "start": 10.8,
+          "end": 11.06,
+          "probability": 0.7169
+        },
+        {
+          "word": " switches",
+          "start": 11.06,
+          "end": 11.66,
+          "probability": 0.9674
+        },
+        {
+          "word": " the",
+          "start": 11.66,
+          "end": 11.94,
+          "probability": 0.9981
+        },
+        {
+          "word": " output",
+          "start": 11.94,
+          "end": 12.14,
+          "probability": 0.9793
+        },
+        {
+          "word": " off",
+          "start": 12.14,
+          "end": 12.54,
+          "probability": 0.9951
+        },
+        {
+          "word": ".",
+          "start": 12.54,
+          "end": 13.08,
+          "probability": 0.9882
+        }
+      ]
+    },
+    {
+      "cue": 3,
+      "start": 16.0,
+      "end": 24.0,
+      "text": "An OR gate needs just one input switched on. Both can be on, too.",
+      "spoken_text": "An OR gate needs just one input switched on. Both can be on, too.",
+      "words": [
+        {
+          "word": " An",
+          "start": 16.0,
+          "end": 16.12,
+          "probability": 0.0146
+        },
+        {
+          "word": " OR",
+          "start": 16.12,
+          "end": 16.18,
+          "probability": 0.182
+        },
+        {
+          "word": " gate",
+          "start": 16.18,
+          "end": 16.42,
+          "probability": 0.8473
+        },
+        {
+          "word": " needs",
+          "start": 16.42,
+          "end": 16.68,
+          "probability": 0.994
+        },
+        {
+          "word": " just",
+          "start": 16.68,
+          "end": 17.08,
+          "probability": 0.9954
+        },
+        {
+          "word": " one",
+          "start": 17.08,
+          "end": 17.38,
+          "probability": 0.9282
+        },
+        {
+          "word": " input",
+          "start": 17.38,
+          "end": 17.66,
+          "probability": 0.9968
+        },
+        {
+          "word": " switched",
+          "start": 17.66,
+          "end": 17.98,
+          "probability": 0.9948
+        },
+        {
+          "word": " on",
+          "start": 17.98,
+          "end": 18.3,
+          "probability": 0.9353
+        },
+        {
+          "word": ".",
+          "start": 18.3,
+          "end": 18.92,
+          "probability": 0.4879
+        },
+        {
+          "word": " Both",
+          "start": 18.92,
+          "end": 18.96,
+          "probability": 0.99
+        },
+        {
+          "word": " can",
+          "start": 18.96,
+          "end": 19.2,
+          "probability": 0.9983
+        },
+        {
+          "word": " be",
+          "start": 19.2,
+          "end": 19.36,
+          "probability": 0.998
+        },
+        {
+          "word": " on",
+          "start": 19.36,
+          "end": 19.52,
+          "probability": 0.9102
+        },
+        {
+          "word": ",",
+          "start": 19.52,
+          "end": 19.78,
+          "probability": 0.0523
+        },
+        {
+          "word": " too",
+          "start": 19.78,
+          "end": 19.92,
+          "probability": 0.9867
+        },
+        {
+          "word": ".",
+          "start": 19.92,
+          "end": 20.38,
+          "probability": 0.9742
+        }
+      ]
+    },
+    {
+      "cue": 4,
+      "start": 24.0,
+      "end": 32.0,
+      "text": "A NOT gate flips its single input. Zero becomes one, and one becomes zero.",
+      "spoken_text": "A NOT gate flips its single input. Zero becomes one, and one becomes zero.",
+      "words": [
+        {
+          "word": " A",
+          "start": 24.0,
+          "end": 24.08,
+          "probability": 0.2492
+        },
+        {
+          "word": " NOT",
+          "start": 24.08,
+          "end": 24.2,
+          "probability": 0.1423
+        },
+        {
+          "word": " gate",
+          "start": 24.2,
+          "end": 24.46,
+          "probability": 0.4765
+        },
+        {
+          "word": " flips",
+          "start": 24.46,
+          "end": 24.8,
+          "probability": 0.9923
+        },
+        {
+          "word": " its",
+          "start": 24.8,
+          "end": 25.04,
+          "probability": 0.9593
+        },
+        {
+          "word": " single",
+          "start": 25.04,
+          "end": 25.28,
+          "probability": 0.9776
+        },
+        {
+          "word": " input",
+          "start": 25.28,
+          "end": 25.74,
+          "probability": 0.9962
+        },
+        {
+          "word": ".",
+          "start": 25.74,
+          "end": 26.5,
+          "probability": 0.3261
+        },
+        {
+          "word": " Zero",
+          "start": 26.5,
+          "end": 26.5,
+          "probability": 0.2828
+        },
+        {
+          "word": " becomes",
+          "start": 26.5,
+          "end": 26.88,
+          "probability": 0.9946
+        },
+        {
+          "word": " one",
+          "start": 26.88,
+          "end": 27.22,
+          "probability": 0.5907
+        },
+        {
+          "word": ",",
+          "start": 27.22,
+          "end": 27.56,
+          "probability": 0.3873
+        },
+        {
+          "word": " and",
+          "start": 27.56,
+          "end": 27.7,
+          "probability": 0.9938
+        },
+        {
+          "word": " one",
+          "start": 27.7,
+          "end": 27.88,
+          "probability": 0.9661
+        },
+        {
+          "word": " becomes",
+          "start": 27.88,
+          "end": 28.22,
+          "probability": 0.9859
+        },
+        {
+          "word": " zero",
+          "start": 28.22,
+          "end": 28.68,
+          "probability": 0.9965
+        },
+        {
+          "word": ".",
+          "start": 28.68,
+          "end": 29.26,
+          "probability": 0.9854
+        }
+      ]
+    },
+    {
+      "cue": 5,
+      "start": 32.0,
+      "end": 40.0,
+      "text": "Work down the truth table one row at a time. Apply the same rule each time.",
+      "spoken_text": "Work down the truth table one row at a time. Apply the same rule each time.",
+      "words": [
+        {
+          "word": " Work",
+          "start": 32.0,
+          "end": 32.12,
+          "probability": 0.9075
+        },
+        {
+          "word": " down",
+          "start": 32.12,
+          "end": 32.34,
+          "probability": 0.9967
+        },
+        {
+          "word": " the",
+          "start": 32.34,
+          "end": 32.46,
+          "probability": 0.9924
+        },
+        {
+          "word": " truth",
+          "start": 32.46,
+          "end": 32.64,
+          "probability": 0.9151
+        },
+        {
+          "word": " table",
+          "start": 32.64,
+          "end": 32.96,
+          "probability": 0.9715
+        },
+        {
+          "word": " one",
+          "start": 32.96,
+          "end": 33.28,
+          "probability": 0.9349
+        },
+        {
+          "word": " row",
+          "start": 33.28,
+          "end": 33.62,
+          "probability": 0.9992
+        },
+        {
+          "word": " at",
+          "start": 33.62,
+          "end": 33.86,
+          "probability": 0.9985
+        },
+        {
+          "word": " a",
+          "start": 33.86,
+          "end": 33.88,
+          "probability": 0.9985
+        },
+        {
+          "word": " time",
+          "start": 33.88,
+          "end": 34.3,
+          "probability": 0.9998
+        },
+        {
+          "word": ".",
+          "start": 34.3,
+          "end": 34.88,
+          "probability": 0.6995
+        },
+        {
+          "word": " Apply",
+          "start": 34.88,
+          "end": 34.88,
+          "probability": 0.9939
+        },
+        {
+          "word": " the",
+          "start": 34.88,
+          "end": 35.1,
+          "probability": 0.9992
+        },
+        {
+          "word": " same",
+          "start": 35.1,
+          "end": 35.34,
+          "probability": 0.9994
+        },
+        {
+          "word": " rule",
+          "start": 35.34,
+          "end": 35.64,
+          "probability": 0.9969
+        },
+        {
+          "word": " each",
+          "start": 35.64,
+          "end": 35.98,
+          "probability": 0.9928
+        },
+        {
+          "word": " time",
+          "start": 35.98,
+          "end": 36.38,
+          "probability": 0.9996
+        },
+        {
+          "word": ".",
+          "start": 36.38,
+          "end": 36.94,
+          "probability": 0.9945
+        }
+      ]
+    }
+  ],
+  "source_sha256": "cf3e5c7d2c27b3afdf43a9d7a23a1b49e6169730bf37c3add53dc1af35957697"
+}

@@ -1,0 +1,266 @@
+{
+  "date": "2026-12-07",
+  "generated_clips": [
+    "for-loops",
+    "basics"
+  ],
+  "pending_clips": 11,
+  "method": "Acoustic forced alignment, reviewed semantic highlight anchors and original-frame retiming; no speech speedup.",
+  "clips": [
+    {
+      "id": "for-loops",
+      "duration": 40.0,
+      "audio_rms_dbfs": -22.063936654234357,
+      "peak_gain": 0.89,
+      "all_five_cues_within_scene": true,
+      "codec": "H.264/AAC",
+      "width": 540,
+      "height": 960,
+      "fps": 10,
+      "sample_rate": 24000,
+      "channels": 1,
+      "mp4_sha256": "f33b1e63d7196da6aae1537ebc47e26a20c0733b988495f8492e8a0be8a9f2ff",
+      "independent_whisper_transcript": [
+        {
+          "start": 0.0,
+          "end": 6.28,
+          "text": " When you know how many turns you need, try a for loop, start at 2, and stop before 6.",
+          "avg_logprob": -0.26398432219312307
+        },
+        {
+          "start": 6.28,
+          "end": 8.24,
+          "text": " Which numbers will we visit?",
+          "avg_logprob": -0.26398432219312307
+        },
+        {
+          "start": 8.24,
+          "end": 13.96,
+          "text": " Follow the lap number as it changes, 2, 3, 4, then 5.",
+          "avg_logprob": -0.26398432219312307
+        },
+        {
+          "start": 13.96,
+          "end": 20.68,
+          "text": " Look at the indentation, move repeats inside the loop, done appears once, afterwards.",
+          "avg_logprob": -0.26398432219312307
+        },
+        {
+          "start": 20.68,
+          "end": 22.96,
+          "text": " What if the range just says 6?",
+          "avg_logprob": -0.26398432219312307
+        },
+        {
+          "start": 22.96,
+          "end": 24.96,
+          "text": " at zero and finish at five.",
+          "avg_logprob": -0.3944718360900879
+        }
+      ]
+    },
+    {
+      "id": "basics",
+      "duration": 40.0,
+      "audio_rms_dbfs": -23.195572239264052,
+      "peak_gain": 0.89,
+      "all_five_cues_within_scene": true,
+      "codec": "H.264/AAC",
+      "width": 540,
+      "height": 960,
+      "fps": 10,
+      "sample_rate": 24000,
+      "channels": 1,
+      "mp4_sha256": "0ccdea276280ad4d6af73062a342793ec0c3eb3772d9fd3401c8fc414ffab7e7",
+      "independent_whisper_transcript": [
+        {
+          "start": 0.0,
+          "end": 6.24,
+          "text": " Imagine you're tracking a journey. Here, distance stores the number 14. What happens if you type",
+          "avg_logprob": -0.12276824859723653
+        },
+        {
+          "start": 6.24,
+          "end": 13.200000000000001,
+          "text": " 14 yourself? Python reads your answer as text. To calculate with that answer, convert it to a",
+          "avg_logprob": -0.12276824859723653
+        },
+        {
+          "start": 13.200000000000001,
+          "end": 23.04,
+          "text": " whole number first. Now add 14 and 8. Divide the total by 2 and you get 11. Before you run the last",
+          "avg_logprob": -0.12276824859723653
+        },
+        {
+          "start": 23.04,
+          "end": 27.04,
+          "text": " example, predict the answer. Did you get 21?",
+          "avg_logprob": -0.33891009432928904
+        }
+      ]
+    }
+  ],
+  "highlight_checks": [
+    {
+      "id": "for-loops",
+      "events": [
+        0.0,
+        2.6,
+        8.0,
+        9.7,
+        16.0,
+        19.4,
+        20.2,
+        21.5,
+        24.0,
+        28.4,
+        32.0,
+        36.3
+      ],
+      "checks": [
+        {
+          "source_time": 0.9,
+          "keyword": "try",
+          "expected": 2.511,
+          "detected": 2.6,
+          "difference": 0.089,
+          "passed": true
+        },
+        {
+          "source_time": 10.1,
+          "keyword": "stop",
+          "expected": 9.621,
+          "detected": 9.7,
+          "difference": 0.079,
+          "passed": true
+        },
+        {
+          "source_time": 17.1,
+          "keyword": "three",
+          "expected": 19.352,
+          "detected": 19.4,
+          "difference": 0.048,
+          "passed": true
+        },
+        {
+          "source_time": 18.1,
+          "keyword": "four",
+          "expected": 20.132,
+          "detected": 20.2,
+          "difference": 0.068,
+          "passed": true
+        },
+        {
+          "source_time": 19.3,
+          "keyword": "five",
+          "expected": 21.453,
+          "detected": 21.5,
+          "difference": 0.047,
+          "passed": true
+        },
+        {
+          "source_time": 26.2,
+          "keyword": "Done",
+          "expected": 28.393,
+          "detected": 28.4,
+          "difference": 0.007,
+          "passed": true
+        },
+        {
+          "source_time": 33.9,
+          "keyword": "finish",
+          "expected": 36.292,
+          "detected": 36.3,
+          "difference": 0.008,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "basics",
+      "events": [
+        0.0,
+        2.9,
+        8.0,
+        11.6,
+        16.0,
+        18.5,
+        24.0,
+        27.6,
+        30.6,
+        32.0,
+        37.3
+      ],
+      "checks": [
+        {
+          "source_time": 1.8,
+          "keyword": "distance",
+          "expected": 2.871,
+          "detected": 2.9,
+          "difference": 0.029,
+          "passed": true
+        },
+        {
+          "source_time": 10.3,
+          "keyword": "Python",
+          "expected": 11.582,
+          "detected": 11.6,
+          "difference": 0.018,
+          "passed": true
+        },
+        {
+          "source_time": 17.8,
+          "keyword": "convert",
+          "expected": 18.431,
+          "detected": 18.5,
+          "difference": 0.069,
+          "passed": true
+        },
+        {
+          "source_time": 25.6,
+          "keyword": "Divide",
+          "expected": 27.521,
+          "detected": 27.6,
+          "difference": 0.079,
+          "passed": true
+        },
+        {
+          "source_time": 27.3,
+          "keyword": "eleven",
+          "expected": 30.523,
+          "detected": 30.6,
+          "difference": 0.077,
+          "passed": true
+        },
+        {
+          "source_time": 33.9,
+          "keyword": "twenty",
+          "expected": 37.212,
+          "detected": 37.3,
+          "difference": 0.088,
+          "passed": true
+        }
+      ],
+      "passed": true
+    }
+  ],
+  "portable_reproduction": {
+    "id": "for-loops",
+    "mp4_identical": true,
+    "vtt_identical": true,
+    "wav_identical": true
+  },
+  "limitations": [
+    "No human listening assessment of accent, perceived naturalness or every pronunciation.",
+    "Acoustic timing is model-estimated at about 20 ms and retained video is 10 fps.",
+    "Physical phone, tablet and Chromebook hardware not tested by this pipeline.",
+    "Only 2 of 13 Qwen replacements were generated; production replacement is not complete."
+  ],
+  "file_decode_check": "Both complete preview MP4 files decoded through FFmpeg without errors.",
+  "preview_javascript": "Inline preview JavaScript passed node --check.",
+  "browser_testing": {
+    "status": "not_completed",
+    "reason": "Local browser executable was unavailable; Playwright browser download failed. No browser playback or physical-device compatibility claim is made."
+  }
+}

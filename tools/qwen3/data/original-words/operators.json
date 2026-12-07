@@ -1,0 +1,515 @@
+{
+  "id": "operators",
+  "method": "known-transcript Whisper base.en cross-attention DTW",
+  "source": "media/operators.mp4",
+  "cues": [
+    {
+      "cue": 1,
+      "start": 0.0,
+      "end": 8.0,
+      "text": "Read each comparison as a question. Its answer will be true or false.",
+      "spoken_text": "Read each comparison as a question. Its answer will be true or false.",
+      "words": [
+        {
+          "word": " Read",
+          "start": 0.0,
+          "end": 0.16,
+          "probability": 0.7143
+        },
+        {
+          "word": " each",
+          "start": 0.16,
+          "end": 0.46,
+          "probability": 0.9981
+        },
+        {
+          "word": " comparison",
+          "start": 0.46,
+          "end": 0.7,
+          "probability": 0.9983
+        },
+        {
+          "word": " as",
+          "start": 0.7,
+          "end": 1.34,
+          "probability": 0.9974
+        },
+        {
+          "word": " a",
+          "start": 1.34,
+          "end": 1.4,
+          "probability": 0.9977
+        },
+        {
+          "word": " question",
+          "start": 1.4,
+          "end": 1.76,
+          "probability": 0.9983
+        },
+        {
+          "word": ".",
+          "start": 1.76,
+          "end": 2.34,
+          "probability": 0.5793
+        },
+        {
+          "word": " Its",
+          "start": 2.34,
+          "end": 2.38,
+          "probability": 0.7792
+        },
+        {
+          "word": " answer",
+          "start": 2.38,
+          "end": 2.78,
+          "probability": 0.9979
+        },
+        {
+          "word": " will",
+          "start": 2.78,
+          "end": 3.0,
+          "probability": 0.9965
+        },
+        {
+          "word": " be",
+          "start": 3.0,
+          "end": 3.14,
+          "probability": 0.9992
+        },
+        {
+          "word": " true",
+          "start": 3.14,
+          "end": 3.4,
+          "probability": 0.9798
+        },
+        {
+          "word": " or",
+          "start": 3.4,
+          "end": 3.76,
+          "probability": 0.9967
+        },
+        {
+          "word": " false",
+          "start": 3.76,
+          "end": 4.06,
+          "probability": 0.9995
+        },
+        {
+          "word": ".",
+          "start": 4.06,
+          "end": 4.68,
+          "probability": 0.9887
+        }
+      ]
+    },
+    {
+      "cue": 2,
+      "start": 8.0,
+      "end": 16.0,
+      "text": "At least includes the boundary. Forty is at least forty, even though it isn't greater.",
+      "spoken_text": "At least includes the boundary. Forty is at least forty, even though it isn't greater.",
+      "words": [
+        {
+          "word": " At",
+          "start": 8.0,
+          "end": 8.1,
+          "probability": 0.5271
+        },
+        {
+          "word": " least",
+          "start": 8.1,
+          "end": 8.22,
+          "probability": 0.9938
+        },
+        {
+          "word": " includes",
+          "start": 8.22,
+          "end": 8.56,
+          "probability": 0.9721
+        },
+        {
+          "word": " the",
+          "start": 8.56,
+          "end": 8.96,
+          "probability": 0.9979
+        },
+        {
+          "word": " boundary",
+          "start": 8.96,
+          "end": 9.24,
+          "probability": 0.7468
+        },
+        {
+          "word": ".",
+          "start": 9.24,
+          "end": 10.08,
+          "probability": 0.433
+        },
+        {
+          "word": " Forty",
+          "start": 10.08,
+          "end": 10.12,
+          "probability": 0.0821
+        },
+        {
+          "word": " is",
+          "start": 10.12,
+          "end": 10.42,
+          "probability": 0.9946
+        },
+        {
+          "word": " at",
+          "start": 10.42,
+          "end": 10.54,
+          "probability": 0.9972
+        },
+        {
+          "word": " least",
+          "start": 10.54,
+          "end": 10.68,
+          "probability": 0.9958
+        },
+        {
+          "word": " forty",
+          "start": 10.68,
+          "end": 11.08,
+          "probability": 0.7595
+        },
+        {
+          "word": ",",
+          "start": 11.08,
+          "end": 11.6,
+          "probability": 0.4818
+        },
+        {
+          "word": " even",
+          "start": 11.6,
+          "end": 11.82,
+          "probability": 0.9963
+        },
+        {
+          "word": " though",
+          "start": 11.82,
+          "end": 12.04,
+          "probability": 0.9958
+        },
+        {
+          "word": " it",
+          "start": 12.04,
+          "end": 12.2,
+          "probability": 0.9964
+        },
+        {
+          "word": " isn't",
+          "start": 12.2,
+          "end": 12.52,
+          "probability": 0.9949
+        },
+        {
+          "word": " greater",
+          "start": 12.52,
+          "end": 12.74,
+          "probability": 0.9942
+        },
+        {
+          "word": ".",
+          "start": 12.74,
+          "end": 13.38,
+          "probability": 0.9893
+        }
+      ]
+    },
+    {
+      "cue": 3,
+      "start": 16.0,
+      "end": 24.0,
+      "text": "One equals sign stores a value. Two equals signs ask whether values match.",
+      "spoken_text": "One equals sign stores a value. Two equals signs ask whether values match.",
+      "words": [
+        {
+          "word": " One",
+          "start": 16.0,
+          "end": 16.14,
+          "probability": 0.3576
+        },
+        {
+          "word": " equals",
+          "start": 16.14,
+          "end": 16.44,
+          "probability": 0.9468
+        },
+        {
+          "word": " sign",
+          "start": 16.44,
+          "end": 16.8,
+          "probability": 0.9668
+        },
+        {
+          "word": " stores",
+          "start": 16.8,
+          "end": 17.28,
+          "probability": 0.8024
+        },
+        {
+          "word": " a",
+          "start": 17.28,
+          "end": 17.44,
+          "probability": 0.9978
+        },
+        {
+          "word": " value",
+          "start": 17.44,
+          "end": 17.76,
+          "probability": 0.9953
+        },
+        {
+          "word": ".",
+          "start": 17.76,
+          "end": 18.28,
+          "probability": 0.758
+        },
+        {
+          "word": " Two",
+          "start": 18.28,
+          "end": 18.36,
+          "probability": 0.9951
+        },
+        {
+          "word": " equals",
+          "start": 18.36,
+          "end": 18.72,
+          "probability": 0.9789
+        },
+        {
+          "word": " signs",
+          "start": 18.72,
+          "end": 19.1,
+          "probability": 0.9858
+        },
+        {
+          "word": " ask",
+          "start": 19.1,
+          "end": 19.54,
+          "probability": 0.9679
+        },
+        {
+          "word": " whether",
+          "start": 19.54,
+          "end": 19.8,
+          "probability": 0.6741
+        },
+        {
+          "word": " values",
+          "start": 19.8,
+          "end": 20.22,
+          "probability": 0.9764
+        },
+        {
+          "word": " match",
+          "start": 20.22,
+          "end": 20.56,
+          "probability": 0.9993
+        },
+        {
+          "word": ".",
+          "start": 20.56,
+          "end": 21.08,
+          "probability": 0.9949
+        }
+      ]
+    },
+    {
+      "cue": 4,
+      "start": 24.0,
+      "end": 32.0,
+      "text": "Put the actual numbers into the comparison. Is the statement still true?",
+      "spoken_text": "Put the actual numbers into the comparison. Is the statement still true?",
+      "words": [
+        {
+          "word": " Put",
+          "start": 24.0,
+          "end": 24.08,
+          "probability": 0.0
+        },
+        {
+          "word": " the",
+          "start": 24.08,
+          "end": 24.18,
+          "probability": 0.9959
+        },
+        {
+          "word": " actual",
+          "start": 24.18,
+          "end": 24.52,
+          "probability": 0.9987
+        },
+        {
+          "word": " numbers",
+          "start": 24.52,
+          "end": 24.98,
+          "probability": 0.997
+        },
+        {
+          "word": " into",
+          "start": 24.98,
+          "end": 25.42,
+          "probability": 0.9893
+        },
+        {
+          "word": " the",
+          "start": 25.42,
+          "end": 25.54,
+          "probability": 0.9957
+        },
+        {
+          "word": " comparison",
+          "start": 25.54,
+          "end": 25.96,
+          "probability": 0.999
+        },
+        {
+          "word": ".",
+          "start": 25.96,
+          "end": 26.64,
+          "probability": 0.3593
+        },
+        {
+          "word": " Is",
+          "start": 26.64,
+          "end": 26.68,
+          "probability": 0.9804
+        },
+        {
+          "word": " the",
+          "start": 26.68,
+          "end": 26.78,
+          "probability": 0.9969
+        },
+        {
+          "word": " statement",
+          "start": 26.78,
+          "end": 27.14,
+          "probability": 0.7156
+        },
+        {
+          "word": " still",
+          "start": 27.14,
+          "end": 27.62,
+          "probability": 0.9952
+        },
+        {
+          "word": " true",
+          "start": 27.62,
+          "end": 28.0,
+          "probability": 0.9981
+        },
+        {
+          "word": "?",
+          "start": 28.0,
+          "end": 28.54,
+          "probability": 0.9454
+        }
+      ]
+    },
+    {
+      "cue": 5,
+      "start": 32.0,
+      "end": 40.0,
+      "text": "Try saying this condition aloud. If the values differ, print the message.",
+      "spoken_text": "Try saying this condition aloud. If the values differ, print the message.",
+      "words": [
+        {
+          "word": " Try",
+          "start": 32.0,
+          "end": 32.14,
+          "probability": 0.8953
+        },
+        {
+          "word": " saying",
+          "start": 32.14,
+          "end": 32.54,
+          "probability": 0.9956
+        },
+        {
+          "word": " this",
+          "start": 32.54,
+          "end": 32.84,
+          "probability": 0.9827
+        },
+        {
+          "word": " condition",
+          "start": 32.84,
+          "end": 33.24,
+          "probability": 0.997
+        },
+        {
+          "word": " aloud",
+          "start": 33.24,
+          "end": 33.62,
+          "probability": 0.9342
+        },
+        {
+          "word": ".",
+          "start": 33.62,
+          "end": 34.32,
+          "probability": 0.1084
+        },
+        {
+          "word": " If",
+          "start": 34.32,
+          "end": 34.34,
+          "probability": 0.9887
+        },
+        {
+          "word": " the",
+          "start": 34.34,
+          "end": 34.44,
+          "probability": 0.9933
+        },
+        {
+          "word": " values",
+          "start": 34.44,
+          "end": 34.72,
+          "probability": 0.9885
+        },
+        {
+          "word": " differ",
+          "start": 34.72,
+          "end": 35.08,
+          "probability": 0.9901
+        },
+        {
+          "word": ",",
+          "start": 35.08,
+          "end": 35.08,
+          "probability": 0.9013
+        },
+        {
+          "word": " print",
+          "start": 35.08,
+          "end": 35.64,
+          "probability": 0.9936
+        },
+        {
+          "word": " the",
+          "start": 35.64,
+          "end": 35.78,
+          "probability": 0.9975
+        },
+        {
+          "word": " message",
+          "start": 35.78,
+          "end": 36.14,
+          "probability": 0.9965
+        },
+        {
+          "word": ".",
+          "start": 36.14,
+          "end": 36.66,
+          "probability": 0.988
+        }
+      ]
+    }
+  ],
+  "source_sha256": "e53d7d828de16a45960c239f346075b5e0ecc41aad81c818493c4886f1a3de12"
+}

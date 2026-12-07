@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Qwen3 voice preview · Year 9 Revision Studio</title>
+  <style>
+    :root{color-scheme:dark;--bg:#101b33;--panel:#1c2b47;--text:#f3f6ff;--muted:#bbc9e0;--teal:#4fdfc7;--gold:#ffdc72}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:17px/1.65 system-ui,sans-serif}main{width:min(1120px,100%);margin:auto;padding:36px 24px 64px}a{color:var(--teal);text-underline-offset:.2em}a:focus-visible,video:focus-visible{outline:3px solid var(--gold);outline-offset:5px}.eyebrow{color:var(--teal);font-weight:800;letter-spacing:.1em;font-size:.8rem}h1{font-size:clamp(2.1rem,5vw,3.4rem);line-height:1.15;max-width:850px;margin:16px 0}h2{font-size:1.45rem;line-height:1.3;margin:0 0 8px}.intro{max-width:800px;color:var(--muted)}.status{margin:25px 0 34px;border-left:4px solid var(--gold);background:#24334c;padding:15px 20px;border-radius:0 12px 12px 0}.status strong{color:var(--gold)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}.card{background:var(--panel);border:1px solid #3b4c68;border-radius:20px;overflow:hidden;min-width:0}.card-header{padding:22px 24px 18px}.tag{color:var(--teal);font-size:.8rem;font-weight:750;letter-spacing:.06em}.description{color:var(--muted);margin:4px 0 0;font-size:.95rem}.video-wrap{background:#0a1224;display:flex;justify-content:center}video{display:block;width:100%;max-height:620px;aspect-ratio:9/16;object-fit:contain}.caption{margin:0;min-height:6.8em;padding:17px 24px;background:#263753;border-top:3px solid var(--teal);font-size:1.05rem;color:white}.caption-label{display:block;color:var(--teal);font-size:.72rem;letter-spacing:.09em;font-weight:800;margin-bottom:5px}.actions{display:flex;flex-wrap:wrap;gap:12px 20px;padding:18px 24px}.notes{margin-top:30px;color:var(--muted);max-width:850px}.notes li{margin:.45em 0}.foot{margin-top:35px;padding-top:20px;border-top:1px solid #3b4c68;color:var(--muted);font-size:.9rem}@media(max-width:700px){main{padding:24px 16px 40px}.grid{grid-template-columns:1fr}.card-header,.caption,.actions{padding-left:18px;padding-right:18px}video{max-height:none}.caption{min-height:7em}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+  </style>
+</head>
+<body>
+<main>
+  <div class="eyebrow">YEAR 9 · MIDYEAR REVISION · TEACHER PREVIEW</div>
+  <h1>A new voice for your revision clips</h1>
+  <p class="intro">Two complete recordings using Qwen3-TTS and its Ryan voice. Press play to hear the narration, follow the gold highlights and read the captions underneath.</p>
+  <div class="status"><strong>Review copy: 2 of 13 clips generated.</strong> The other 11 recordings are pending. These previews have not replaced the clips on the live revision site.</div>
+  <div class="grid">
+    <article class="card" id="for-loops">
+      <header class="card-header"><div class="tag">40 SECONDS · QWEN3-TTS / RYAN</div><h2>For loops: count each turn</h2><p class="description">Listen for “four loop”; the displayed Python keyword remains <code>for</code>.</p></header>
+      <div class="video-wrap"><video controls playsinline preload="metadata" poster="media/for-loops.webp" aria-label="For loops with Qwen3 Ryan narration"><source src="media/qwen3-preview/for-loops.mp4" type="video/mp4"><track kind="metadata" src="media/qwen3-preview/for-loops.vtt" srclang="en" label="English captions" default>Your browser cannot play this video. Use the download link below.</video></div>
+      <p class="caption" aria-label="Video captions"><span class="caption-label">CAPTIONS</span><span class="caption-text">Press play to hear the new voice.</span></p>
+      <div class="actions"><a href="media/qwen3-preview/for-loops.mp4" download>Download clip</a><a href="media/qwen3-preview/for-loops.vtt" download>Download captions</a></div>
+    </article>
+    <article class="card" id="basics">
+      <header class="card-header"><div class="tag">40 SECONDS · QWEN3-TTS / RYAN</div><h2>Your first Python program</h2><p class="description">Variables, user input, conversion and simple calculations.</p></header>
+      <div class="video-wrap"><video controls playsinline preload="metadata" poster="media/basics.webp" aria-label="Python basics with Qwen3 Ryan narration"><source src="media/qwen3-preview/basics.mp4" type="video/mp4"><track kind="metadata" src="media/qwen3-preview/basics.vtt" srclang="en" label="English captions" default>Your browser cannot play this video. Use the download link below.</video></div>
+      <p class="caption" aria-label="Video captions"><span class="caption-label">CAPTIONS</span><span class="caption-text">Press play to hear the new voice.</span></p>
+      <div class="actions"><a href="media/qwen3-preview/basics.mp4" download>Download clip</a><a href="media/qwen3-preview/basics.vtt" download>Download captions</a></div>
+    </article>
+  </div>
+  <section class="notes" aria-labelledby="review-heading"><h2 id="review-heading">What to listen for</h2><ul><li>A calm teaching pace, with time to read each example.</li><li>Clear programming words and numbers.</li><li>Gold highlights that follow the relevant spoken explanation.</li></ul><p>The voice is AI generated. Perceived naturalness, accent and pronunciation should be judged by listening to these previews.</p></section>
+  <footer class="foot">Year 9 Revision Studio · Mr Hollingsworth · Preview for review before publishing</footer>
+</main>
+<script>
+  const videos=[...document.querySelectorAll('video')];
+  videos.forEach(video=>{
+    const caption=video.closest('article').querySelector('.caption-text');
+    const track=video.textTracks[0];
+    function updateCaption(){caption.textContent=track?.activeCues?.[0]?.text||(video.ended?'Clip finished. Replay it or try the example.':video.currentTime>0?'Pause and read the example.':'Press play to hear the new voice.');}
+    if(track){track.mode='hidden';track.addEventListener('cuechange',updateCaption);}
+    ['loadedmetadata','seeked','ended'].forEach(event=>video.addEventListener(event,updateCaption));
+    video.addEventListener('play',()=>videos.forEach(other=>{if(other!==video)other.pause();}));
+    video.addEventListener('error',()=>{caption.textContent='The preview could not load. Please use Download clip below.';});
+  });
+  const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(!entry.isIntersecting)entry.target.pause();}),{threshold:.1});
+  videos.forEach(video=>observer.observe(video));
+  document.addEventListener('visibilitychange',()=>{if(document.hidden)videos.forEach(video=>video.pause());});
+</script>
+</body>
+</html>

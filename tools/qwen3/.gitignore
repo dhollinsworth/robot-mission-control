@@ -1,0 +1,12 @@
+generated/
+rendered/
+.models/
+.cache/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.request.json
+*.result.json
+progress.json
+stop.json

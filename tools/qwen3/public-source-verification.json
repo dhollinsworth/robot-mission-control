@@ -1,0 +1,93 @@
+[
+  {
+    "file": "basics.vtt",
+    "public_url": "https://raw.githubusercontent.com/dhollinsworth/robot-mission-control/main/media/basics.vtt",
+    "unauthenticated_http_status": 200,
+    "exact_local_match": true,
+    "sha256": "c1261aadf7d40f03c32d2d387a844ac4b790ad54418b0bc9676d1e1664154eba"
+  },
+  {
+    "file": "binary-denary.vtt",
+    "public_url": "https://raw.githubusercontent.com/dhollinsworth/robot-mission-control/main/media/binary-denary.vtt",
+    "unauthenticated_http_status": 200,
+    "exact_local_match": true,
+    "sha256": "c22cc3925362e69a4c956fc3f4e91133c4f4908b1e902f840c53106d2af2ef9d"
+  },
+  {
+    "file": "binary-hex.vtt",
+    "public_url": "https://raw.githubusercontent.com/dhollinsworth/robot-mission-control/main/media/binary-hex.vtt",
+    "unauthenticated_http_status": 200,
+    "exact_local_match": true,
+    "sha256": "5441dcaeda102b972949b11d2d4b941c83fd74dc94f8732dc24c4eb6584af180"
+  },
+  {
+    "file": "data-types.vtt",
+    "public_url": "https://raw.githubusercontent.com/dhollinsworth/robot-mission-control/main/media/data-types.vtt",
+    "unauthenticated_http_status": 200,
+    "exact_local_match": true,
+    "sha256": "a9fabb8e287b91b27433c6122c73b6b91ad690d3490aeda8b6ae0282d0fc20f7"
+  },
+  {
+    "file": "debugging.vtt",
+    "public_url": "https://raw.githubusercontent.com/dhollinsworth/robot-mission-control/main/media/debugging.vtt",
+    "unauthenticated_http_status": 200,
+    "exact_local_match": true,
+    "sha256": "ffb74b147547de3a8e532d61944ed0025c686edae5520ff15ffc761570666b1e"
+  },
+  {
+    "file": "denary-binary.vtt",
+    "public_url": "https://raw.githubusercontent.com/dhollinsworth/robot-mission-control/main/media/denary-binary.vtt",
+    "unauthenticated_http_status": 200,
+    "exact_local_match": true,
+    "sha256": "9cb434e1e6414b52b1212894ec56f22cef59fca37cdc838ea6aa9c04acdf4c3b"
+  },
+  {
+    "file": "devices.vtt",
+    "public_url": "https://raw.githubusercontent.com/dhollinsworth/robot-mission-control/main/media/devices.vtt",
+    "unauthenticated_http_status": 200,
+    "exact_local_match": true,
+    "sha256": "822d39de45b992941b221c1b1c610d6130a41cc78fd94c97c3b4f8c94370d2f9"
+  },
+  {
+    "file": "for-loops.vtt",
+    "public_url": "https://raw.githubusercontent.com/dhollinsworth/robot-mission-control/main/media/for-loops.vtt",
+    "unauthenticated_http_status": 200,
+    "exact_local_match": true,
+    "sha256": "5c08d9e0f932be38386e00a6259673409e6010d4f89b94ebc48a1ee6a4251dcb"
+  },
+  {
+    "file": "logic-gates.vtt",
+    "public_url": "https://raw.githubusercontent.com/dhollinsworth/robot-mission-control/main/media/logic-gates.vtt",
+    "unauthenticated_http_status": 200,
+    "exact_local_match": true,
+    "sha256": "3fa87fd670bc74dfc2283feb8a0cb32b37433e18ab3b9c2c3dbcf08faae01277"
+  },
+  {
+    "file": "operators.vtt",
+    "public_url": "https://raw.githubusercontent.com/dhollinsworth/robot-mission-control/main/media/operators.vtt",
+    "unauthenticated_http_status": 200,
+    "exact_local_match": true,
+    "sha256": "412616b3399163c3892ef59827bf954b6a3258983cbeb75e7bd987cf03d8d418"
+  },
+  {
+    "file": "selection.vtt",
+    "public_url": "https://raw.githubusercontent.com/dhollinsworth/robot-mission-control/main/media/selection.vtt",
+    "unauthenticated_http_status": 200,
+    "exact_local_match": true,
+    "sha256": "bb186fa8aaa6a2f8a079698841e0a2fab618c5b0788fae8bd6eac368a0d5de8f"
+  },
+  {
+    "file": "sensors.vtt",
+    "public_url": "https://raw.githubusercontent.com/dhollinsworth/robot-mission-control/main/media/sensors.vtt",
+    "unauthenticated_http_status": 200,
+    "exact_local_match": true,
+    "sha256": "fa3d2e19064444d7c9181bcf61df1530695fc3a7326e442ee97b86660ddcf3e4"
+  },
+  {
+    "file": "while-loops.vtt",
+    "public_url": "https://raw.githubusercontent.com/dhollinsworth/robot-mission-control/main/media/while-loops.vtt",
+    "unauthenticated_http_status": 200,
+    "exact_local_match": true,
+    "sha256": "720b0a071e51a5b1d302b1890e22e19b15ce7951fd4ecb489714c04f21da71f9"
+  }
+]

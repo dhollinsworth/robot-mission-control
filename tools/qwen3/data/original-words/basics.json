@@ -1,0 +1,515 @@
+{
+  "id": "basics",
+  "method": "known-transcript Whisper base.en cross-attention DTW",
+  "source": "media/basics.mp4",
+  "cues": [
+    {
+      "cue": 1,
+      "start": 0.0,
+      "end": 8.0,
+      "text": "Imagine you're tracking a journey. Here, distance stores the number fourteen.",
+      "spoken_text": "Imagine you're tracking a journey. Here, distance stores the number fourteen.",
+      "words": [
+        {
+          "word": " Imagine",
+          "start": 0.0,
+          "end": 0.32,
+          "probability": 0.9594
+        },
+        {
+          "word": " you're",
+          "start": 0.32,
+          "end": 0.62,
+          "probability": 0.9319
+        },
+        {
+          "word": " tracking",
+          "start": 0.62,
+          "end": 0.9,
+          "probability": 0.9963
+        },
+        {
+          "word": " a",
+          "start": 0.9,
+          "end": 1.06,
+          "probability": 0.9945
+        },
+        {
+          "word": " journey",
+          "start": 1.06,
+          "end": 1.44,
+          "probability": 0.9938
+        },
+        {
+          "word": ".",
+          "start": 1.44,
+          "end": 2.04,
+          "probability": 0.5684
+        },
+        {
+          "word": " Here",
+          "start": 2.04,
+          "end": 2.04,
+          "probability": 0.9828
+        },
+        {
+          "word": ",",
+          "start": 2.04,
+          "end": 2.32,
+          "probability": 0.8891
+        },
+        {
+          "word": " distance",
+          "start": 2.32,
+          "end": 2.66,
+          "probability": 0.8491
+        },
+        {
+          "word": " stores",
+          "start": 2.66,
+          "end": 3.12,
+          "probability": 0.8732
+        },
+        {
+          "word": " the",
+          "start": 3.12,
+          "end": 3.36,
+          "probability": 0.9952
+        },
+        {
+          "word": " number",
+          "start": 3.36,
+          "end": 3.56,
+          "probability": 0.9754
+        },
+        {
+          "word": " fourteen",
+          "start": 3.56,
+          "end": 3.96,
+          "probability": 0.1433
+        },
+        {
+          "word": ".",
+          "start": 3.96,
+          "end": 4.58,
+          "probability": 0.9872
+        }
+      ]
+    },
+    {
+      "cue": 2,
+      "start": 8.0,
+      "end": 16.0,
+      "text": "What happens if you type fourteen yourself? Python reads your answer as text.",
+      "spoken_text": "What happens if you type fourteen yourself? Python reads your answer as text.",
+      "words": [
+        {
+          "word": " What",
+          "start": 8.0,
+          "end": 8.1,
+          "probability": 0.9184
+        },
+        {
+          "word": " happens",
+          "start": 8.1,
+          "end": 8.4,
+          "probability": 0.9983
+        },
+        {
+          "word": " if",
+          "start": 8.4,
+          "end": 8.74,
+          "probability": 0.9879
+        },
+        {
+          "word": " you",
+          "start": 8.74,
+          "end": 8.84,
+          "probability": 0.9941
+        },
+        {
+          "word": " type",
+          "start": 8.84,
+          "end": 9.04,
+          "probability": 0.9933
+        },
+        {
+          "word": " fourteen",
+          "start": 9.04,
+          "end": 9.42,
+          "probability": 0.0381
+        },
+        {
+          "word": " yourself",
+          "start": 9.42,
+          "end": 9.92,
+          "probability": 0.9864
+        },
+        {
+          "word": "?",
+          "start": 9.92,
+          "end": 10.52,
+          "probability": 0.5236
+        },
+        {
+          "word": " Python",
+          "start": 10.52,
+          "end": 10.74,
+          "probability": 0.926
+        },
+        {
+          "word": " reads",
+          "start": 10.74,
+          "end": 11.1,
+          "probability": 0.9956
+        },
+        {
+          "word": " your",
+          "start": 11.1,
+          "end": 11.34,
+          "probability": 0.9895
+        },
+        {
+          "word": " answer",
+          "start": 11.34,
+          "end": 11.74,
+          "probability": 0.8819
+        },
+        {
+          "word": " as",
+          "start": 11.74,
+          "end": 11.98,
+          "probability": 0.9947
+        },
+        {
+          "word": " text",
+          "start": 11.98,
+          "end": 12.32,
+          "probability": 0.9822
+        },
+        {
+          "word": ".",
+          "start": 12.32,
+          "end": 12.72,
+          "probability": 0.9508
+        }
+      ]
+    },
+    {
+      "cue": 3,
+      "start": 16.0,
+      "end": 24.0,
+      "text": "To calculate with that answer, convert it to a whole number first.",
+      "spoken_text": "To calculate with that answer, convert it to a whole number first.",
+      "words": [
+        {
+          "word": " To",
+          "start": 16.0,
+          "end": 16.08,
+          "probability": 0.3304
+        },
+        {
+          "word": " calculate",
+          "start": 16.08,
+          "end": 16.38,
+          "probability": 0.9975
+        },
+        {
+          "word": " with",
+          "start": 16.38,
+          "end": 16.84,
+          "probability": 0.976
+        },
+        {
+          "word": " that",
+          "start": 16.84,
+          "end": 17.02,
+          "probability": 0.9947
+        },
+        {
+          "word": " answer",
+          "start": 17.02,
+          "end": 17.5,
+          "probability": 0.9964
+        },
+        {
+          "word": ",",
+          "start": 17.5,
+          "end": 17.94,
+          "probability": 0.8082
+        },
+        {
+          "word": " convert",
+          "start": 17.94,
+          "end": 18.08,
+          "probability": 0.9978
+        },
+        {
+          "word": " it",
+          "start": 18.08,
+          "end": 18.34,
+          "probability": 0.9975
+        },
+        {
+          "word": " to",
+          "start": 18.34,
+          "end": 18.48,
+          "probability": 0.9931
+        },
+        {
+          "word": " a",
+          "start": 18.48,
+          "end": 18.6,
+          "probability": 0.9866
+        },
+        {
+          "word": " whole",
+          "start": 18.6,
+          "end": 18.84,
+          "probability": 0.9562
+        },
+        {
+          "word": " number",
+          "start": 18.84,
+          "end": 19.14,
+          "probability": 0.9828
+        },
+        {
+          "word": " first",
+          "start": 19.14,
+          "end": 19.58,
+          "probability": 0.9796
+        },
+        {
+          "word": ".",
+          "start": 19.58,
+          "end": 20.1,
+          "probability": 0.9846
+        }
+      ]
+    },
+    {
+      "cue": 4,
+      "start": 24.0,
+      "end": 32.0,
+      "text": "Now add fourteen and eight. Divide the total by two, and you get eleven.",
+      "spoken_text": "Now add fourteen and eight. Divide the total by two, and you get eleven.",
+      "words": [
+        {
+          "word": " Now",
+          "start": 24.0,
+          "end": 24.16,
+          "probability": 0.8905
+        },
+        {
+          "word": " add",
+          "start": 24.16,
+          "end": 24.4,
+          "probability": 0.9186
+        },
+        {
+          "word": " fourteen",
+          "start": 24.4,
+          "end": 24.74,
+          "probability": 0.0358
+        },
+        {
+          "word": " and",
+          "start": 24.74,
+          "end": 25.08,
+          "probability": 0.9938
+        },
+        {
+          "word": " eight",
+          "start": 25.08,
+          "end": 25.28,
+          "probability": 0.9771
+        },
+        {
+          "word": ".",
+          "start": 25.28,
+          "end": 25.98,
+          "probability": 0.4421
+        },
+        {
+          "word": " Divide",
+          "start": 25.98,
+          "end": 26.0,
+          "probability": 0.9918
+        },
+        {
+          "word": " the",
+          "start": 26.0,
+          "end": 26.24,
+          "probability": 0.9976
+        },
+        {
+          "word": " total",
+          "start": 26.24,
+          "end": 26.42,
+          "probability": 0.9945
+        },
+        {
+          "word": " by",
+          "start": 26.42,
+          "end": 26.76,
+          "probability": 0.9981
+        },
+        {
+          "word": " two",
+          "start": 26.76,
+          "end": 27.04,
+          "probability": 0.9864
+        },
+        {
+          "word": ",",
+          "start": 27.04,
+          "end": 27.38,
+          "probability": 0.3546
+        },
+        {
+          "word": " and",
+          "start": 27.38,
+          "end": 27.52,
+          "probability": 0.9949
+        },
+        {
+          "word": " you",
+          "start": 27.52,
+          "end": 27.62,
+          "probability": 0.9975
+        },
+        {
+          "word": " get",
+          "start": 27.62,
+          "end": 27.8,
+          "probability": 0.9977
+        },
+        {
+          "word": " eleven",
+          "start": 27.8,
+          "end": 28.04,
+          "probability": 0.9694
+        },
+        {
+          "word": ".",
+          "start": 28.04,
+          "end": 28.66,
+          "probability": 0.9912
+        }
+      ]
+    },
+    {
+      "cue": 5,
+      "start": 32.0,
+      "end": 40.0,
+      "text": "Before you run the last example, predict the answer. Did you get twenty-one?",
+      "spoken_text": "Before you run the last example, predict the answer. Did you get twenty-one?",
+      "words": [
+        {
+          "word": " Before",
+          "start": 32.0,
+          "end": 32.2,
+          "probability": 0.8542
+        },
+        {
+          "word": " you",
+          "start": 32.2,
+          "end": 32.38,
+          "probability": 0.9982
+        },
+        {
+          "word": " run",
+          "start": 32.38,
+          "end": 32.58,
+          "probability": 0.9964
+        },
+        {
+          "word": " the",
+          "start": 32.58,
+          "end": 32.78,
+          "probability": 0.9938
+        },
+        {
+          "word": " last",
+          "start": 32.78,
+          "end": 33.0,
+          "probability": 0.9966
+        },
+        {
+          "word": " example",
+          "start": 33.0,
+          "end": 33.58,
+          "probability": 0.9964
+        },
+        {
+          "word": ",",
+          "start": 33.58,
+          "end": 33.9,
+          "probability": 0.8689
+        },
+        {
+          "word": " predict",
+          "start": 33.9,
+          "end": 34.08,
+          "probability": 0.9975
+        },
+        {
+          "word": " the",
+          "start": 34.08,
+          "end": 34.34,
+          "probability": 0.9988
+        },
+        {
+          "word": " answer",
+          "start": 34.34,
+          "end": 34.62,
+          "probability": 0.9963
+        },
+        {
+          "word": ".",
+          "start": 34.62,
+          "end": 35.24,
+          "probability": 0.8065
+        },
+        {
+          "word": " Did",
+          "start": 35.24,
+          "end": 35.3,
+          "probability": 0.9944
+        },
+        {
+          "word": " you",
+          "start": 35.3,
+          "end": 35.4,
+          "probability": 0.9987
+        },
+        {
+          "word": " get",
+          "start": 35.4,
+          "end": 35.54,
+          "probability": 0.9989
+        },
+        {
+          "word": " twenty",
+          "start": 35.54,
+          "end": 35.8,
+          "probability": 0.0256
+        },
+        {
+          "word": "-one",
+          "start": 35.8,
+          "end": 36.16,
+          "probability": 0.7485
+        },
+        {
+          "word": "?",
+          "start": 36.16,
+          "end": 36.58,
+          "probability": 0.965
+        }
+      ]
+    }
+  ],
+  "source_sha256": "9c05b933784c5cd2190ddb56d51f82b16811518d7621a5a5210af65d0b1c580b"
+}

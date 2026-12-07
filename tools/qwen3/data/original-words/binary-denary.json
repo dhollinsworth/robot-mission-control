@@ -1,0 +1,497 @@
+{
+  "id": "binary-denary",
+  "method": "known-transcript Whisper base.en cross-attention DTW",
+  "source": "media/binary-denary.mp4",
+  "cues": [
+    {
+      "cue": 1,
+      "start": 0.0,
+      "end": 8.0,
+      "text": "Start on the right at one. Moving left, double the value of each column.",
+      "spoken_text": "Start on the right at one. Moving left, double the value of each column.",
+      "words": [
+        {
+          "word": " Start",
+          "start": 0.0,
+          "end": 0.2,
+          "probability": 0.8952
+        },
+        {
+          "word": " on",
+          "start": 0.2,
+          "end": 0.42,
+          "probability": 0.9924
+        },
+        {
+          "word": " the",
+          "start": 0.42,
+          "end": 0.54,
+          "probability": 0.996
+        },
+        {
+          "word": " right",
+          "start": 0.54,
+          "end": 0.74,
+          "probability": 0.9951
+        },
+        {
+          "word": " at",
+          "start": 0.74,
+          "end": 0.9,
+          "probability": 0.9891
+        },
+        {
+          "word": " one",
+          "start": 0.9,
+          "end": 1.1,
+          "probability": 0.5408
+        },
+        {
+          "word": ".",
+          "start": 1.1,
+          "end": 1.74,
+          "probability": 0.0603
+        },
+        {
+          "word": " Moving",
+          "start": 1.74,
+          "end": 1.74,
+          "probability": 0.9695
+        },
+        {
+          "word": " left",
+          "start": 1.74,
+          "end": 2.06,
+          "probability": 0.9893
+        },
+        {
+          "word": ",",
+          "start": 2.06,
+          "end": 2.46,
+          "probability": 0.8823
+        },
+        {
+          "word": " double",
+          "start": 2.46,
+          "end": 2.58,
+          "probability": 0.992
+        },
+        {
+          "word": " the",
+          "start": 2.58,
+          "end": 2.84,
+          "probability": 0.9988
+        },
+        {
+          "word": " value",
+          "start": 2.84,
+          "end": 3.14,
+          "probability": 0.9965
+        },
+        {
+          "word": " of",
+          "start": 3.14,
+          "end": 3.3,
+          "probability": 0.9969
+        },
+        {
+          "word": " each",
+          "start": 3.3,
+          "end": 3.52,
+          "probability": 0.9997
+        },
+        {
+          "word": " column",
+          "start": 3.52,
+          "end": 3.8,
+          "probability": 0.9972
+        },
+        {
+          "word": ".",
+          "start": 3.8,
+          "end": 4.42,
+          "probability": 0.9914
+        }
+      ]
+    },
+    {
+      "cue": 2,
+      "start": 8.0,
+      "end": 16.0,
+      "text": "A one means count this column. A zero means leave it out.",
+      "spoken_text": "A one means count this column. A zero means leave it out.",
+      "words": [
+        {
+          "word": " A",
+          "start": 8.0,
+          "end": 8.08,
+          "probability": 0.5305
+        },
+        {
+          "word": " one",
+          "start": 8.08,
+          "end": 8.2,
+          "probability": 0.6308
+        },
+        {
+          "word": " means",
+          "start": 8.2,
+          "end": 8.42,
+          "probability": 0.9693
+        },
+        {
+          "word": " count",
+          "start": 8.42,
+          "end": 8.78,
+          "probability": 0.9195
+        },
+        {
+          "word": " this",
+          "start": 8.78,
+          "end": 9.08,
+          "probability": 0.9808
+        },
+        {
+          "word": " column",
+          "start": 9.08,
+          "end": 9.38,
+          "probability": 0.9988
+        },
+        {
+          "word": ".",
+          "start": 9.38,
+          "end": 9.92,
+          "probability": 0.2591
+        },
+        {
+          "word": " A",
+          "start": 9.92,
+          "end": 9.92,
+          "probability": 0.9906
+        },
+        {
+          "word": " zero",
+          "start": 9.92,
+          "end": 10.22,
+          "probability": 0.9555
+        },
+        {
+          "word": " means",
+          "start": 10.22,
+          "end": 10.58,
+          "probability": 0.9986
+        },
+        {
+          "word": " leave",
+          "start": 10.58,
+          "end": 10.94,
+          "probability": 0.9791
+        },
+        {
+          "word": " it",
+          "start": 10.94,
+          "end": 11.08,
+          "probability": 0.9972
+        },
+        {
+          "word": " out",
+          "start": 11.08,
+          "end": 11.32,
+          "probability": 0.9997
+        },
+        {
+          "word": ".",
+          "start": 11.32,
+          "end": 11.84,
+          "probability": 0.9915
+        }
+      ]
+    },
+    {
+      "cue": 3,
+      "start": 16.0,
+      "end": 24.0,
+      "text": "Here the ones line up with sixteen, four, and one.",
+      "spoken_text": "Here the ones line up with sixteen, four, and one.",
+      "words": [
+        {
+          "word": " Here",
+          "start": 16.0,
+          "end": 16.16,
+          "probability": 0.8038
+        },
+        {
+          "word": " the",
+          "start": 16.16,
+          "end": 16.28,
+          "probability": 0.6047
+        },
+        {
+          "word": " ones",
+          "start": 16.28,
+          "end": 16.44,
+          "probability": 0.9356
+        },
+        {
+          "word": " line",
+          "start": 16.44,
+          "end": 16.72,
+          "probability": 0.9796
+        },
+        {
+          "word": " up",
+          "start": 16.72,
+          "end": 16.96,
+          "probability": 0.9916
+        },
+        {
+          "word": " with",
+          "start": 16.96,
+          "end": 17.12,
+          "probability": 0.9947
+        },
+        {
+          "word": " sixteen",
+          "start": 17.12,
+          "end": 17.46,
+          "probability": 0.0623
+        },
+        {
+          "word": ",",
+          "start": 17.46,
+          "end": 17.98,
+          "probability": 0.8385
+        },
+        {
+          "word": " four",
+          "start": 17.98,
+          "end": 18.1,
+          "probability": 0.9905
+        },
+        {
+          "word": ",",
+          "start": 18.1,
+          "end": 18.42,
+          "probability": 0.3678
+        },
+        {
+          "word": " and",
+          "start": 18.42,
+          "end": 18.52,
+          "probability": 0.9983
+        },
+        {
+          "word": " one",
+          "start": 18.52,
+          "end": 18.7,
+          "probability": 0.9973
+        },
+        {
+          "word": ".",
+          "start": 18.7,
+          "end": 19.24,
+          "probability": 0.9914
+        }
+      ]
+    },
+    {
+      "cue": 4,
+      "start": 24.0,
+      "end": 32.0,
+      "text": "Add those three values together. Sixteen plus four plus one makes twenty-one.",
+      "spoken_text": "Add those three values together. Sixteen plus four plus one makes twenty-one.",
+      "words": [
+        {
+          "word": " Add",
+          "start": 24.0,
+          "end": 24.12,
+          "probability": 0.5096
+        },
+        {
+          "word": " those",
+          "start": 24.12,
+          "end": 24.32,
+          "probability": 0.9983
+        },
+        {
+          "word": " three",
+          "start": 24.32,
+          "end": 24.64,
+          "probability": 0.8774
+        },
+        {
+          "word": " values",
+          "start": 24.64,
+          "end": 25.06,
+          "probability": 0.9978
+        },
+        {
+          "word": " together",
+          "start": 25.06,
+          "end": 25.58,
+          "probability": 0.9988
+        },
+        {
+          "word": ".",
+          "start": 25.58,
+          "end": 26.02,
+          "probability": 0.5646
+        },
+        {
+          "word": " Sixteen",
+          "start": 26.02,
+          "end": 26.36,
+          "probability": 0.5036
+        },
+        {
+          "word": " plus",
+          "start": 26.36,
+          "end": 26.6,
+          "probability": 0.9734
+        },
+        {
+          "word": " four",
+          "start": 26.6,
+          "end": 26.96,
+          "probability": 0.9856
+        },
+        {
+          "word": " plus",
+          "start": 26.96,
+          "end": 27.22,
+          "probability": 0.9833
+        },
+        {
+          "word": " one",
+          "start": 27.22,
+          "end": 27.6,
+          "probability": 0.9976
+        },
+        {
+          "word": " makes",
+          "start": 27.6,
+          "end": 28.0,
+          "probability": 0.9491
+        },
+        {
+          "word": " twenty",
+          "start": 28.0,
+          "end": 28.34,
+          "probability": 0.9233
+        },
+        {
+          "word": "-one",
+          "start": 28.34,
+          "end": 28.62,
+          "probability": 0.6325
+        },
+        {
+          "word": ".",
+          "start": 28.62,
+          "end": 28.98,
+          "probability": 0.9909
+        }
+      ]
+    },
+    {
+      "cue": 5,
+      "start": 32.0,
+      "end": 40.0,
+      "text": "The zeros at the front add nothing. The answer is still twenty-one.",
+      "spoken_text": "The zeros at the front add nothing. The answer is still twenty-one.",
+      "words": [
+        {
+          "word": " The",
+          "start": 32.0,
+          "end": 32.08,
+          "probability": 0.5605
+        },
+        {
+          "word": " zeros",
+          "start": 32.08,
+          "end": 32.44,
+          "probability": 0.7877
+        },
+        {
+          "word": " at",
+          "start": 32.44,
+          "end": 32.62,
+          "probability": 0.9893
+        },
+        {
+          "word": " the",
+          "start": 32.62,
+          "end": 32.68,
+          "probability": 0.9986
+        },
+        {
+          "word": " front",
+          "start": 32.68,
+          "end": 32.92,
+          "probability": 0.9987
+        },
+        {
+          "word": " add",
+          "start": 32.92,
+          "end": 33.32,
+          "probability": 0.9418
+        },
+        {
+          "word": " nothing",
+          "start": 33.32,
+          "end": 33.68,
+          "probability": 0.9975
+        },
+        {
+          "word": ".",
+          "start": 33.68,
+          "end": 34.2,
+          "probability": 0.7053
+        },
+        {
+          "word": " The",
+          "start": 34.2,
+          "end": 34.22,
+          "probability": 0.994
+        },
+        {
+          "word": " answer",
+          "start": 34.22,
+          "end": 34.42,
+          "probability": 0.9991
+        },
+        {
+          "word": " is",
+          "start": 34.42,
+          "end": 34.76,
+          "probability": 0.9966
+        },
+        {
+          "word": " still",
+          "start": 34.76,
+          "end": 35.02,
+          "probability": 0.9932
+        },
+        {
+          "word": " twenty",
+          "start": 35.02,
+          "end": 35.28,
+          "probability": 0.0825
+        },
+        {
+          "word": "-one",
+          "start": 35.28,
+          "end": 35.62,
+          "probability": 0.7562
+        },
+        {
+          "word": ".",
+          "start": 35.62,
+          "end": 36.0,
+          "probability": 0.9797
+        }
+      ]
+    }
+  ],
+  "source_sha256": "2ecc549d668b33be1df9943052c54650b22a55357ab1e75bf92cb636132627b0"
+}

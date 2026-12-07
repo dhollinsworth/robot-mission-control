@@ -1,0 +1,105 @@
+{
+  "as_of": "2026-12-07",
+  "generated_count": 2,
+  "pending_count": 11,
+  "review_before_publishing": true,
+  "model_id": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
+  "speaker": "Ryan",
+  "language": "English",
+  "instruction": "Speak in clear British English with a warm, natural, encouraging teacher voice. Use an easy, unhurried pace for a thirteen year old learning Python. Emphasise programming keywords clearly. Pause naturally between the five short teaching steps. Use a calm conversational pace, about 150 words per minute, with clear short pauses after questions. Read only the supplied text. Do not add words.",
+  "last_attempt": {
+    "id": "while-loops",
+    "status": "failed",
+    "service_event": "error",
+    "service_error_detail": null,
+    "reason_known": false
+  },
+  "clips": [
+    {
+      "id": "basics",
+      "status": "generated",
+      "source": "media/qwen3-preview/source/basics.wav",
+      "metadata": {
+        "sample_rate": 24000,
+        "channels": 1,
+        "frames": 651690,
+        "duration": 27.15375,
+        "bytes": 1303424,
+        "sha256": "1afc52d2c17f27f92fed3589dd7e1e4fba51f529ce72ca6ea1185c77aa918c52",
+        "model_id": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
+        "model_size": "1.7B",
+        "speaker": "Ryan",
+        "language": "English",
+        "input_sha256": "27e9355ef2e8678a65acb0d092513da8495bab69228cf4fa2c16e5f73ee4a2a7",
+        "instruction_sha256": "1c834ad932e8b05e7e5b6855b3f7c88f907f52d009d73d3a779fa836e7fff720",
+        "completed_on": "2026-12-07",
+        "total_wall_seconds": 49.20230782800036
+      }
+    },
+    {
+      "id": "for-loops",
+      "status": "generated",
+      "source": "media/qwen3-preview/source/for-loops.wav",
+      "metadata": {
+        "sample_rate": 24000,
+        "channels": 1,
+        "frames": 599850,
+        "duration": 24.99375,
+        "bytes": 1199744,
+        "sha256": "7cf49b62c1fc55492310f175ba4c08f40b3508e320cef2f3ad2fc8910c8fbf98",
+        "model_id": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
+        "model_size": "1.7B",
+        "speaker": "Ryan",
+        "language": "English",
+        "input_sha256": "75b50baabb7e09d0a7c23cb26d5c43a0efbbcf67257a50b3ea5301979ca3ae42",
+        "instruction_sha256": "1c834ad932e8b05e7e5b6855b3f7c88f907f52d009d73d3a779fa836e7fff720",
+        "completed_on": "2026-12-07",
+        "total_wall_seconds": 47.88239619600017
+      }
+    },
+    {
+      "id": "while-loops",
+      "status": "pending"
+    },
+    {
+      "id": "selection",
+      "status": "pending"
+    },
+    {
+      "id": "data-types",
+      "status": "pending"
+    },
+    {
+      "id": "operators",
+      "status": "pending"
+    },
+    {
+      "id": "logic-gates",
+      "status": "pending"
+    },
+    {
+      "id": "binary-denary",
+      "status": "pending"
+    },
+    {
+      "id": "denary-binary",
+      "status": "pending"
+    },
+    {
+      "id": "binary-hex",
+      "status": "pending"
+    },
+    {
+      "id": "debugging",
+      "status": "pending"
+    },
+    {
+      "id": "devices",
+      "status": "pending"
+    },
+    {
+      "id": "sensors",
+      "status": "pending"
+    }
+  ]
+}

@@ -1,0 +1,581 @@
+{
+  "id": "binary-hex",
+  "method": "known-transcript Whisper base.en cross-attention DTW",
+  "source": "media/binary-hex.mp4",
+  "cues": [
+    {
+      "cue": 1,
+      "start": 0.0,
+      "end": 8.0,
+      "text": "Split the eight bits in half. Each group of four becomes one hexadecimal digit.",
+      "spoken_text": "Split the eight bits in half. Each group of four becomes one hexadecimal digit.",
+      "words": [
+        {
+          "word": " Split",
+          "start": 0.0,
+          "end": 0.18,
+          "probability": 0.7784
+        },
+        {
+          "word": " the",
+          "start": 0.18,
+          "end": 0.38,
+          "probability": 0.9959
+        },
+        {
+          "word": " eight",
+          "start": 0.38,
+          "end": 0.56,
+          "probability": 0.285
+        },
+        {
+          "word": " bits",
+          "start": 0.56,
+          "end": 0.8,
+          "probability": 0.9957
+        },
+        {
+          "word": " in",
+          "start": 0.8,
+          "end": 1.02,
+          "probability": 0.9974
+        },
+        {
+          "word": " half",
+          "start": 1.02,
+          "end": 1.3,
+          "probability": 0.9978
+        },
+        {
+          "word": ".",
+          "start": 1.3,
+          "end": 1.88,
+          "probability": 0.5702
+        },
+        {
+          "word": " Each",
+          "start": 1.88,
+          "end": 2.0,
+          "probability": 0.9926
+        },
+        {
+          "word": " group",
+          "start": 2.0,
+          "end": 2.26,
+          "probability": 0.9951
+        },
+        {
+          "word": " of",
+          "start": 2.26,
+          "end": 2.44,
+          "probability": 0.9967
+        },
+        {
+          "word": " four",
+          "start": 2.44,
+          "end": 2.76,
+          "probability": 0.9563
+        },
+        {
+          "word": " becomes",
+          "start": 2.76,
+          "end": 3.22,
+          "probability": 0.9915
+        },
+        {
+          "word": " one",
+          "start": 3.22,
+          "end": 3.56,
+          "probability": 0.9759
+        },
+        {
+          "word": " hexadecimal",
+          "start": 3.56,
+          "end": 4.36,
+          "probability": 0.9901
+        },
+        {
+          "word": " digit",
+          "start": 4.36,
+          "end": 4.64,
+          "probability": 0.9934
+        },
+        {
+          "word": ".",
+          "start": 4.64,
+          "end": 5.1,
+          "probability": 0.9922
+        }
+      ]
+    },
+    {
+      "cue": 2,
+      "start": 8.0,
+      "end": 16.0,
+      "text": "In the first group, only two and one are switched on. That gives three.",
+      "spoken_text": "In the first group, only two and one are switched on. That gives three.",
+      "words": [
+        {
+          "word": " In",
+          "start": 8.0,
+          "end": 8.08,
+          "probability": 0.7241
+        },
+        {
+          "word": " the",
+          "start": 8.08,
+          "end": 8.16,
+          "probability": 0.9975
+        },
+        {
+          "word": " first",
+          "start": 8.16,
+          "end": 8.4,
+          "probability": 0.9936
+        },
+        {
+          "word": " group",
+          "start": 8.4,
+          "end": 8.7,
+          "probability": 0.9962
+        },
+        {
+          "word": ",",
+          "start": 8.7,
+          "end": 8.94,
+          "probability": 0.7864
+        },
+        {
+          "word": " only",
+          "start": 8.94,
+          "end": 9.24,
+          "probability": 0.9927
+        },
+        {
+          "word": " two",
+          "start": 9.24,
+          "end": 9.48,
+          "probability": 0.8747
+        },
+        {
+          "word": " and",
+          "start": 9.48,
+          "end": 9.64,
+          "probability": 0.9847
+        },
+        {
+          "word": " one",
+          "start": 9.64,
+          "end": 9.82,
+          "probability": 0.9923
+        },
+        {
+          "word": " are",
+          "start": 9.82,
+          "end": 9.98,
+          "probability": 0.9981
+        },
+        {
+          "word": " switched",
+          "start": 9.98,
+          "end": 10.18,
+          "probability": 0.998
+        },
+        {
+          "word": " on",
+          "start": 10.18,
+          "end": 10.48,
+          "probability": 0.982
+        },
+        {
+          "word": ".",
+          "start": 10.48,
+          "end": 11.02,
+          "probability": 0.6232
+        },
+        {
+          "word": " That",
+          "start": 11.02,
+          "end": 11.08,
+          "probability": 0.9919
+        },
+        {
+          "word": " gives",
+          "start": 11.08,
+          "end": 11.28,
+          "probability": 0.9957
+        },
+        {
+          "word": " three",
+          "start": 11.28,
+          "end": 11.62,
+          "probability": 0.9444
+        },
+        {
+          "word": ".",
+          "start": 11.62,
+          "end": 12.18,
+          "probability": 0.9848
+        }
+      ]
+    },
+    {
+      "cue": 3,
+      "start": 16.0,
+      "end": 24.0,
+      "text": "In the next group, eight and four are switched on. Together, they make twelve.",
+      "spoken_text": "In the next group, eight and four are switched on. Together, they make twelve.",
+      "words": [
+        {
+          "word": " In",
+          "start": 16.0,
+          "end": 16.08,
+          "probability": 0.8131
+        },
+        {
+          "word": " the",
+          "start": 16.08,
+          "end": 16.16,
+          "probability": 0.9971
+        },
+        {
+          "word": " next",
+          "start": 16.16,
+          "end": 16.36,
+          "probability": 0.9975
+        },
+        {
+          "word": " group",
+          "start": 16.36,
+          "end": 16.62,
+          "probability": 0.9883
+        },
+        {
+          "word": ",",
+          "start": 16.62,
+          "end": 16.64,
+          "probability": 0.4546
+        },
+        {
+          "word": " eight",
+          "start": 16.64,
+          "end": 16.98,
+          "probability": 0.7458
+        },
+        {
+          "word": " and",
+          "start": 16.98,
+          "end": 17.16,
+          "probability": 0.9898
+        },
+        {
+          "word": " four",
+          "start": 17.16,
+          "end": 17.38,
+          "probability": 0.9954
+        },
+        {
+          "word": " are",
+          "start": 17.38,
+          "end": 17.58,
+          "probability": 0.9957
+        },
+        {
+          "word": " switched",
+          "start": 17.58,
+          "end": 17.8,
+          "probability": 0.9982
+        },
+        {
+          "word": " on",
+          "start": 17.8,
+          "end": 18.06,
+          "probability": 0.9841
+        },
+        {
+          "word": ".",
+          "start": 18.06,
+          "end": 18.56,
+          "probability": 0.8333
+        },
+        {
+          "word": " Together",
+          "start": 18.56,
+          "end": 18.72,
+          "probability": 0.9974
+        },
+        {
+          "word": ",",
+          "start": 18.72,
+          "end": 19.1,
+          "probability": 0.6335
+        },
+        {
+          "word": " they",
+          "start": 19.1,
+          "end": 19.18,
+          "probability": 0.998
+        },
+        {
+          "word": " make",
+          "start": 19.18,
+          "end": 19.34,
+          "probability": 0.9987
+        },
+        {
+          "word": " twelve",
+          "start": 19.34,
+          "end": 19.62,
+          "probability": 0.4076
+        },
+        {
+          "word": ".",
+          "start": 19.62,
+          "end": 20.38,
+          "probability": 0.9924
+        }
+      ]
+    },
+    {
+      "cue": 4,
+      "start": 24.0,
+      "end": 32.0,
+      "text": "After nine, hexadecimal uses letters. Ten is A, eleven is B, and twelve is C.",
+      "spoken_text": "After nine, hexadecimal uses letters. Ten is A, eleven is B, and twelve is C.",
+      "words": [
+        {
+          "word": " After",
+          "start": 24.0,
+          "end": 24.22,
+          "probability": 0.9525
+        },
+        {
+          "word": " nine",
+          "start": 24.22,
+          "end": 24.54,
+          "probability": 0.5416
+        },
+        {
+          "word": ",",
+          "start": 24.54,
+          "end": 24.76,
+          "probability": 0.0413
+        },
+        {
+          "word": " hexadecimal",
+          "start": 24.76,
+          "end": 25.3,
+          "probability": 0.9714
+        },
+        {
+          "word": " uses",
+          "start": 25.3,
+          "end": 25.52,
+          "probability": 0.962
+        },
+        {
+          "word": " letters",
+          "start": 25.52,
+          "end": 25.88,
+          "probability": 0.9967
+        },
+        {
+          "word": ".",
+          "start": 25.88,
+          "end": 26.54,
+          "probability": 0.6426
+        },
+        {
+          "word": " Ten",
+          "start": 26.54,
+          "end": 26.66,
+          "probability": 0.2348
+        },
+        {
+          "word": " is",
+          "start": 26.66,
+          "end": 26.86,
+          "probability": 0.9883
+        },
+        {
+          "word": " A",
+          "start": 26.86,
+          "end": 27.06,
+          "probability": 0.6923
+        },
+        {
+          "word": ",",
+          "start": 27.06,
+          "end": 27.6,
+          "probability": 0.9393
+        },
+        {
+          "word": " eleven",
+          "start": 27.6,
+          "end": 27.6,
+          "probability": 0.3883
+        },
+        {
+          "word": " is",
+          "start": 27.6,
+          "end": 27.9,
+          "probability": 0.9979
+        },
+        {
+          "word": " B",
+          "start": 27.9,
+          "end": 28.1,
+          "probability": 0.9961
+        },
+        {
+          "word": ",",
+          "start": 28.1,
+          "end": 28.52,
+          "probability": 0.6417
+        },
+        {
+          "word": " and",
+          "start": 28.52,
+          "end": 28.54,
+          "probability": 0.9917
+        },
+        {
+          "word": " twelve",
+          "start": 28.54,
+          "end": 28.72,
+          "probability": 0.8915
+        },
+        {
+          "word": " is",
+          "start": 28.72,
+          "end": 28.98,
+          "probability": 0.9993
+        },
+        {
+          "word": " C",
+          "start": 28.98,
+          "end": 29.2,
+          "probability": 0.9964
+        },
+        {
+          "word": ".",
+          "start": 29.2,
+          "end": 30.08,
+          "probability": 0.9945
+        }
+      ]
+    },
+    {
+      "cue": 5,
+      "start": 32.0,
+      "end": 40.0,
+      "text": "Keep the groups in order. Three followed by C gives the answer, three C.",
+      "spoken_text": "Keep the groups in order. Three followed by C gives the answer, three C.",
+      "words": [
+        {
+          "word": " Keep",
+          "start": 32.0,
+          "end": 32.12,
+          "probability": 0.845
+        },
+        {
+          "word": " the",
+          "start": 32.12,
+          "end": 32.24,
+          "probability": 0.9978
+        },
+        {
+          "word": " groups",
+          "start": 32.24,
+          "end": 32.4,
+          "probability": 0.9548
+        },
+        {
+          "word": " in",
+          "start": 32.4,
+          "end": 32.68,
+          "probability": 0.9965
+        },
+        {
+          "word": " order",
+          "start": 32.68,
+          "end": 32.9,
+          "probability": 0.9942
+        },
+        {
+          "word": ".",
+          "start": 32.9,
+          "end": 33.56,
+          "probability": 0.6264
+        },
+        {
+          "word": " Three",
+          "start": 33.56,
+          "end": 33.56,
+          "probability": 0.4677
+        },
+        {
+          "word": " followed",
+          "start": 33.56,
+          "end": 33.92,
+          "probability": 0.9913
+        },
+        {
+          "word": " by",
+          "start": 33.92,
+          "end": 34.14,
+          "probability": 0.999
+        },
+        {
+          "word": " C",
+          "start": 34.14,
+          "end": 34.38,
+          "probability": 0.8657
+        },
+        {
+          "word": " gives",
+          "start": 34.38,
+          "end": 34.64,
+          "probability": 0.9772
+        },
+        {
+          "word": " the",
+          "start": 34.64,
+          "end": 34.8,
+          "probability": 0.9987
+        },
+        {
+          "word": " answer",
+          "start": 34.8,
+          "end": 35.08,
+          "probability": 0.9994
+        },
+        {
+          "word": ",",
+          "start": 35.08,
+          "end": 35.46,
+          "probability": 0.2235
+        },
+        {
+          "word": " three",
+          "start": 35.46,
+          "end": 35.56,
+          "probability": 0.4995
+        },
+        {
+          "word": " C",
+          "start": 35.56,
+          "end": 35.86,
+          "probability": 0.9692
+        },
+        {
+          "word": ".",
+          "start": 35.86,
+          "end": 36.3,
+          "probability": 0.99
+        }
+      ]
+    }
+  ],
+  "source_sha256": "5eaeb691297b53c56c5139900310ff0c8c615bf8879d6b554d88dd2c53213295"
+}

@@ -1,0 +1,561 @@
+[
+  {
+    "id": "basics",
+    "title": "Your first Python program",
+    "src": "media/basics.mp4",
+    "captions": "media/basics.vtt",
+    "cues": [
+      {
+        "cue": 1,
+        "start": 0.0,
+        "end": 8.0,
+        "text": "Imagine you're tracking a journey. Here, distance stores the number fourteen.",
+        "spoken_text": "Imagine you're tracking a journey. Here, distance stores the number fourteen."
+      },
+      {
+        "cue": 2,
+        "start": 8.0,
+        "end": 16.0,
+        "text": "What happens if you type fourteen yourself? Python reads your answer as text.",
+        "spoken_text": "What happens if you type fourteen yourself? Python reads your answer as text."
+      },
+      {
+        "cue": 3,
+        "start": 16.0,
+        "end": 24.0,
+        "text": "To calculate with that answer, convert it to a whole number first.",
+        "spoken_text": "To calculate with that answer, convert it to a whole number first."
+      },
+      {
+        "cue": 4,
+        "start": 24.0,
+        "end": 32.0,
+        "text": "Now add fourteen and eight. Divide the total by two, and you get eleven.",
+        "spoken_text": "Now add fourteen and eight. Divide the total by two, and you get eleven."
+      },
+      {
+        "cue": 5,
+        "start": 32.0,
+        "end": 40.0,
+        "text": "Before you run the last example, predict the answer. Did you get twenty-one?",
+        "spoken_text": "Before you run the last example, predict the answer. Did you get twenty-one?"
+      }
+    ]
+  },
+  {
+    "id": "for-loops",
+    "title": "For loops: count each turn",
+    "src": "media/for-loops.mp4",
+    "captions": "media/for-loops.vtt",
+    "cues": [
+      {
+        "cue": 1,
+        "start": 0.0,
+        "end": 8.0,
+        "text": "When you know how many turns you need, try a for loop.",
+        "spoken_text": "When you know how many turns you need, try a four loop."
+      },
+      {
+        "cue": 2,
+        "start": 8.0,
+        "end": 16.0,
+        "text": "Start at two and stop before six. Which numbers will we visit?",
+        "spoken_text": "Start at two and stop before six. Which numbers will we visit?"
+      },
+      {
+        "cue": 3,
+        "start": 16.0,
+        "end": 24.0,
+        "text": "Follow the lap number as it changes. Two, three, four, then five.",
+        "spoken_text": "Follow the lap number as it changes. Two, three, four, then five."
+      },
+      {
+        "cue": 4,
+        "start": 24.0,
+        "end": 32.0,
+        "text": "Look at the indentation. Move repeats inside the loop. Done appears once, afterwards.",
+        "spoken_text": "Look at the indentation. Move repeats inside the loop. Done appears once, afterwards."
+      },
+      {
+        "cue": 5,
+        "start": 32.0,
+        "end": 40.0,
+        "text": "What if the range just says six? Start at zero and finish at five.",
+        "spoken_text": "What if the range just says six? Start at zero and finish at five."
+      }
+    ]
+  },
+  {
+    "id": "while-loops",
+    "title": "While loops: know when to stop",
+    "src": "media/while-loops.mp4",
+    "captions": "media/while-loops.vtt",
+    "cues": [
+      {
+        "cue": 1,
+        "start": 0.0,
+        "end": 8.0,
+        "text": "Imagine a fuel counter starting at six. We'll keep going while there's enough fuel.",
+        "spoken_text": "Imagine a fuel counter starting at six. We'll keep going while there's enough fuel."
+      },
+      {
+        "cue": 2,
+        "start": 8.0,
+        "end": 16.0,
+        "text": "Six is at least two, so print six and take away two.",
+        "spoken_text": "Six is at least two, so print six and take away two."
+      },
+      {
+        "cue": 3,
+        "start": 16.0,
+        "end": 24.0,
+        "text": "Now we've got four. The next turns print four, then two.",
+        "spoken_text": "Now we've got four. The next turns print four, then two."
+      },
+      {
+        "cue": 4,
+        "start": 24.0,
+        "end": 32.0,
+        "text": "At zero, the condition becomes false. Python moves past the loop.",
+        "spoken_text": "At zero, the condition becomes false. Python moves past the loop."
+      },
+      {
+        "cue": 5,
+        "start": 32.0,
+        "end": 40.0,
+        "text": "What if we forgot to subtract the fuel? We'd keep printing six.",
+        "spoken_text": "What if we forgot to subtract the fuel? We'd keep printing six."
+      }
+    ]
+  },
+  {
+    "id": "selection",
+    "title": "Make decisions with Python",
+    "src": "media/selection.mp4",
+    "captions": "media/selection.vtt",
+    "cues": [
+      {
+        "cue": 1,
+        "start": 0.0,
+        "end": 8.0,
+        "text": "Suppose forty is your target. Start by reading the score as a whole number.",
+        "spoken_text": "Suppose forty is your target. Start by reading the score as a whole number."
+      },
+      {
+        "cue": 2,
+        "start": 8.0,
+        "end": 16.0,
+        "text": "Is forty above the target? No, so Python skips this branch.",
+        "spoken_text": "Is forty above the target? No, so Python skips this branch."
+      },
+      {
+        "cue": 3,
+        "start": 16.0,
+        "end": 24.0,
+        "text": "Is it exactly on target? Two equals signs let us test that.",
+        "spoken_text": "Is it exactly on target? Two equals signs let us test that."
+      },
+      {
+        "cue": 4,
+        "start": 24.0,
+        "end": 32.0,
+        "text": "The matching branch prints the message. Python skips the other choices.",
+        "spoken_text": "The matching branch prints the message. Python skips the other choices."
+      },
+      {
+        "cue": 5,
+        "start": 32.0,
+        "end": 40.0,
+        "text": "Try thirty-nine, forty, and forty-one. Can you predict each message?",
+        "spoken_text": "Try thirty-nine, forty, and forty-one. Can you predict each message?"
+      }
+    ]
+  },
+  {
+    "id": "data-types",
+    "title": "Data types change behaviour",
+    "src": "media/data-types.mp4",
+    "captions": "media/data-types.vtt",
+    "cues": [
+      {
+        "cue": 1,
+        "start": 0.0,
+        "end": 8.0,
+        "text": "Counting people? Use an integer. Measuring someone's height? A float can hold the decimal part.",
+        "spoken_text": "Counting people? Use an integer. Measuring someone's height? A float can hold the decimal part."
+      },
+      {
+        "cue": 2,
+        "start": 8.0,
+        "end": 16.0,
+        "text": "A name is text. A yes-or-no answer can be stored as a Boolean.",
+        "spoken_text": "A name is text. A yes-or-no answer can be stored as a Boolean."
+      },
+      {
+        "cue": 3,
+        "start": 16.0,
+        "end": 24.0,
+        "text": "Watch the quotes. As text, nine followed by two becomes ninety-two.",
+        "spoken_text": "Watch the quotes. As text, nine followed by two becomes ninety-two."
+      },
+      {
+        "cue": 4,
+        "start": 24.0,
+        "end": 32.0,
+        "text": "For addition, convert the text first. Nine plus two now gives eleven.",
+        "spoken_text": "For addition, convert the text first. Nine plus two now gives eleven."
+      },
+      {
+        "cue": 5,
+        "start": 32.0,
+        "end": 40.0,
+        "text": "Think about a price, a name, and a count. Which type suits each one?",
+        "spoken_text": "Think about a price, a name, and a count. Which type suits each one?"
+      }
+    ]
+  },
+  {
+    "id": "operators",
+    "title": "Read comparison operators",
+    "src": "media/operators.mp4",
+    "captions": "media/operators.vtt",
+    "cues": [
+      {
+        "cue": 1,
+        "start": 0.0,
+        "end": 8.0,
+        "text": "Read each comparison as a question. Its answer will be true or false.",
+        "spoken_text": "Read each comparison as a question. Its answer will be true or false."
+      },
+      {
+        "cue": 2,
+        "start": 8.0,
+        "end": 16.0,
+        "text": "At least includes the boundary. Forty is at least forty, even though it isn't greater.",
+        "spoken_text": "At least includes the boundary. Forty is at least forty, even though it isn't greater."
+      },
+      {
+        "cue": 3,
+        "start": 16.0,
+        "end": 24.0,
+        "text": "One equals sign stores a value. Two equals signs ask whether values match.",
+        "spoken_text": "One equals sign stores a value. Two equals signs ask whether values match."
+      },
+      {
+        "cue": 4,
+        "start": 24.0,
+        "end": 32.0,
+        "text": "Put the actual numbers into the comparison. Is the statement still true?",
+        "spoken_text": "Put the actual numbers into the comparison. Is the statement still true?"
+      },
+      {
+        "cue": 5,
+        "start": 32.0,
+        "end": 40.0,
+        "text": "Try saying this condition aloud. If the values differ, print the message.",
+        "spoken_text": "Try saying this condition aloud. If the values differ, print the message."
+      }
+    ]
+  },
+  {
+    "id": "logic-gates",
+    "title": "AND, OR and NOT",
+    "src": "media/logic-gates.mp4",
+    "captions": "media/logic-gates.vtt",
+    "cues": [
+      {
+        "cue": 1,
+        "start": 0.0,
+        "end": 8.0,
+        "text": "Each input is either zero or one. The gate decides which output you get.",
+        "spoken_text": "Each input is either zero or one. The gate decides which output you get."
+      },
+      {
+        "cue": 2,
+        "start": 8.0,
+        "end": 16.0,
+        "text": "An AND gate needs both inputs to be one. One zero switches the output off.",
+        "spoken_text": "An AND gate needs both inputs to be one. One zero switches the output off."
+      },
+      {
+        "cue": 3,
+        "start": 16.0,
+        "end": 24.0,
+        "text": "An OR gate needs just one input switched on. Both can be on, too.",
+        "spoken_text": "An OR gate needs just one input switched on. Both can be on, too."
+      },
+      {
+        "cue": 4,
+        "start": 24.0,
+        "end": 32.0,
+        "text": "A NOT gate flips its single input. Zero becomes one, and one becomes zero.",
+        "spoken_text": "A NOT gate flips its single input. Zero becomes one, and one becomes zero."
+      },
+      {
+        "cue": 5,
+        "start": 32.0,
+        "end": 40.0,
+        "text": "Work down the truth table one row at a time. Apply the same rule each time.",
+        "spoken_text": "Work down the truth table one row at a time. Apply the same rule each time."
+      }
+    ]
+  },
+  {
+    "id": "binary-denary",
+    "title": "Turn binary into denary",
+    "src": "media/binary-denary.mp4",
+    "captions": "media/binary-denary.vtt",
+    "cues": [
+      {
+        "cue": 1,
+        "start": 0.0,
+        "end": 8.0,
+        "text": "Start on the right at one. Moving left, double the value of each column.",
+        "spoken_text": "Start on the right at one. Moving left, double the value of each column."
+      },
+      {
+        "cue": 2,
+        "start": 8.0,
+        "end": 16.0,
+        "text": "A one means count this column. A zero means leave it out.",
+        "spoken_text": "A one means count this column. A zero means leave it out."
+      },
+      {
+        "cue": 3,
+        "start": 16.0,
+        "end": 24.0,
+        "text": "Here the ones line up with sixteen, four, and one.",
+        "spoken_text": "Here the ones line up with sixteen, four, and one."
+      },
+      {
+        "cue": 4,
+        "start": 24.0,
+        "end": 32.0,
+        "text": "Add those three values together. Sixteen plus four plus one makes twenty-one.",
+        "spoken_text": "Add those three values together. Sixteen plus four plus one makes twenty-one."
+      },
+      {
+        "cue": 5,
+        "start": 32.0,
+        "end": 40.0,
+        "text": "The zeros at the front add nothing. The answer is still twenty-one.",
+        "spoken_text": "The zeros at the front add nothing. The answer is still twenty-one."
+      }
+    ]
+  },
+  {
+    "id": "denary-binary",
+    "title": "Build an eight-bit number",
+    "src": "media/denary-binary.mp4",
+    "captions": "media/denary-binary.vtt",
+    "cues": [
+      {
+        "cue": 1,
+        "start": 0.0,
+        "end": 8.0,
+        "text": "Let's write one hundred and fifty in binary. Set out eight place values first.",
+        "spoken_text": "Let's write one hundred and fifty in binary. Set out eight place values first."
+      },
+      {
+        "cue": 2,
+        "start": 8.0,
+        "end": 16.0,
+        "text": "One hundred and twenty-eight fits. Mark that column with a one. Twenty-two remains.",
+        "spoken_text": "One hundred and twenty-eight fits. Mark that column with a one. Twenty-two remains."
+      },
+      {
+        "cue": 3,
+        "start": 16.0,
+        "end": 24.0,
+        "text": "Skip sixty-four and thirty-two. Sixteen fits, so now you've got six left.",
+        "spoken_text": "Skip sixty-four and thirty-two. Sixteen fits, so now you've got six left."
+      },
+      {
+        "cue": 4,
+        "start": 24.0,
+        "end": 32.0,
+        "text": "Choose four, then two. You've reached zero, so leave the ones column off.",
+        "spoken_text": "Choose four, then two. You've reached zero, so leave the ones column off."
+      },
+      {
+        "cue": 5,
+        "start": 32.0,
+        "end": 40.0,
+        "text": "Add your chosen columns back together. Do they make one hundred and fifty?",
+        "spoken_text": "Add your chosen columns back together. Do they make one hundred and fifty?"
+      }
+    ]
+  },
+  {
+    "id": "binary-hex",
+    "title": "Binary to hexadecimal",
+    "src": "media/binary-hex.mp4",
+    "captions": "media/binary-hex.vtt",
+    "cues": [
+      {
+        "cue": 1,
+        "start": 0.0,
+        "end": 8.0,
+        "text": "Split the eight bits in half. Each group of four becomes one hexadecimal digit.",
+        "spoken_text": "Split the eight bits in half. Each group of four becomes one hexadecimal digit."
+      },
+      {
+        "cue": 2,
+        "start": 8.0,
+        "end": 16.0,
+        "text": "In the first group, only two and one are switched on. That gives three.",
+        "spoken_text": "In the first group, only two and one are switched on. That gives three."
+      },
+      {
+        "cue": 3,
+        "start": 16.0,
+        "end": 24.0,
+        "text": "In the next group, eight and four are switched on. Together, they make twelve.",
+        "spoken_text": "In the next group, eight and four are switched on. Together, they make twelve."
+      },
+      {
+        "cue": 4,
+        "start": 24.0,
+        "end": 32.0,
+        "text": "After nine, hexadecimal uses letters. Ten is A, eleven is B, and twelve is C.",
+        "spoken_text": "After nine, hexadecimal uses letters. Ten is A, eleven is B, and twelve is C."
+      },
+      {
+        "cue": 5,
+        "start": 32.0,
+        "end": 40.0,
+        "text": "Keep the groups in order. Three followed by C gives the answer, three C.",
+        "spoken_text": "Keep the groups in order. Three followed by C gives the answer, three C."
+      }
+    ]
+  },
+  {
+    "id": "debugging",
+    "title": "Find and fix Python errors",
+    "src": "media/debugging.mp4",
+    "captions": "media/debugging.vtt",
+    "cues": [
+      {
+        "cue": 1,
+        "start": 0.0,
+        "end": 8.0,
+        "text": "Start where Python reports the error. Sometimes the missing symbol is on the line above.",
+        "spoken_text": "Start where Python reports the error. Sometimes the missing symbol is on the line above."
+      },
+      {
+        "cue": 2,
+        "start": 8.0,
+        "end": 16.0,
+        "text": "Look at the end of the condition. Can you spot the missing colon?",
+        "spoken_text": "Look at the end of the condition. Can you spot the missing colon?"
+      },
+      {
+        "cue": 3,
+        "start": 16.0,
+        "end": 24.0,
+        "text": "Are we asking whether two values match? Then we need two equals signs.",
+        "spoken_text": "Are we asking whether two values match? Then we need two equals signs."
+      },
+      {
+        "cue": 4,
+        "start": 24.0,
+        "end": 32.0,
+        "text": "Follow the indentation. Which message should appear only when the condition is true?",
+        "spoken_text": "Follow the indentation. Which message should appear only when the condition is true?"
+      },
+      {
+        "cue": 5,
+        "start": 32.0,
+        "end": 40.0,
+        "text": "Running without an error is a start. Test a value whose answer you already know.",
+        "spoken_text": "Running without an error is a start. Test a value whose answer you already know."
+      }
+    ]
+  },
+  {
+    "id": "devices",
+    "title": "Input, output and readers",
+    "src": "media/devices.mp4",
+    "captions": "media/devices.vtt",
+    "cues": [
+      {
+        "cue": 1,
+        "start": 0.0,
+        "end": 8.0,
+        "text": "Follow the information. Does it travel into the computer, or out to the user?",
+        "spoken_text": "Follow the information. Does it travel into the computer, or out to the user?"
+      },
+      {
+        "cue": 2,
+        "start": 8.0,
+        "end": 16.0,
+        "text": "Think of typing a letter or speaking into a microphone. Both send information in.",
+        "spoken_text": "Think of typing a letter or speaking into a microphone. Both send information in."
+      },
+      {
+        "cue": 3,
+        "start": 16.0,
+        "end": 24.0,
+        "text": "Now picture a monitor or a speaker. Both send information out.",
+        "spoken_text": "Now picture a monitor or a speaker. Both send information out."
+      },
+      {
+        "cue": 4,
+        "start": 24.0,
+        "end": 32.0,
+        "text": "At a library desk, a barcode scanner reads the code on the book.",
+        "spoken_text": "At a library desk, a barcode scanner reads the code on the book."
+      },
+      {
+        "cue": 5,
+        "start": 32.0,
+        "end": 40.0,
+        "text": "A touchscreen works both ways. It displays a picture and detects your touch.",
+        "spoken_text": "A touchscreen works both ways. It displays a picture and detects your touch."
+      }
+    ]
+  },
+  {
+    "id": "sensors",
+    "title": "Choose the right sensor",
+    "src": "media/sensors.mp4",
+    "captions": "media/sensors.vtt",
+    "cues": [
+      {
+        "cue": 1,
+        "start": 0.0,
+        "end": 8.0,
+        "text": "Think of a sensor as a measuring device. Its reading goes into the computer.",
+        "spoken_text": "Think of a sensor as a measuring device. Its reading goes into the computer."
+      },
+      {
+        "cue": 2,
+        "start": 8.0,
+        "end": 16.0,
+        "text": "Inside a fridge, a temperature sensor measures how warm the air is.",
+        "spoken_text": "Inside a fridge, a temperature sensor measures how warm the air is."
+      },
+      {
+        "cue": 3,
+        "start": 16.0,
+        "end": 24.0,
+        "text": "In a greenhouse, a humidity sensor measures water vapour in the air.",
+        "spoken_text": "In a greenhouse, a humidity sensor measures water vapour in the air."
+      },
+      {
+        "cue": 4,
+        "start": 24.0,
+        "end": 32.0,
+        "text": "A passive infrared sensor detects changes as a warm person moves past.",
+        "spoken_text": "A passive infrared sensor detects changes as a warm person moves past."
+      },
+      {
+        "cue": 5,
+        "start": 32.0,
+        "end": 40.0,
+        "text": "When explaining a sensor, say what it measures and how the system uses that reading.",
+        "spoken_text": "When explaining a sensor, say what it measures and how the system uses that reading."
+      }
+    ]
+  }
+]

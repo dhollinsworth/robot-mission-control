@@ -1,0 +1,2966 @@
+{
+  "method": "RGB masks at original frame times; approximate transitions requiring visual review.",
+  "fps": 10,
+  "scaled_dimensions": [
+    270,
+    480
+  ],
+  "crop_original_y": [
+    280,
+    840
+  ],
+  "clips": {
+    "basics": {
+      "rectangles": [
+        {
+          "time": 0.0,
+          "pixels": 2,
+          "changed_pixels": 2,
+          "bbox_original_pixels": [
+            70,
+            580,
+            70,
+            582
+          ]
+        },
+        {
+          "time": 1.8,
+          "pixels": 669,
+          "changed_pixels": 667,
+          "bbox_original_pixels": [
+            44,
+            454,
+            202,
+            582
+          ]
+        },
+        {
+          "time": 8.0,
+          "pixels": 1867,
+          "changed_pixels": 1222,
+          "bbox_original_pixels": [
+            44,
+            454,
+            406,
+            558
+          ]
+        },
+        {
+          "time": 10.3,
+          "pixels": 1564,
+          "changed_pixels": 3419,
+          "bbox_original_pixels": [
+            44,
+            538,
+            354,
+            564
+          ]
+        },
+        {
+          "time": 16.0,
+          "pixels": 2604,
+          "changed_pixels": 4162,
+          "bbox_original_pixels": [
+            28,
+            288,
+            482,
+            554
+          ]
+        },
+        {
+          "time": 17.8,
+          "pixels": 2178,
+          "changed_pixels": 4764,
+          "bbox_original_pixels": [
+            44,
+            454,
+            466,
+            554
+          ]
+        },
+        {
+          "time": 24.0,
+          "pixels": 749,
+          "changed_pixels": 1693,
+          "bbox_original_pixels": [
+            44,
+            454,
+            214,
+            612
+          ]
+        },
+        {
+          "time": 25.6,
+          "pixels": 1202,
+          "changed_pixels": 1951,
+          "bbox_original_pixels": [
+            44,
+            484,
+            274,
+            612
+          ]
+        },
+        {
+          "time": 27.3,
+          "pixels": 200,
+          "changed_pixels": 1400,
+          "bbox_original_pixels": [
+            44,
+            598,
+            90,
+            620
+          ]
+        },
+        {
+          "time": 32.0,
+          "pixels": 1378,
+          "changed_pixels": 1574,
+          "bbox_original_pixels": [
+            44,
+            514,
+            310,
+            614
+          ]
+        },
+        {
+          "time": 33.9,
+          "pixels": 973,
+          "changed_pixels": 2341,
+          "bbox_original_pixels": [
+            44,
+            594,
+            190,
+            628
+          ]
+        }
+      ],
+      "gold": [
+        {
+          "time": 0.0,
+          "pixels": 19,
+          "changed_pixels": 19,
+          "bbox_original_pixels": [
+            48,
+            572,
+            70,
+            584
+          ]
+        },
+        {
+          "time": 1.8,
+          "pixels": 979,
+          "changed_pixels": 960,
+          "bbox_original_pixels": [
+            44,
+            454,
+            204,
+            584
+          ]
+        },
+        {
+          "time": 8.0,
+          "pixels": 2710,
+          "changed_pixels": 1769,
+          "bbox_original_pixels": [
+            44,
+            454,
+            406,
+            558
+          ]
+        },
+        {
+          "time": 10.3,
+          "pixels": 2184,
+          "changed_pixels": 4562,
+          "bbox_original_pixels": [
+            42,
+            538,
+            354,
+            564
+          ]
+        },
+        {
+          "time": 16.0,
+          "pixels": 3858,
+          "changed_pixels": 5642,
+          "bbox_original_pixels": [
+            30,
+            288,
+            484,
+            558
+          ]
+        },
+        {
+          "time": 17.8,
+          "pixels": 3192,
+          "changed_pixels": 6604,
+          "bbox_original_pixels": [
+            44,
+            454,
+            466,
+            558
+          ]
+        },
+        {
+          "time": 24.0,
+          "pixels": 1051,
+          "changed_pixels": 2181,
+          "bbox_original_pixels": [
+            44,
+            454,
+            214,
+            614
+          ]
+        },
+        {
+          "time": 25.6,
+          "pixels": 1647,
+          "changed_pixels": 2660,
+          "bbox_original_pixels": [
+            44,
+            484,
+            274,
+            614
+          ]
+        },
+        {
+          "time": 27.3,
+          "pixels": 289,
+          "changed_pixels": 1886,
+          "bbox_original_pixels": [
+            44,
+            598,
+            92,
+            620
+          ]
+        },
+        {
+          "time": 32.0,
+          "pixels": 1952,
+          "changed_pixels": 2169,
+          "bbox_original_pixels": [
+            44,
+            514,
+            310,
+            614
+          ]
+        },
+        {
+          "time": 33.9,
+          "pixels": 1331,
+          "changed_pixels": 3123,
+          "bbox_original_pixels": [
+            44,
+            594,
+            190,
+            628
+          ]
+        }
+      ]
+    },
+    "for-loops": {
+      "rectangles": [
+        {
+          "time": 0.0,
+          "pixels": 6,
+          "changed_pixels": 6,
+          "bbox_original_pixels": [
+            62,
+            578,
+            136,
+            584
+          ]
+        },
+        {
+          "time": 0.9,
+          "pixels": 1449,
+          "changed_pixels": 1443,
+          "bbox_original_pixels": [
+            44,
+            454,
+            318,
+            584
+          ]
+        },
+        {
+          "time": 8.0,
+          "pixels": 2438,
+          "changed_pixels": 3887,
+          "bbox_original_pixels": [
+            32,
+            288,
+            466,
+            318
+          ]
+        },
+        {
+          "time": 10.1,
+          "pixels": 1826,
+          "changed_pixels": 4264,
+          "bbox_original_pixels": [
+            48,
+            604,
+            402,
+            634
+          ]
+        },
+        {
+          "time": 16.0,
+          "pixels": 66,
+          "changed_pixels": 1892,
+          "bbox_original_pixels": [
+            44,
+            568,
+            58,
+            590
+          ]
+        },
+        {
+          "time": 24.0,
+          "pixels": 828,
+          "changed_pixels": 894,
+          "bbox_original_pixels": [
+            50,
+            484,
+            250,
+            662
+          ]
+        },
+        {
+          "time": 26.2,
+          "pixels": 832,
+          "changed_pixels": 1654,
+          "bbox_original_pixels": [
+            44,
+            514,
+            202,
+            662
+          ]
+        },
+        {
+          "time": 32.0,
+          "pixels": 2621,
+          "changed_pixels": 3453,
+          "bbox_original_pixels": [
+            28,
+            288,
+            496,
+            318
+          ]
+        },
+        {
+          "time": 33.9,
+          "pixels": 718,
+          "changed_pixels": 3339,
+          "bbox_original_pixels": [
+            30,
+            352,
+            154,
+            382
+          ]
+        }
+      ],
+      "gold": [
+        {
+          "time": 0.0,
+          "pixels": 50,
+          "changed_pixels": 50,
+          "bbox_original_pixels": [
+            48,
+            570,
+            146,
+            584
+          ]
+        },
+        {
+          "time": 0.9,
+          "pixels": 1982,
+          "changed_pixels": 1932,
+          "bbox_original_pixels": [
+            44,
+            454,
+            320,
+            584
+          ]
+        },
+        {
+          "time": 8.0,
+          "pixels": 3491,
+          "changed_pixels": 5473,
+          "bbox_original_pixels": [
+            30,
+            288,
+            466,
+            318
+          ]
+        },
+        {
+          "time": 10.1,
+          "pixels": 2667,
+          "changed_pixels": 6158,
+          "bbox_original_pixels": [
+            48,
+            606,
+            402,
+            634
+          ]
+        },
+        {
+          "time": 16.0,
+          "pixels": 125,
+          "changed_pixels": 2772,
+          "bbox_original_pixels": [
+            44,
+            568,
+            58,
+            658
+          ]
+        },
+        {
+          "time": 17.1,
+          "pixels": 130,
+          "changed_pixels": 173,
+          "bbox_original_pixels": [
+            44,
+            572,
+            58,
+            658
+          ]
+        },
+        {
+          "time": 18.1,
+          "pixels": 130,
+          "changed_pixels": 172,
+          "bbox_original_pixels": [
+            44,
+            572,
+            60,
+            658
+          ]
+        },
+        {
+          "time": 19.3,
+          "pixels": 123,
+          "changed_pixels": 165,
+          "bbox_original_pixels": [
+            44,
+            572,
+            58,
+            664
+          ]
+        },
+        {
+          "time": 24.0,
+          "pixels": 1243,
+          "changed_pixels": 1336,
+          "bbox_original_pixels": [
+            48,
+            484,
+            250,
+            664
+          ]
+        },
+        {
+          "time": 26.2,
+          "pixels": 1248,
+          "changed_pixels": 2275,
+          "bbox_original_pixels": [
+            44,
+            514,
+            202,
+            664
+          ]
+        },
+        {
+          "time": 32.0,
+          "pixels": 3728,
+          "changed_pixels": 4976,
+          "bbox_original_pixels": [
+            30,
+            288,
+            496,
+            318
+          ]
+        },
+        {
+          "time": 33.9,
+          "pixels": 1018,
+          "changed_pixels": 4746,
+          "bbox_original_pixels": [
+            30,
+            352,
+            156,
+            382
+          ]
+        }
+      ]
+    },
+    "while-loops": {
+      "rectangles": [
+        {
+          "time": 0.0,
+          "pixels": 426,
+          "changed_pixels": 426,
+          "bbox_original_pixels": [
+            44,
+            454,
+            142,
+            644
+          ]
+        },
+        {
+          "time": 2.2,
+          "pixels": 831,
+          "changed_pixels": 1253,
+          "bbox_original_pixels": [
+            44,
+            484,
+            234,
+            644
+          ]
+        },
+        {
+          "time": 8.0,
+          "pixels": 2712,
+          "changed_pixels": 3543,
+          "bbox_original_pixels": [
+            32,
+            288,
+            494,
+            318
+          ]
+        },
+        {
+          "time": 9.3,
+          "pixels": 1841,
+          "changed_pixels": 4553,
+          "bbox_original_pixels": [
+            48,
+            604,
+            398,
+            634
+          ]
+        },
+        {
+          "time": 16.0,
+          "pixels": 63,
+          "changed_pixels": 1904,
+          "bbox_original_pixels": [
+            44,
+            652,
+            58,
+            686
+          ]
+        },
+        {
+          "time": 24.0,
+          "pixels": 2435,
+          "changed_pixels": 2498,
+          "bbox_original_pixels": [
+            28,
+            288,
+            458,
+            318
+          ]
+        },
+        {
+          "time": 26.1,
+          "pixels": 1063,
+          "changed_pixels": 3498,
+          "bbox_original_pixels": [
+            140,
+            646,
+            398,
+            674
+          ]
+        },
+        {
+          "time": 32.0,
+          "pixels": 990,
+          "changed_pixels": 2053,
+          "bbox_original_pixels": [
+            92,
+            544,
+            294,
+            642
+          ]
+        },
+        {
+          "time": 33.4,
+          "pixels": 1054,
+          "changed_pixels": 2036,
+          "bbox_original_pixels": [
+            44,
+            628,
+            258,
+            654
+          ]
+        }
+      ],
+      "gold": [
+        {
+          "time": 0.0,
+          "pixels": 693,
+          "changed_pixels": 693,
+          "bbox_original_pixels": [
+            44,
+            454,
+            182,
+            644
+          ]
+        },
+        {
+          "time": 2.2,
+          "pixels": 1252,
+          "changed_pixels": 1755,
+          "bbox_original_pixels": [
+            42,
+            484,
+            236,
+            644
+          ]
+        },
+        {
+          "time": 8.0,
+          "pixels": 3718,
+          "changed_pixels": 4970,
+          "bbox_original_pixels": [
+            30,
+            288,
+            494,
+            318
+          ]
+        },
+        {
+          "time": 9.3,
+          "pixels": 2642,
+          "changed_pixels": 6360,
+          "bbox_original_pixels": [
+            48,
+            604,
+            400,
+            634
+          ]
+        },
+        {
+          "time": 16.0,
+          "pixels": 117,
+          "changed_pixels": 2751,
+          "bbox_original_pixels": [
+            44,
+            632,
+            60,
+            694
+          ]
+        },
+        {
+          "time": 17.6,
+          "pixels": 115,
+          "changed_pixels": 172,
+          "bbox_original_pixels": [
+            44,
+            632,
+            58,
+            700
+          ]
+        },
+        {
+          "time": 24.0,
+          "pixels": 3429,
+          "changed_pixels": 3544,
+          "bbox_original_pixels": [
+            30,
+            288,
+            458,
+            318
+          ]
+        },
+        {
+          "time": 26.1,
+          "pixels": 1917,
+          "changed_pixels": 5346,
+          "bbox_original_pixels": [
+            140,
+            646,
+            398,
+            674
+          ]
+        },
+        {
+          "time": 32.0,
+          "pixels": 1545,
+          "changed_pixels": 3454,
+          "bbox_original_pixels": [
+            48,
+            544,
+            296,
+            648
+          ]
+        },
+        {
+          "time": 33.4,
+          "pixels": 1511,
+          "changed_pixels": 2830,
+          "bbox_original_pixels": [
+            42,
+            628,
+            258,
+            654
+          ]
+        }
+      ]
+    },
+    "selection": {
+      "rectangles": [
+        {
+          "time": 0.0,
+          "pixels": 927,
+          "changed_pixels": 927,
+          "bbox_original_pixels": [
+            44,
+            538,
+            230,
+            564
+          ]
+        },
+        {
+          "time": 2.1,
+          "pixels": 1833,
+          "changed_pixels": 2750,
+          "bbox_original_pixels": [
+            44,
+            454,
+            394,
+            554
+          ]
+        },
+        {
+          "time": 8.0,
+          "pixels": 736,
+          "changed_pixels": 1365,
+          "bbox_original_pixels": [
+            44,
+            454,
+            210,
+            580
+          ]
+        },
+        {
+          "time": 9.7,
+          "pixels": 655,
+          "changed_pixels": 1385,
+          "bbox_original_pixels": [
+            44,
+            568,
+            206,
+            590
+          ]
+        },
+        {
+          "time": 16.0,
+          "pixels": 868,
+          "changed_pixels": 1519,
+          "bbox_original_pixels": [
+            44,
+            454,
+            246,
+            582
+          ]
+        },
+        {
+          "time": 17.9,
+          "pixels": 2317,
+          "changed_pixels": 3183,
+          "bbox_original_pixels": [
+            28,
+            320,
+            426,
+            580
+          ]
+        },
+        {
+          "time": 24.0,
+          "pixels": 1118,
+          "changed_pixels": 3435,
+          "bbox_original_pixels": [
+            80,
+            544,
+            310,
+            708
+          ]
+        },
+        {
+          "time": 26.1,
+          "pixels": 753,
+          "changed_pixels": 1863,
+          "bbox_original_pixels": [
+            28,
+            352,
+            214,
+            708
+          ]
+        },
+        {
+          "time": 32.0,
+          "pixels": 2616,
+          "changed_pixels": 3369,
+          "bbox_original_pixels": [
+            28,
+            288,
+            482,
+            318
+          ]
+        },
+        {
+          "time": 33.8,
+          "pixels": 1313,
+          "changed_pixels": 3929,
+          "bbox_original_pixels": [
+            48,
+            604,
+            302,
+            634
+          ]
+        }
+      ],
+      "gold": [
+        {
+          "time": 0.0,
+          "pixels": 1314,
+          "changed_pixels": 1314,
+          "bbox_original_pixels": [
+            44,
+            538,
+            230,
+            564
+          ]
+        },
+        {
+          "time": 2.1,
+          "pixels": 2578,
+          "changed_pixels": 3658,
+          "bbox_original_pixels": [
+            44,
+            454,
+            394,
+            554
+          ]
+        },
+        {
+          "time": 8.0,
+          "pixels": 1107,
+          "changed_pixels": 1655,
+          "bbox_original_pixels": [
+            44,
+            454,
+            212,
+            584
+          ]
+        },
+        {
+          "time": 9.7,
+          "pixels": 982,
+          "changed_pixels": 1905,
+          "bbox_original_pixels": [
+            44,
+            568,
+            206,
+            590
+          ]
+        },
+        {
+          "time": 16.0,
+          "pixels": 1307,
+          "changed_pixels": 2135,
+          "bbox_original_pixels": [
+            44,
+            454,
+            248,
+            584
+          ]
+        },
+        {
+          "time": 17.9,
+          "pixels": 3262,
+          "changed_pixels": 4407,
+          "bbox_original_pixels": [
+            30,
+            320,
+            426,
+            584
+          ]
+        },
+        {
+          "time": 24.0,
+          "pixels": 1597,
+          "changed_pixels": 4855,
+          "bbox_original_pixels": [
+            48,
+            544,
+            310,
+            708
+          ]
+        },
+        {
+          "time": 26.1,
+          "pixels": 1298,
+          "changed_pixels": 2779,
+          "bbox_original_pixels": [
+            30,
+            352,
+            216,
+            708
+          ]
+        },
+        {
+          "time": 32.0,
+          "pixels": 3631,
+          "changed_pixels": 4929,
+          "bbox_original_pixels": [
+            28,
+            288,
+            482,
+            318
+          ]
+        },
+        {
+          "time": 33.8,
+          "pixels": 1918,
+          "changed_pixels": 5549,
+          "bbox_original_pixels": [
+            48,
+            606,
+            302,
+            634
+          ]
+        }
+      ]
+    },
+    "data-types": {
+      "rectangles": [
+        {
+          "time": 0.0,
+          "pixels": 398,
+          "changed_pixels": 398,
+          "bbox_original_pixels": [
+            44,
+            454,
+            130,
+            480
+          ]
+        },
+        {
+          "time": 2.7,
+          "pixels": 214,
+          "changed_pixels": 612,
+          "bbox_original_pixels": [
+            44,
+            532,
+            106,
+            554
+          ]
+        },
+        {
+          "time": 8.0,
+          "pixels": 316,
+          "changed_pixels": 530,
+          "bbox_original_pixels": [
+            44,
+            454,
+            114,
+            480
+          ]
+        },
+        {
+          "time": 10.3,
+          "pixels": 301,
+          "changed_pixels": 617,
+          "bbox_original_pixels": [
+            44,
+            532,
+            138,
+            554
+          ]
+        },
+        {
+          "time": 16.0,
+          "pixels": 1067,
+          "changed_pixels": 1368,
+          "bbox_original_pixels": [
+            44,
+            454,
+            238,
+            480
+          ]
+        },
+        {
+          "time": 19.0,
+          "pixels": 108,
+          "changed_pixels": 1175,
+          "bbox_original_pixels": [
+            44,
+            568,
+            70,
+            590
+          ]
+        },
+        {
+          "time": 24.0,
+          "pixels": 2660,
+          "changed_pixels": 2764,
+          "bbox_original_pixels": [
+            32,
+            288,
+            498,
+            584
+          ]
+        },
+        {
+          "time": 26.4,
+          "pixels": 871,
+          "changed_pixels": 3525,
+          "bbox_original_pixels": [
+            44,
+            454,
+            292,
+            584
+          ]
+        },
+        {
+          "time": 32.0,
+          "pixels": 2354,
+          "changed_pixels": 3225,
+          "bbox_original_pixels": [
+            30,
+            320,
+            474,
+            348
+          ]
+        },
+        {
+          "time": 34.3,
+          "pixels": 0,
+          "changed_pixels": 2354,
+          "bbox_original_pixels": null
+        }
+      ],
+      "gold": [
+        {
+          "time": 0.0,
+          "pixels": 614,
+          "changed_pixels": 614,
+          "bbox_original_pixels": [
+            44,
+            454,
+            130,
+            480
+          ]
+        },
+        {
+          "time": 2.7,
+          "pixels": 372,
+          "changed_pixels": 986,
+          "bbox_original_pixels": [
+            44,
+            532,
+            106,
+            554
+          ]
+        },
+        {
+          "time": 8.0,
+          "pixels": 510,
+          "changed_pixels": 882,
+          "bbox_original_pixels": [
+            44,
+            454,
+            116,
+            480
+          ]
+        },
+        {
+          "time": 10.3,
+          "pixels": 542,
+          "changed_pixels": 1052,
+          "bbox_original_pixels": [
+            44,
+            532,
+            138,
+            554
+          ]
+        },
+        {
+          "time": 16.0,
+          "pixels": 1398,
+          "changed_pixels": 1940,
+          "bbox_original_pixels": [
+            44,
+            454,
+            238,
+            610
+          ]
+        },
+        {
+          "time": 19.0,
+          "pixels": 181,
+          "changed_pixels": 1521,
+          "bbox_original_pixels": [
+            44,
+            568,
+            70,
+            610
+          ]
+        },
+        {
+          "time": 24.0,
+          "pixels": 3873,
+          "changed_pixels": 4030,
+          "bbox_original_pixels": [
+            30,
+            288,
+            496,
+            588
+          ]
+        },
+        {
+          "time": 26.4,
+          "pixels": 1441,
+          "changed_pixels": 5066,
+          "bbox_original_pixels": [
+            44,
+            454,
+            298,
+            588
+          ]
+        },
+        {
+          "time": 32.0,
+          "pixels": 3346,
+          "changed_pixels": 4787,
+          "bbox_original_pixels": [
+            30,
+            320,
+            476,
+            348
+          ]
+        },
+        {
+          "time": 34.3,
+          "pixels": 0,
+          "changed_pixels": 3346,
+          "bbox_original_pixels": null
+        }
+      ]
+    },
+    "operators": {
+      "rectangles": [
+        {
+          "time": 0.0,
+          "pixels": 0,
+          "changed_pixels": 0,
+          "bbox_original_pixels": null
+        },
+        {
+          "time": 2.1,
+          "pixels": 2728,
+          "changed_pixels": 2728,
+          "bbox_original_pixels": [
+            28,
+            320,
+            506,
+            350
+          ]
+        },
+        {
+          "time": 8.0,
+          "pixels": 1488,
+          "changed_pixels": 4216,
+          "bbox_original_pixels": [
+            44,
+            480,
+            314,
+            510
+          ]
+        },
+        {
+          "time": 10.9,
+          "pixels": 106,
+          "changed_pixels": 1594,
+          "bbox_original_pixels": [
+            44,
+            456,
+            78,
+            474
+          ]
+        },
+        {
+          "time": 16.0,
+          "pixels": 554,
+          "changed_pixels": 660,
+          "bbox_original_pixels": [
+            44,
+            638,
+            190,
+            662
+          ]
+        },
+        {
+          "time": 18.2,
+          "pixels": 538,
+          "changed_pixels": 1092,
+          "bbox_original_pixels": [
+            44,
+            480,
+            138,
+            510
+          ]
+        },
+        {
+          "time": 24.0,
+          "pixels": 1879,
+          "changed_pixels": 2417,
+          "bbox_original_pixels": [
+            28,
+            288,
+            506,
+            638
+          ]
+        },
+        {
+          "time": 26.3,
+          "pixels": 832,
+          "changed_pixels": 2707,
+          "bbox_original_pixels": [
+            44,
+            454,
+            202,
+            662
+          ]
+        },
+        {
+          "time": 32.0,
+          "pixels": 736,
+          "changed_pixels": 1568,
+          "bbox_original_pixels": [
+            44,
+            484,
+            210,
+            612
+          ]
+        },
+        {
+          "time": 34.0,
+          "pixels": 1120,
+          "changed_pixels": 1846,
+          "bbox_original_pixels": [
+            50,
+            514,
+            310,
+            612
+          ]
+        }
+      ],
+      "gold": [
+        {
+          "time": 0.0,
+          "pixels": 0,
+          "changed_pixels": 0,
+          "bbox_original_pixels": null
+        },
+        {
+          "time": 2.1,
+          "pixels": 3828,
+          "changed_pixels": 3828,
+          "bbox_original_pixels": [
+            28,
+            320,
+            506,
+            350
+          ]
+        },
+        {
+          "time": 8.0,
+          "pixels": 2169,
+          "changed_pixels": 5997,
+          "bbox_original_pixels": [
+            44,
+            480,
+            314,
+            510
+          ]
+        },
+        {
+          "time": 10.9,
+          "pixels": 174,
+          "changed_pixels": 2343,
+          "bbox_original_pixels": [
+            44,
+            456,
+            80,
+            474
+          ]
+        },
+        {
+          "time": 16.0,
+          "pixels": 961,
+          "changed_pixels": 1135,
+          "bbox_original_pixels": [
+            44,
+            638,
+            192,
+            662
+          ]
+        },
+        {
+          "time": 18.2,
+          "pixels": 734,
+          "changed_pixels": 1695,
+          "bbox_original_pixels": [
+            44,
+            480,
+            138,
+            510
+          ]
+        },
+        {
+          "time": 24.0,
+          "pixels": 3198,
+          "changed_pixels": 3932,
+          "bbox_original_pixels": [
+            30,
+            288,
+            506,
+            664
+          ]
+        },
+        {
+          "time": 26.3,
+          "pixels": 1226,
+          "changed_pixels": 4236,
+          "bbox_original_pixels": [
+            44,
+            454,
+            202,
+            664
+          ]
+        },
+        {
+          "time": 32.0,
+          "pixels": 1076,
+          "changed_pixels": 2272,
+          "bbox_original_pixels": [
+            44,
+            484,
+            212,
+            614
+          ]
+        },
+        {
+          "time": 34.0,
+          "pixels": 1608,
+          "changed_pixels": 2558,
+          "bbox_original_pixels": [
+            48,
+            514,
+            310,
+            614
+          ]
+        }
+      ]
+    },
+    "logic-gates": {
+      "rectangles": [
+        {
+          "time": 0.0,
+          "pixels": 1524,
+          "changed_pixels": 1524,
+          "bbox_original_pixels": [
+            32,
+            280,
+            438,
+            536
+          ]
+        },
+        {
+          "time": 2.3,
+          "pixels": 2679,
+          "changed_pixels": 4197,
+          "bbox_original_pixels": [
+            28,
+            304,
+            494,
+            536
+          ]
+        },
+        {
+          "time": 8.0,
+          "pixels": 1512,
+          "changed_pixels": 4191,
+          "bbox_original_pixels": [
+            120,
+            580,
+            414,
+            684
+          ]
+        },
+        {
+          "time": 10.4,
+          "pixels": 785,
+          "changed_pixels": 2289,
+          "bbox_original_pixels": [
+            28,
+            338,
+            404,
+            630
+          ]
+        },
+        {
+          "time": 16.0,
+          "pixels": 2716,
+          "changed_pixels": 3501,
+          "bbox_original_pixels": [
+            116,
+            568,
+            414,
+            608
+          ]
+        },
+        {
+          "time": 17.9,
+          "pixels": 1508,
+          "changed_pixels": 4224,
+          "bbox_original_pixels": [
+            120,
+            660,
+            414,
+            684
+          ]
+        },
+        {
+          "time": 24.0,
+          "pixels": 1827,
+          "changed_pixels": 3335,
+          "bbox_original_pixels": [
+            32,
+            280,
+            494,
+            538
+          ]
+        },
+        {
+          "time": 26.3,
+          "pixels": 3203,
+          "changed_pixels": 4582,
+          "bbox_original_pixels": [
+            30,
+            300,
+            466,
+            532
+          ]
+        },
+        {
+          "time": 32.0,
+          "pixels": 2502,
+          "changed_pixels": 1629,
+          "bbox_original_pixels": [
+            30,
+            304,
+            462,
+            548
+          ]
+        },
+        {
+          "time": 34.5,
+          "pixels": 2207,
+          "changed_pixels": 4707,
+          "bbox_original_pixels": [
+            28,
+            336,
+            414,
+            548
+          ]
+        }
+      ],
+      "gold": [
+        {
+          "time": 0.0,
+          "pixels": 2539,
+          "changed_pixels": 2539,
+          "bbox_original_pixels": [
+            30,
+            280,
+            436,
+            564
+          ]
+        },
+        {
+          "time": 2.3,
+          "pixels": 3828,
+          "changed_pixels": 6167,
+          "bbox_original_pixels": [
+            30,
+            304,
+            496,
+            564
+          ]
+        },
+        {
+          "time": 8.0,
+          "pixels": 2026,
+          "changed_pixels": 5852,
+          "bbox_original_pixels": [
+            120,
+            534,
+            414,
+            684
+          ]
+        },
+        {
+          "time": 10.4,
+          "pixels": 1238,
+          "changed_pixels": 2998,
+          "bbox_original_pixels": [
+            30,
+            338,
+            410,
+            680
+          ]
+        },
+        {
+          "time": 16.0,
+          "pixels": 3234,
+          "changed_pixels": 4248,
+          "bbox_original_pixels": [
+            116,
+            534,
+            414,
+            680
+          ]
+        },
+        {
+          "time": 17.9,
+          "pixels": 2007,
+          "changed_pixels": 5013,
+          "bbox_original_pixels": [
+            120,
+            534,
+            414,
+            684
+          ]
+        },
+        {
+          "time": 24.0,
+          "pixels": 2876,
+          "changed_pixels": 4873,
+          "bbox_original_pixels": [
+            30,
+            280,
+            494,
+            538
+          ]
+        },
+        {
+          "time": 26.3,
+          "pixels": 4476,
+          "changed_pixels": 6308,
+          "bbox_original_pixels": [
+            30,
+            300,
+            468,
+            538
+          ]
+        },
+        {
+          "time": 32.0,
+          "pixels": 3579,
+          "changed_pixels": 1091,
+          "bbox_original_pixels": [
+            30,
+            304,
+            462,
+            564
+          ]
+        },
+        {
+          "time": 34.5,
+          "pixels": 3194,
+          "changed_pixels": 6543,
+          "bbox_original_pixels": [
+            30,
+            336,
+            414,
+            564
+          ]
+        }
+      ]
+    },
+    "binary-denary": {
+      "rectangles": [
+        {
+          "time": 0.0,
+          "pixels": 1600,
+          "changed_pixels": 1600,
+          "bbox_original_pixels": [
+            44,
+            498,
+            478,
+            664
+          ]
+        },
+        {
+          "time": 2.4,
+          "pixels": 1857,
+          "changed_pixels": 3397,
+          "bbox_original_pixels": [
+            32,
+            280,
+            506,
+            664
+          ]
+        },
+        {
+          "time": 8.0,
+          "pixels": 1546,
+          "changed_pixels": 1051,
+          "bbox_original_pixels": [
+            28,
+            280,
+            414,
+            664
+          ]
+        },
+        {
+          "time": 9.8,
+          "pixels": 1261,
+          "changed_pixels": 2747,
+          "bbox_original_pixels": [
+            44,
+            648,
+            382,
+            670
+          ]
+        },
+        {
+          "time": 16.0,
+          "pixels": 1993,
+          "changed_pixels": 3254,
+          "bbox_original_pixels": [
+            32,
+            280,
+            474,
+            304
+          ]
+        },
+        {
+          "time": 17.4,
+          "pixels": 2185,
+          "changed_pixels": 4178,
+          "bbox_original_pixels": [
+            48,
+            604,
+            470,
+            634
+          ]
+        },
+        {
+          "time": 24.0,
+          "pixels": 0,
+          "changed_pixels": 2185,
+          "bbox_original_pixels": null
+        },
+        {
+          "time": 26.0,
+          "pixels": 1659,
+          "changed_pixels": 1659,
+          "bbox_original_pixels": [
+            120,
+            526,
+            418,
+            558
+          ]
+        },
+        {
+          "time": 32.0,
+          "pixels": 1817,
+          "changed_pixels": 3476,
+          "bbox_original_pixels": [
+            32,
+            280,
+            506,
+            664
+          ]
+        },
+        {
+          "time": 33.9,
+          "pixels": 791,
+          "changed_pixels": 2566,
+          "bbox_original_pixels": [
+            28,
+            336,
+            346,
+            664
+          ]
+        }
+      ],
+      "gold": [
+        {
+          "time": 0.0,
+          "pixels": 2747,
+          "changed_pixels": 2747,
+          "bbox_original_pixels": [
+            44,
+            498,
+            480,
+            666
+          ]
+        },
+        {
+          "time": 2.4,
+          "pixels": 3191,
+          "changed_pixels": 5238,
+          "bbox_original_pixels": [
+            30,
+            280,
+            504,
+            666
+          ]
+        },
+        {
+          "time": 8.0,
+          "pixels": 2667,
+          "changed_pixels": 572,
+          "bbox_original_pixels": [
+            28,
+            280,
+            414,
+            666
+          ]
+        },
+        {
+          "time": 9.8,
+          "pixels": 2040,
+          "changed_pixels": 4007,
+          "bbox_original_pixels": [
+            44,
+            648,
+            382,
+            670
+          ]
+        },
+        {
+          "time": 16.0,
+          "pixels": 2883,
+          "changed_pixels": 4923,
+          "bbox_original_pixels": [
+            30,
+            280,
+            476,
+            304
+          ]
+        },
+        {
+          "time": 17.4,
+          "pixels": 3368,
+          "changed_pixels": 6251,
+          "bbox_original_pixels": [
+            48,
+            604,
+            470,
+            634
+          ]
+        },
+        {
+          "time": 24.0,
+          "pixels": 0,
+          "changed_pixels": 3368,
+          "bbox_original_pixels": null
+        },
+        {
+          "time": 26.0,
+          "pixels": 2496,
+          "changed_pixels": 2496,
+          "bbox_original_pixels": [
+            120,
+            526,
+            418,
+            558
+          ]
+        },
+        {
+          "time": 32.0,
+          "pixels": 3185,
+          "changed_pixels": 5681,
+          "bbox_original_pixels": [
+            30,
+            280,
+            506,
+            666
+          ]
+        },
+        {
+          "time": 33.9,
+          "pixels": 1386,
+          "changed_pixels": 3915,
+          "bbox_original_pixels": [
+            30,
+            336,
+            378,
+            666
+          ]
+        }
+      ]
+    },
+    "denary-binary": {
+      "rectangles": [
+        {
+          "time": 0.0,
+          "pixels": 2674,
+          "changed_pixels": 2674,
+          "bbox_original_pixels": [
+            28,
+            288,
+            490,
+            664
+          ]
+        },
+        {
+          "time": 2.5,
+          "pixels": 1601,
+          "changed_pixels": 4215,
+          "bbox_original_pixels": [
+            44,
+            498,
+            478,
+            664
+          ]
+        },
+        {
+          "time": 8.0,
+          "pixels": 1722,
+          "changed_pixels": 3263,
+          "bbox_original_pixels": [
+            32,
+            288,
+            462,
+            664
+          ]
+        },
+        {
+          "time": 10.6,
+          "pixels": 1465,
+          "changed_pixels": 3127,
+          "bbox_original_pixels": [
+            28,
+            320,
+            386,
+            664
+          ]
+        },
+        {
+          "time": 16.0,
+          "pixels": 2236,
+          "changed_pixels": 3641,
+          "bbox_original_pixels": [
+            32,
+            288,
+            478,
+            664
+          ]
+        },
+        {
+          "time": 17.9,
+          "pixels": 2241,
+          "changed_pixels": 4417,
+          "bbox_original_pixels": [
+            32,
+            320,
+            414,
+            664
+          ]
+        },
+        {
+          "time": 24.0,
+          "pixels": 3623,
+          "changed_pixels": 5508,
+          "bbox_original_pixels": [
+            28,
+            284,
+            494,
+            664
+          ]
+        },
+        {
+          "time": 25.9,
+          "pixels": 1739,
+          "changed_pixels": 4944,
+          "bbox_original_pixels": [
+            28,
+            320,
+            450,
+            664
+          ]
+        },
+        {
+          "time": 32.0,
+          "pixels": 2685,
+          "changed_pixels": 4424,
+          "bbox_original_pixels": [
+            32,
+            288,
+            482,
+            318
+          ]
+        },
+        {
+          "time": 34.2,
+          "pixels": 1422,
+          "changed_pixels": 4107,
+          "bbox_original_pixels": [
+            116,
+            526,
+            426,
+            558
+          ]
+        }
+      ],
+      "gold": [
+        {
+          "time": 0.0,
+          "pixels": 4050,
+          "changed_pixels": 4050,
+          "bbox_original_pixels": [
+            28,
+            288,
+            490,
+            666
+          ]
+        },
+        {
+          "time": 2.5,
+          "pixels": 2747,
+          "changed_pixels": 6097,
+          "bbox_original_pixels": [
+            44,
+            498,
+            480,
+            666
+          ]
+        },
+        {
+          "time": 8.0,
+          "pixels": 3148,
+          "changed_pixels": 5195,
+          "bbox_original_pixels": [
+            32,
+            288,
+            462,
+            666
+          ]
+        },
+        {
+          "time": 10.6,
+          "pixels": 2680,
+          "changed_pixels": 5128,
+          "bbox_original_pixels": [
+            30,
+            320,
+            388,
+            666
+          ]
+        },
+        {
+          "time": 16.0,
+          "pixels": 3713,
+          "changed_pixels": 5693,
+          "bbox_original_pixels": [
+            30,
+            288,
+            478,
+            666
+          ]
+        },
+        {
+          "time": 17.9,
+          "pixels": 3429,
+          "changed_pixels": 6442,
+          "bbox_original_pixels": [
+            30,
+            320,
+            414,
+            666
+          ]
+        },
+        {
+          "time": 24.0,
+          "pixels": 4982,
+          "changed_pixels": 6941,
+          "bbox_original_pixels": [
+            30,
+            284,
+            492,
+            666
+          ]
+        },
+        {
+          "time": 25.9,
+          "pixels": 3099,
+          "changed_pixels": 6569,
+          "bbox_original_pixels": [
+            28,
+            320,
+            450,
+            666
+          ]
+        },
+        {
+          "time": 32.0,
+          "pixels": 3606,
+          "changed_pixels": 6705,
+          "bbox_original_pixels": [
+            32,
+            288,
+            482,
+            318
+          ]
+        },
+        {
+          "time": 34.2,
+          "pixels": 2607,
+          "changed_pixels": 6213,
+          "bbox_original_pixels": [
+            114,
+            526,
+            426,
+            558
+          ]
+        }
+      ]
+    },
+    "binary-hex": {
+      "rectangles": [
+        {
+          "time": 0.0,
+          "pixels": 2434,
+          "changed_pixels": 2434,
+          "bbox_original_pixels": [
+            32,
+            304,
+            462,
+            334
+          ]
+        },
+        {
+          "time": 3.0,
+          "pixels": 1024,
+          "changed_pixels": 3458,
+          "bbox_original_pixels": [
+            28,
+            336,
+            206,
+            366
+          ]
+        },
+        {
+          "time": 8.0,
+          "pixels": 2816,
+          "changed_pixels": 3840,
+          "bbox_original_pixels": [
+            28,
+            304,
+            506,
+            664
+          ]
+        },
+        {
+          "time": 16.0,
+          "pixels": 1804,
+          "changed_pixels": 4562,
+          "bbox_original_pixels": [
+            28,
+            280,
+            474,
+            664
+          ]
+        },
+        {
+          "time": 18.3,
+          "pixels": 2943,
+          "changed_pixels": 4285,
+          "bbox_original_pixels": [
+            32,
+            300,
+            434,
+            664
+          ]
+        },
+        {
+          "time": 24.0,
+          "pixels": 1595,
+          "changed_pixels": 4284,
+          "bbox_original_pixels": [
+            28,
+            280,
+            498,
+            300
+          ]
+        },
+        {
+          "time": 26.5,
+          "pixels": 567,
+          "changed_pixels": 2162,
+          "bbox_original_pixels": [
+            32,
+            336,
+            170,
+            360
+          ]
+        },
+        {
+          "time": 32.0,
+          "pixels": 1634,
+          "changed_pixels": 2201,
+          "bbox_original_pixels": [
+            28,
+            280,
+            450,
+            302
+          ]
+        },
+        {
+          "time": 34.3,
+          "pixels": 1463,
+          "changed_pixels": 3097,
+          "bbox_original_pixels": [
+            116,
+            526,
+            422,
+            556
+          ]
+        }
+      ],
+      "gold": [
+        {
+          "time": 0.0,
+          "pixels": 3460,
+          "changed_pixels": 3460,
+          "bbox_original_pixels": [
+            30,
+            304,
+            462,
+            334
+          ]
+        },
+        {
+          "time": 3.0,
+          "pixels": 1422,
+          "changed_pixels": 4882,
+          "bbox_original_pixels": [
+            30,
+            336,
+            206,
+            366
+          ]
+        },
+        {
+          "time": 8.0,
+          "pixels": 4167,
+          "changed_pixels": 5589,
+          "bbox_original_pixels": [
+            28,
+            304,
+            506,
+            666
+          ]
+        },
+        {
+          "time": 16.0,
+          "pixels": 3018,
+          "changed_pixels": 6515,
+          "bbox_original_pixels": [
+            28,
+            280,
+            476,
+            666
+          ]
+        },
+        {
+          "time": 18.3,
+          "pixels": 4367,
+          "changed_pixels": 5903,
+          "bbox_original_pixels": [
+            32,
+            300,
+            434,
+            666
+          ]
+        },
+        {
+          "time": 24.0,
+          "pixels": 2584,
+          "changed_pixels": 6547,
+          "bbox_original_pixels": [
+            28,
+            280,
+            498,
+            300
+          ]
+        },
+        {
+          "time": 26.5,
+          "pixels": 933,
+          "changed_pixels": 3517,
+          "bbox_original_pixels": [
+            30,
+            336,
+            172,
+            360
+          ]
+        },
+        {
+          "time": 32.0,
+          "pixels": 2539,
+          "changed_pixels": 3472,
+          "bbox_original_pixels": [
+            28,
+            280,
+            450,
+            302
+          ]
+        },
+        {
+          "time": 34.3,
+          "pixels": 2533,
+          "changed_pixels": 5072,
+          "bbox_original_pixels": [
+            116,
+            526,
+            422,
+            558
+          ]
+        }
+      ]
+    },
+    "debugging": {
+      "rectangles": [
+        {
+          "time": 0.0,
+          "pixels": 2699,
+          "changed_pixels": 2699,
+          "bbox_original_pixels": [
+            32,
+            288,
+            502,
+            584
+          ]
+        },
+        {
+          "time": 3.0,
+          "pixels": 1200,
+          "changed_pixels": 3851,
+          "bbox_original_pixels": [
+            44,
+            454,
+            360,
+            584
+          ]
+        },
+        {
+          "time": 8.0,
+          "pixels": 1229,
+          "changed_pixels": 81,
+          "bbox_original_pixels": [
+            44,
+            454,
+            282,
+            584
+          ]
+        },
+        {
+          "time": 9.8,
+          "pixels": 748,
+          "changed_pixels": 1963,
+          "bbox_original_pixels": [
+            44,
+            568,
+            194,
+            594
+          ]
+        },
+        {
+          "time": 16.0,
+          "pixels": 2704,
+          "changed_pixels": 3442,
+          "bbox_original_pixels": [
+            32,
+            288,
+            502,
+            584
+          ]
+        },
+        {
+          "time": 18.1,
+          "pixels": 1047,
+          "changed_pixels": 3723,
+          "bbox_original_pixels": [
+            44,
+            454,
+            324,
+            584
+          ]
+        },
+        {
+          "time": 24.0,
+          "pixels": 1006,
+          "changed_pixels": 2053,
+          "bbox_original_pixels": [
+            80,
+            484,
+            404,
+            618
+          ]
+        },
+        {
+          "time": 26.3,
+          "pixels": 1937,
+          "changed_pixels": 2923,
+          "bbox_original_pixels": [
+            44,
+            598,
+            434,
+            624
+          ]
+        },
+        {
+          "time": 32.0,
+          "pixels": 2492,
+          "changed_pixels": 4429,
+          "bbox_original_pixels": [
+            30,
+            288,
+            462,
+            318
+          ]
+        },
+        {
+          "time": 34.3,
+          "pixels": 694,
+          "changed_pixels": 3186,
+          "bbox_original_pixels": [
+            136,
+            560,
+            402,
+            582
+          ]
+        }
+      ],
+      "gold": [
+        {
+          "time": 0.0,
+          "pixels": 3975,
+          "changed_pixels": 3975,
+          "bbox_original_pixels": [
+            30,
+            288,
+            502,
+            588
+          ]
+        },
+        {
+          "time": 3.0,
+          "pixels": 1824,
+          "changed_pixels": 5411,
+          "bbox_original_pixels": [
+            44,
+            454,
+            366,
+            588
+          ]
+        },
+        {
+          "time": 8.0,
+          "pixels": 1775,
+          "changed_pixels": 283,
+          "bbox_original_pixels": [
+            44,
+            454,
+            284,
+            584
+          ]
+        },
+        {
+          "time": 9.8,
+          "pixels": 1061,
+          "changed_pixels": 2654,
+          "bbox_original_pixels": [
+            44,
+            568,
+            194,
+            594
+          ]
+        },
+        {
+          "time": 16.0,
+          "pixels": 3929,
+          "changed_pixels": 4814,
+          "bbox_original_pixels": [
+            30,
+            288,
+            500,
+            588
+          ]
+        },
+        {
+          "time": 18.1,
+          "pixels": 1614,
+          "changed_pixels": 5217,
+          "bbox_original_pixels": [
+            44,
+            454,
+            342,
+            588
+          ]
+        },
+        {
+          "time": 24.0,
+          "pixels": 1599,
+          "changed_pixels": 3213,
+          "bbox_original_pixels": [
+            48,
+            484,
+            430,
+            618
+          ]
+        },
+        {
+          "time": 26.3,
+          "pixels": 2742,
+          "changed_pixels": 3881,
+          "bbox_original_pixels": [
+            44,
+            598,
+            434,
+            624
+          ]
+        },
+        {
+          "time": 32.0,
+          "pixels": 3449,
+          "changed_pixels": 6191,
+          "bbox_original_pixels": [
+            30,
+            288,
+            460,
+            318
+          ]
+        },
+        {
+          "time": 34.3,
+          "pixels": 1707,
+          "changed_pixels": 5156,
+          "bbox_original_pixels": [
+            136,
+            558,
+            402,
+            582
+          ]
+        }
+      ]
+    },
+    "devices": {
+      "rectangles": [
+        {
+          "time": 0.0,
+          "pixels": 955,
+          "changed_pixels": 955,
+          "bbox_original_pixels": [
+            156,
+            480,
+            382,
+            508
+          ]
+        },
+        {
+          "time": 1.8,
+          "pixels": 1105,
+          "changed_pixels": 2060,
+          "bbox_original_pixels": [
+            136,
+            654,
+            402,
+            682
+          ]
+        },
+        {
+          "time": 8.0,
+          "pixels": 494,
+          "changed_pixels": 1599,
+          "bbox_original_pixels": [
+            44,
+            462,
+            154,
+            488
+          ]
+        },
+        {
+          "time": 9.3,
+          "pixels": 549,
+          "changed_pixels": 1043,
+          "bbox_original_pixels": [
+            44,
+            540,
+            178,
+            566
+          ]
+        },
+        {
+          "time": 11.3,
+          "pixels": 433,
+          "changed_pixels": 982,
+          "bbox_original_pixels": [
+            44,
+            568,
+            142,
+            592
+          ]
+        },
+        {
+          "time": 16.0,
+          "pixels": 314,
+          "changed_pixels": 747,
+          "bbox_original_pixels": [
+            44,
+            454,
+            134,
+            476
+          ]
+        },
+        {
+          "time": 17.4,
+          "pixels": 438,
+          "changed_pixels": 752,
+          "bbox_original_pixels": [
+            44,
+            532,
+            150,
+            558
+          ]
+        },
+        {
+          "time": 18.5,
+          "pixels": 496,
+          "changed_pixels": 934,
+          "bbox_original_pixels": [
+            44,
+            560,
+            158,
+            584
+          ]
+        },
+        {
+          "time": 24.0,
+          "pixels": 668,
+          "changed_pixels": 1164,
+          "bbox_original_pixels": [
+            44,
+            462,
+            230,
+            484
+          ]
+        },
+        {
+          "time": 25.8,
+          "pixels": 599,
+          "changed_pixels": 1267,
+          "bbox_original_pixels": [
+            44,
+            488,
+            218,
+            512
+          ]
+        },
+        {
+          "time": 32.0,
+          "pixels": 2456,
+          "changed_pixels": 3055,
+          "bbox_original_pixels": [
+            30,
+            352,
+            462,
+            382
+          ]
+        },
+        {
+          "time": 34.0,
+          "pixels": 403,
+          "changed_pixels": 2859,
+          "bbox_original_pixels": [
+            32,
+            384,
+            102,
+            414
+          ]
+        }
+      ],
+      "gold": [
+        {
+          "time": 0.0,
+          "pixels": 1660,
+          "changed_pixels": 1660,
+          "bbox_original_pixels": [
+            156,
+            480,
+            382,
+            508
+          ]
+        },
+        {
+          "time": 1.8,
+          "pixels": 1959,
+          "changed_pixels": 3619,
+          "bbox_original_pixels": [
+            136,
+            654,
+            402,
+            682
+          ]
+        },
+        {
+          "time": 8.0,
+          "pixels": 782,
+          "changed_pixels": 2741,
+          "bbox_original_pixels": [
+            44,
+            462,
+            154,
+            488
+          ]
+        },
+        {
+          "time": 9.3,
+          "pixels": 938,
+          "changed_pixels": 1720,
+          "bbox_original_pixels": [
+            44,
+            540,
+            180,
+            566
+          ]
+        },
+        {
+          "time": 11.3,
+          "pixels": 648,
+          "changed_pixels": 1586,
+          "bbox_original_pixels": [
+            44,
+            568,
+            142,
+            592
+          ]
+        },
+        {
+          "time": 16.0,
+          "pixels": 552,
+          "changed_pixels": 1200,
+          "bbox_original_pixels": [
+            44,
+            454,
+            136,
+            476
+          ]
+        },
+        {
+          "time": 17.4,
+          "pixels": 722,
+          "changed_pixels": 1274,
+          "bbox_original_pixels": [
+            44,
+            532,
+            150,
+            558
+          ]
+        },
+        {
+          "time": 18.5,
+          "pixels": 754,
+          "changed_pixels": 1476,
+          "bbox_original_pixels": [
+            44,
+            560,
+            160,
+            584
+          ]
+        },
+        {
+          "time": 24.0,
+          "pixels": 1125,
+          "changed_pixels": 1879,
+          "bbox_original_pixels": [
+            44,
+            462,
+            230,
+            484
+          ]
+        },
+        {
+          "time": 25.8,
+          "pixels": 1136,
+          "changed_pixels": 2261,
+          "bbox_original_pixels": [
+            44,
+            488,
+            218,
+            512
+          ]
+        },
+        {
+          "time": 32.0,
+          "pixels": 3448,
+          "changed_pixels": 4584,
+          "bbox_original_pixels": [
+            30,
+            352,
+            460,
+            382
+          ]
+        },
+        {
+          "time": 34.0,
+          "pixels": 571,
+          "changed_pixels": 4019,
+          "bbox_original_pixels": [
+            30,
+            384,
+            100,
+            414
+          ]
+        }
+      ]
+    },
+    "sensors": {
+      "rectangles": [
+        {
+          "time": 0.0,
+          "pixels": 542,
+          "changed_pixels": 542,
+          "bbox_original_pixels": [
+            160,
+            474,
+            378,
+            496
+          ]
+        },
+        {
+          "time": 2.5,
+          "pixels": 2625,
+          "changed_pixels": 3167,
+          "bbox_original_pixels": [
+            30,
+            304,
+            486,
+            334
+          ]
+        },
+        {
+          "time": 8.0,
+          "pixels": 613,
+          "changed_pixels": 3238,
+          "bbox_original_pixels": [
+            44,
+            560,
+            178,
+            588
+          ]
+        },
+        {
+          "time": 10.4,
+          "pixels": 685,
+          "changed_pixels": 1298,
+          "bbox_original_pixels": [
+            44,
+            482,
+            186,
+            510
+          ]
+        },
+        {
+          "time": 16.0,
+          "pixels": 549,
+          "changed_pixels": 1234,
+          "bbox_original_pixels": [
+            44,
+            560,
+            178,
+            584
+          ]
+        },
+        {
+          "time": 18.2,
+          "pixels": 619,
+          "changed_pixels": 1168,
+          "bbox_original_pixels": [
+            44,
+            480,
+            206,
+            504
+          ]
+        },
+        {
+          "time": 24.0,
+          "pixels": 1064,
+          "changed_pixels": 851,
+          "bbox_original_pixels": [
+            44,
+            480,
+            242,
+            510
+          ]
+        },
+        {
+          "time": 26.2,
+          "pixels": 2746,
+          "changed_pixels": 3810,
+          "bbox_original_pixels": [
+            30,
+            336,
+            502,
+            366
+          ]
+        },
+        {
+          "time": 32.0,
+          "pixels": 736,
+          "changed_pixels": 3482,
+          "bbox_original_pixels": [
+            124,
+            560,
+            414,
+            582
+          ]
+        },
+        {
+          "time": 34.7,
+          "pixels": 797,
+          "changed_pixels": 1533,
+          "bbox_original_pixels": [
+            136,
+            646,
+            406,
+            670
+          ]
+        }
+      ],
+      "gold": [
+        {
+          "time": 0.0,
+          "pixels": 1396,
+          "changed_pixels": 1396,
+          "bbox_original_pixels": [
+            160,
+            472,
+            378,
+            496
+          ]
+        },
+        {
+          "time": 2.5,
+          "pixels": 3652,
+          "changed_pixels": 5048,
+          "bbox_original_pixels": [
+            30,
+            304,
+            486,
+            334
+          ]
+        },
+        {
+          "time": 8.0,
+          "pixels": 1023,
+          "changed_pixels": 4675,
+          "bbox_original_pixels": [
+            44,
+            560,
+            180,
+            588
+          ]
+        },
+        {
+          "time": 10.4,
+          "pixels": 1080,
+          "changed_pixels": 2103,
+          "bbox_original_pixels": [
+            42,
+            482,
+            186,
+            510
+          ]
+        },
+        {
+          "time": 16.0,
+          "pixels": 886,
+          "changed_pixels": 1966,
+          "bbox_original_pixels": [
+            44,
+            560,
+            180,
+            584
+          ]
+        },
+        {
+          "time": 18.2,
+          "pixels": 1025,
+          "changed_pixels": 1911,
+          "bbox_original_pixels": [
+            44,
+            480,
+            206,
+            504
+          ]
+        },
+        {
+          "time": 24.0,
+          "pixels": 1552,
+          "changed_pixels": 557,
+          "bbox_original_pixels": [
+            44,
+            480,
+            244,
+            510
+          ]
+        },
+        {
+          "time": 26.2,
+          "pixels": 3783,
+          "changed_pixels": 5335,
+          "bbox_original_pixels": [
+            30,
+            336,
+            502,
+            366
+          ]
+        },
+        {
+          "time": 32.0,
+          "pixels": 1870,
+          "changed_pixels": 5653,
+          "bbox_original_pixels": [
+            124,
+            558,
+            414,
+            582
+          ]
+        },
+        {
+          "time": 34.7,
+          "pixels": 1718,
+          "changed_pixels": 3588,
+          "bbox_original_pixels": [
+            136,
+            646,
+            406,
+            670
+          ]
+        }
+      ]
+    }
+  }
+}

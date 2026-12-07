@@ -1,0 +1,649 @@
+{
+  "for-loops": [
+    {
+      "source_time": 0.9,
+      "cue": 1,
+      "word_index": 9,
+      "anchor": "start",
+      "word": "try",
+      "old_word_start": 1.74,
+      "reason": "The for statement highlight begins with try a four loop."
+    },
+    {
+      "source_time": 10.1,
+      "cue": 2,
+      "word_index": 4,
+      "anchor": "start",
+      "word": "stop",
+      "old_word_start": 8.9,
+      "reason": "The stopping boundary begins at stop before six, rather than the later question."
+    },
+    {
+      "source_time": 17.1,
+      "cue": 3,
+      "word_index": 10,
+      "anchor": "start",
+      "word": "three",
+      "old_word_start": 18.54,
+      "reason": "Move output highlight from 2 to 3 at spoken three."
+    },
+    {
+      "source_time": 18.1,
+      "cue": 3,
+      "word_index": 12,
+      "anchor": "start",
+      "word": "four",
+      "old_word_start": 18.86,
+      "reason": "Move output highlight from 3 to 4 at spoken four."
+    },
+    {
+      "source_time": 19.3,
+      "cue": 3,
+      "word_index": 15,
+      "anchor": "start",
+      "word": "five",
+      "old_word_start": 19.48,
+      "reason": "Move output highlight from 4 to 5 at spoken five."
+    },
+    {
+      "source_time": 26.2,
+      "cue": 4,
+      "word_index": 11,
+      "anchor": "start",
+      "word": "Done",
+      "old_word_start": 27.28,
+      "reason": "The unindented print Done line highlights at Done; retain Move through the loop explanation."
+    },
+    {
+      "source_time": 33.9,
+      "cue": 5,
+      "word_index": 12,
+      "anchor": "start",
+      "word": "finish",
+      "old_word_start": 34.96,
+      "reason": "The through 5 text highlights when finish at five is spoken."
+    }
+  ],
+  "basics": [
+    {
+      "source_time": 1.8,
+      "cue": 1,
+      "word_index": 8,
+      "anchor": "start",
+      "word": "distance",
+      "old_word_start": 2.32,
+      "reason": "Highlight distance = 14 when distance is introduced."
+    },
+    {
+      "source_time": 10.3,
+      "cue": 2,
+      "word_index": 8,
+      "anchor": "start",
+      "word": "Python",
+      "old_word_start": 10.52,
+      "reason": "Highlight the string result at Python reads your answer as text."
+    },
+    {
+      "source_time": 17.8,
+      "cue": 3,
+      "word_index": 6,
+      "anchor": "start",
+      "word": "convert",
+      "old_word_start": 17.94,
+      "reason": "Highlight int(input(...)) at convert."
+    },
+    {
+      "source_time": 25.6,
+      "cue": 4,
+      "word_index": 6,
+      "anchor": "start",
+      "word": "Divide",
+      "old_word_start": 25.98,
+      "reason": "Highlight division statement at Divide."
+    },
+    {
+      "source_time": 27.3,
+      "cue": 4,
+      "word_index": 15,
+      "anchor": "start",
+      "word": "eleven",
+      "old_word_start": 27.8,
+      "reason": "Highlight 11.0 at the spoken result eleven."
+    },
+    {
+      "source_time": 33.9,
+      "cue": 5,
+      "word_index": 14,
+      "anchor": "start",
+      "word": "twenty",
+      "old_word_start": 35.54,
+      "reason": "Highlight prediction 21 at the spoken answer twenty-one."
+    }
+  ],
+  "binary-hex": [
+    {
+      "source_time": 3.0,
+      "cue": 1,
+      "word_index": 7,
+      "anchor": "start",
+      "word": "Each",
+      "old_word_start": 1.88,
+      "reason": "Highlight groups of four at Each group of four."
+    },
+    {
+      "source_time": 18.3,
+      "cue": 3,
+      "word_index": 16,
+      "anchor": "start",
+      "word": "twelve",
+      "old_word_start": 19.34,
+      "reason": "Highlight the line beginning 12 when twelve is spoken."
+    },
+    {
+      "source_time": 26.5,
+      "cue": 4,
+      "word_index": 16,
+      "anchor": "start",
+      "word": "twelve",
+      "old_word_start": 28.54,
+      "reason": "Highlight becomes C at twelve is C, not at ten is A."
+    },
+    {
+      "source_time": 34.3,
+      "cue": 5,
+      "word_index": 14,
+      "anchor": "start",
+      "word": "three",
+      "old_word_start": 35.46,
+      "reason": "Highlight the completed equation on the final spoken three C."
+    }
+  ],
+  "while-loops": [
+    {
+      "source_time": 2.2,
+      "cue": 1,
+      "word_index": 8,
+      "anchor": "start",
+      "word": "We'll",
+      "old_word_start": 2.74,
+      "reason": "Highlight while condition when We will keep going while begins."
+    },
+    {
+      "source_time": 9.3,
+      "cue": 2,
+      "word_index": 10,
+      "anchor": "start",
+      "word": "take",
+      "old_word_start": 10.28,
+      "reason": "Highlight Subtract 2 after each print at take away two."
+    },
+    {
+      "source_time": 17.6,
+      "cue": 3,
+      "word_index": 12,
+      "anchor": "start",
+      "word": "two",
+      "old_word_start": 18.66,
+      "reason": "Move output highlight from 4 to 2 at spoken two."
+    },
+    {
+      "source_time": 26.1,
+      "cue": 4,
+      "word_index": 8,
+      "anchor": "start",
+      "word": "Python",
+      "old_word_start": 26.62,
+      "reason": "Highlight False leave loop when Python moves past the loop begins."
+    },
+    {
+      "source_time": 33.4,
+      "cue": 5,
+      "word_index": 9,
+      "anchor": "start",
+      "word": "We'd",
+      "old_word_start": 34.26,
+      "reason": "Highlight endless output when We would keep printing six begins."
+    }
+  ],
+  "selection": [
+    {
+      "source_time": 2.1,
+      "cue": 1,
+      "word_index": 6,
+      "anchor": "start",
+      "word": "Start",
+      "old_word_start": 2.34,
+      "reason": "Highlight input conversion at Start by reading the score."
+    },
+    {
+      "source_time": 9.7,
+      "cue": 2,
+      "word_index": 6,
+      "anchor": "start",
+      "word": "No",
+      "old_word_start": 9.82,
+      "reason": "Highlight the False test result at No."
+    },
+    {
+      "source_time": 17.9,
+      "cue": 3,
+      "word_index": 6,
+      "anchor": "start",
+      "word": "Two",
+      "old_word_start": 18.0,
+      "reason": "Highlight equality explanation at Two equals signs."
+    },
+    {
+      "source_time": 26.1,
+      "cue": 4,
+      "word_index": 7,
+      "anchor": "start",
+      "word": "Python",
+      "old_word_start": 26.58,
+      "reason": "Highlight only one branch runs as Python skips the other choices is spoken."
+    },
+    {
+      "source_time": 33.8,
+      "cue": 5,
+      "word_index": 10,
+      "anchor": "start",
+      "word": "Can",
+      "old_word_start": 34.76,
+      "reason": "Highlight the three output labels as Can you predict each message begins."
+    }
+  ],
+  "data-types": [
+    {
+      "source_time": 2.7,
+      "cue": 1,
+      "word_index": 7,
+      "anchor": "start",
+      "word": "Measuring",
+      "old_word_start": 2.24,
+      "reason": "Switch from Integer to Float when Measuring someones height begins."
+    },
+    {
+      "source_time": 10.3,
+      "cue": 2,
+      "word_index": 6,
+      "anchor": "start",
+      "word": "yes",
+      "old_word_start": 9.42,
+      "reason": "Switch from String to Boolean at yes-or-no."
+    },
+    {
+      "source_time": 19.0,
+      "cue": 3,
+      "word_index": 12,
+      "anchor": "start",
+      "word": "ninety",
+      "old_word_start": 19.44,
+      "reason": "Highlight 92 when ninety-two is spoken."
+    },
+    {
+      "source_time": 26.4,
+      "cue": 4,
+      "word_index": 3,
+      "anchor": "start",
+      "word": "convert",
+      "old_word_start": 24.8,
+      "reason": "Highlight the int conversion code when convert is spoken."
+    },
+    {
+      "source_time": 34.3,
+      "cue": 5,
+      "word_index": 12,
+      "anchor": "start",
+      "word": "Which",
+      "old_word_start": 34.64,
+      "reason": "Highlight Choose a sensible type at Which type suits each one."
+    }
+  ],
+  "operators": [
+    {
+      "source_time": 2.1,
+      "cue": 1,
+      "word_index": 7,
+      "anchor": "start",
+      "word": "Its",
+      "old_word_start": 2.34,
+      "reason": "Highlight the True or False explanation when Its answer will be true or false begins."
+    },
+    {
+      "source_time": 10.9,
+      "cue": 2,
+      "word_index": 6,
+      "anchor": "start",
+      "word": "Forty",
+      "old_word_start": 10.08,
+      "reason": "Highlight >= when the explicit Forty is at least forty example begins."
+    },
+    {
+      "source_time": 18.2,
+      "cue": 3,
+      "word_index": 7,
+      "anchor": "start",
+      "word": "Two",
+      "old_word_start": 18.28,
+      "reason": "Switch from assignment to equality at Two equals signs."
+    },
+    {
+      "source_time": 26.3,
+      "cue": 4,
+      "word_index": 8,
+      "anchor": "start",
+      "word": "Is",
+      "old_word_start": 26.64,
+      "reason": "Highlight the concrete comparison as Is the statement still true begins."
+    },
+    {
+      "source_time": 34.0,
+      "cue": 5,
+      "word_index": 11,
+      "anchor": "start",
+      "word": "print",
+      "old_word_start": 35.08,
+      "reason": "Highlight print Different at print the message."
+    }
+  ],
+  "logic-gates": [
+    {
+      "source_time": 2.3,
+      "cue": 1,
+      "word_index": 8,
+      "anchor": "start",
+      "word": "The",
+      "old_word_start": 2.56,
+      "reason": "Highlight the output explanation at The gate decides which output you get."
+    },
+    {
+      "source_time": 10.4,
+      "cue": 2,
+      "word_index": 10,
+      "anchor": "start",
+      "word": "One",
+      "old_word_start": 10.8,
+      "reason": "Switch from both-one truth table row to output zero at One zero switches the output off."
+    },
+    {
+      "source_time": 17.9,
+      "cue": 3,
+      "word_index": 10,
+      "anchor": "start",
+      "word": "Both",
+      "old_word_start": 18.92,
+      "reason": "Highlight OR row 1 1 1 at Both can be on too."
+    },
+    {
+      "source_time": 26.3,
+      "cue": 4,
+      "word_index": 13,
+      "anchor": "start",
+      "word": "one",
+      "old_word_start": 27.7,
+      "reason": "Switch NOT explanation to one becomes zero at the second one."
+    },
+    {
+      "source_time": 34.5,
+      "cue": 5,
+      "word_index": 11,
+      "anchor": "start",
+      "word": "Apply",
+      "old_word_start": 34.88,
+      "reason": "Highlight apply gate rule at Apply the same rule each time."
+    }
+  ],
+  "binary-denary": [
+    {
+      "source_time": 2.4,
+      "cue": 1,
+      "word_index": 7,
+      "anchor": "start",
+      "word": "Moving",
+      "old_word_start": 1.74,
+      "reason": "Switch place value numbers to doubling explanation at Moving left."
+    },
+    {
+      "source_time": 9.8,
+      "cue": 2,
+      "word_index": 7,
+      "anchor": "start",
+      "word": "A",
+      "old_word_start": 9.92,
+      "reason": "Highlight include or leave-out legend as A zero means leave it out begins."
+    },
+    {
+      "source_time": 17.4,
+      "cue": 3,
+      "word_index": 6,
+      "anchor": "start",
+      "word": "sixteen",
+      "old_word_start": 17.12,
+      "reason": "Highlight Only the selected weights count as the selected weights sixteen four and one are named."
+    },
+    {
+      "source_time": 26.0,
+      "cue": 4,
+      "word_index": 6,
+      "anchor": "start",
+      "word": "Sixteen",
+      "old_word_start": 26.02,
+      "reason": "Highlight the sum equation at Sixteen plus four plus one."
+    },
+    {
+      "source_time": 33.9,
+      "cue": 5,
+      "word_index": 12,
+      "anchor": "start",
+      "word": "twenty",
+      "old_word_start": 35.02,
+      "reason": "Highlight denary 21 at the spoken result twenty-one."
+    }
+  ],
+  "denary-binary": [
+    {
+      "source_time": 2.5,
+      "cue": 1,
+      "word_index": 9,
+      "anchor": "start",
+      "word": "Set",
+      "old_word_start": 2.74,
+      "reason": "Highlight place-value labels at Set out eight place values."
+    },
+    {
+      "source_time": 10.6,
+      "cue": 2,
+      "word_index": 14,
+      "anchor": "start",
+      "word": "Twenty",
+      "old_word_start": 11.8,
+      "reason": "Highlight subtraction and remaining 22 at Twenty-two remains."
+    },
+    {
+      "source_time": 17.9,
+      "cue": 3,
+      "word_index": 7,
+      "anchor": "start",
+      "word": "Sixteen",
+      "old_word_start": 17.96,
+      "reason": "Switch from skipped columns to sixteen fits at Sixteen."
+    },
+    {
+      "source_time": 25.9,
+      "cue": 4,
+      "word_index": 11,
+      "anchor": "start",
+      "word": "leave",
+      "old_word_start": 26.62,
+      "reason": "Highlight final ones column gets zero at leave the ones column off."
+    },
+    {
+      "source_time": 34.2,
+      "cue": 5,
+      "word_index": 10,
+      "anchor": "start",
+      "word": "one",
+      "old_word_start": 34.76,
+      "reason": "Highlight final equality as one hundred and fifty is spoken."
+    }
+  ],
+  "devices": [
+    {
+      "source_time": 1.8,
+      "cue": 1,
+      "word_index": 12,
+      "anchor": "start",
+      "word": "out",
+      "old_word_start": 3.32,
+      "reason": "Switch input to output flow label at out to the user."
+    },
+    {
+      "source_time": 9.3,
+      "cue": 2,
+      "word_index": 6,
+      "anchor": "start",
+      "word": "speaking",
+      "old_word_start": 9.36,
+      "reason": "Switch Keyboard to Microphone at speaking into a microphone."
+    },
+    {
+      "source_time": 11.3,
+      "cue": 2,
+      "word_index": 11,
+      "anchor": "start",
+      "word": "Both",
+      "old_word_start": 11.34,
+      "reason": "Highlight Sound in at Both send information in."
+    },
+    {
+      "source_time": 17.4,
+      "cue": 3,
+      "word_index": 6,
+      "anchor": "start",
+      "word": "speaker",
+      "old_word_start": 17.66,
+      "reason": "Switch Monitor to Speakers at speaker."
+    },
+    {
+      "source_time": 18.5,
+      "cue": 3,
+      "word_index": 8,
+      "anchor": "start",
+      "word": "Both",
+      "old_word_start": 18.74,
+      "reason": "Highlight Sound out at Both send information out."
+    },
+    {
+      "source_time": 25.8,
+      "cue": 4,
+      "word_index": 7,
+      "anchor": "start",
+      "word": "scanner",
+      "old_word_start": 25.68,
+      "reason": "Switch printed barcode to barcode reader at scanner."
+    },
+    {
+      "source_time": 34.0,
+      "cue": 5,
+      "word_index": 11,
+      "anchor": "start",
+      "word": "detects",
+      "old_word_start": 35.38,
+      "reason": "Switch touchscreen display-and-touch line to input at detects your touch."
+    }
+  ],
+  "sensors": [
+    {
+      "source_time": 2.5,
+      "cue": 1,
+      "word_index": 9,
+      "anchor": "start",
+      "word": "Its",
+      "old_word_start": 2.7,
+      "reason": "Switch Sensor measures to sent reading explanation at Its reading goes into the computer."
+    },
+    {
+      "source_time": 10.4,
+      "cue": 2,
+      "word_index": 5,
+      "anchor": "start",
+      "word": "temperature",
+      "old_word_start": 9.26,
+      "reason": "Switch Refrigerator example to Temperature label at temperature."
+    },
+    {
+      "source_time": 18.2,
+      "cue": 3,
+      "word_index": 8,
+      "anchor": "start",
+      "word": "water",
+      "old_word_start": 18.46,
+      "reason": "Switch Greenhouse example to Moisture in air label at water vapour."
+    },
+    {
+      "source_time": 26.2,
+      "cue": 4,
+      "word_index": 8,
+      "anchor": "start",
+      "word": "warm",
+      "old_word_start": 27.24,
+      "reason": "Switch changing infrared label to warm person moves explanation at warm person."
+    },
+    {
+      "source_time": 34.7,
+      "cue": 5,
+      "word_index": 10,
+      "anchor": "start",
+      "word": "how",
+      "old_word_start": 34.92,
+      "reason": "Switch what it measures to suitable use at how the system uses that reading."
+    }
+  ],
+  "debugging": [
+    {
+      "source_time": 3.0,
+      "cue": 1,
+      "word_index": 7,
+      "anchor": "start",
+      "word": "Sometimes",
+      "old_word_start": 2.7,
+      "reason": "Highlight earlier condition line as Sometimes the missing symbol is on the line above begins."
+    },
+    {
+      "source_time": 9.8,
+      "cue": 2,
+      "word_index": 12,
+      "anchor": "start",
+      "word": "missing",
+      "old_word_start": 10.6,
+      "reason": "Highlight Colon required at missing colon."
+    },
+    {
+      "source_time": 18.1,
+      "cue": 3,
+      "word_index": 11,
+      "anchor": "start",
+      "word": "two",
+      "old_word_start": 18.88,
+      "reason": "Highlight == comparison code at two equals signs."
+    },
+    {
+      "source_time": 26.3,
+      "cue": 4,
+      "word_index": 8,
+      "anchor": "start",
+      "word": "only",
+      "old_word_start": 26.62,
+      "reason": "Highlight Only Cooling depends on the condition at only when the condition is true."
+    },
+    {
+      "source_time": 34.3,
+      "cue": 5,
+      "word_index": 8,
+      "anchor": "start",
+      "word": "Test",
+      "old_word_start": 34.5,
+      "reason": "Highlight Run with a test value at Test a value whose answer you already know."
+    }
+  ]
+}

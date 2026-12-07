@@ -1,0 +1,551 @@
+{
+  "id": "denary-binary",
+  "method": "known-transcript Whisper base.en cross-attention DTW",
+  "source": "media/denary-binary.mp4",
+  "cues": [
+    {
+      "cue": 1,
+      "start": 0.0,
+      "end": 8.0,
+      "text": "Let's write one hundred and fifty in binary. Set out eight place values first.",
+      "spoken_text": "Let's write one hundred and fifty in binary. Set out eight place values first.",
+      "words": [
+        {
+          "word": " Let's",
+          "start": 0.0,
+          "end": 0.2,
+          "probability": 0.8842
+        },
+        {
+          "word": " write",
+          "start": 0.2,
+          "end": 0.34,
+          "probability": 0.9666
+        },
+        {
+          "word": " one",
+          "start": 0.34,
+          "end": 0.66,
+          "probability": 0.0155
+        },
+        {
+          "word": " hundred",
+          "start": 0.66,
+          "end": 1.0,
+          "probability": 0.9611
+        },
+        {
+          "word": " and",
+          "start": 1.0,
+          "end": 1.22,
+          "probability": 0.9822
+        },
+        {
+          "word": " fifty",
+          "start": 1.22,
+          "end": 1.54,
+          "probability": 0.9841
+        },
+        {
+          "word": " in",
+          "start": 1.54,
+          "end": 1.88,
+          "probability": 0.9882
+        },
+        {
+          "word": " binary",
+          "start": 1.88,
+          "end": 2.32,
+          "probability": 0.9514
+        },
+        {
+          "word": ".",
+          "start": 2.32,
+          "end": 2.74,
+          "probability": 0.5202
+        },
+        {
+          "word": " Set",
+          "start": 2.74,
+          "end": 2.96,
+          "probability": 0.9907
+        },
+        {
+          "word": " out",
+          "start": 2.96,
+          "end": 3.12,
+          "probability": 0.9964
+        },
+        {
+          "word": " eight",
+          "start": 3.12,
+          "end": 3.42,
+          "probability": 0.8555
+        },
+        {
+          "word": " place",
+          "start": 3.42,
+          "end": 3.72,
+          "probability": 0.831
+        },
+        {
+          "word": " values",
+          "start": 3.72,
+          "end": 4.2,
+          "probability": 0.9921
+        },
+        {
+          "word": " first",
+          "start": 4.2,
+          "end": 4.62,
+          "probability": 0.992
+        },
+        {
+          "word": ".",
+          "start": 4.62,
+          "end": 5.2,
+          "probability": 0.9815
+        }
+      ]
+    },
+    {
+      "cue": 2,
+      "start": 8.0,
+      "end": 16.0,
+      "text": "One hundred and twenty-eight fits. Mark that column with a one. Twenty-two remains.",
+      "spoken_text": "One hundred and twenty-eight fits. Mark that column with a one. Twenty-two remains.",
+      "words": [
+        {
+          "word": " One",
+          "start": 8.0,
+          "end": 8.16,
+          "probability": 0.0033
+        },
+        {
+          "word": " hundred",
+          "start": 8.16,
+          "end": 8.5,
+          "probability": 0.9638
+        },
+        {
+          "word": " and",
+          "start": 8.5,
+          "end": 8.74,
+          "probability": 0.9917
+        },
+        {
+          "word": " twenty",
+          "start": 8.74,
+          "end": 8.9,
+          "probability": 0.9273
+        },
+        {
+          "word": "-eight",
+          "start": 8.9,
+          "end": 9.28,
+          "probability": 0.882
+        },
+        {
+          "word": " fits",
+          "start": 9.28,
+          "end": 9.5,
+          "probability": 0.8078
+        },
+        {
+          "word": ".",
+          "start": 9.5,
+          "end": 10.16,
+          "probability": 0.0941
+        },
+        {
+          "word": " Mark",
+          "start": 10.16,
+          "end": 10.24,
+          "probability": 0.9689
+        },
+        {
+          "word": " that",
+          "start": 10.24,
+          "end": 10.46,
+          "probability": 0.9905
+        },
+        {
+          "word": " column",
+          "start": 10.46,
+          "end": 10.76,
+          "probability": 0.9974
+        },
+        {
+          "word": " with",
+          "start": 10.76,
+          "end": 11.04,
+          "probability": 0.996
+        },
+        {
+          "word": " a",
+          "start": 11.04,
+          "end": 11.1,
+          "probability": 0.8797
+        },
+        {
+          "word": " one",
+          "start": 11.1,
+          "end": 11.36,
+          "probability": 0.5863
+        },
+        {
+          "word": ".",
+          "start": 11.36,
+          "end": 11.8,
+          "probability": 0.2165
+        },
+        {
+          "word": " Twenty",
+          "start": 11.8,
+          "end": 11.88,
+          "probability": 0.953
+        },
+        {
+          "word": "-two",
+          "start": 11.88,
+          "end": 12.24,
+          "probability": 0.96
+        },
+        {
+          "word": " remains",
+          "start": 12.24,
+          "end": 12.64,
+          "probability": 0.9815
+        },
+        {
+          "word": ".",
+          "start": 12.64,
+          "end": 13.26,
+          "probability": 0.9846
+        }
+      ]
+    },
+    {
+      "cue": 3,
+      "start": 16.0,
+      "end": 24.0,
+      "text": "Skip sixty-four and thirty-two. Sixteen fits, so now you've got six left.",
+      "spoken_text": "Skip sixty-four and thirty-two. Sixteen fits, so now you've got six left.",
+      "words": [
+        {
+          "word": " Skip",
+          "start": 16.0,
+          "end": 16.16,
+          "probability": 0.9102
+        },
+        {
+          "word": " sixty",
+          "start": 16.16,
+          "end": 16.38,
+          "probability": 0.0058
+        },
+        {
+          "word": "-four",
+          "start": 16.38,
+          "end": 16.78,
+          "probability": 0.8159
+        },
+        {
+          "word": " and",
+          "start": 16.78,
+          "end": 16.96,
+          "probability": 0.9901
+        },
+        {
+          "word": " thirty",
+          "start": 16.96,
+          "end": 17.18,
+          "probability": 0.9829
+        },
+        {
+          "word": "-two",
+          "start": 17.18,
+          "end": 17.56,
+          "probability": 0.9888
+        },
+        {
+          "word": ".",
+          "start": 17.56,
+          "end": 17.96,
+          "probability": 0.3197
+        },
+        {
+          "word": " Sixteen",
+          "start": 17.96,
+          "end": 18.32,
+          "probability": 0.8565
+        },
+        {
+          "word": " fits",
+          "start": 18.32,
+          "end": 18.62,
+          "probability": 0.8237
+        },
+        {
+          "word": ",",
+          "start": 18.62,
+          "end": 19.02,
+          "probability": 0.3885
+        },
+        {
+          "word": " so",
+          "start": 19.02,
+          "end": 19.14,
+          "probability": 0.9898
+        },
+        {
+          "word": " now",
+          "start": 19.14,
+          "end": 19.28,
+          "probability": 0.9909
+        },
+        {
+          "word": " you've",
+          "start": 19.28,
+          "end": 19.58,
+          "probability": 0.9673
+        },
+        {
+          "word": " got",
+          "start": 19.58,
+          "end": 19.68,
+          "probability": 0.9932
+        },
+        {
+          "word": " six",
+          "start": 19.68,
+          "end": 19.92,
+          "probability": 0.9933
+        },
+        {
+          "word": " left",
+          "start": 19.92,
+          "end": 20.28,
+          "probability": 0.9981
+        },
+        {
+          "word": ".",
+          "start": 20.28,
+          "end": 20.82,
+          "probability": 0.9884
+        }
+      ]
+    },
+    {
+      "cue": 4,
+      "start": 24.0,
+      "end": 32.0,
+      "text": "Choose four, then two. You've reached zero, so leave the ones column off.",
+      "spoken_text": "Choose four, then two. You've reached zero, so leave the ones column off.",
+      "words": [
+        {
+          "word": " Choose",
+          "start": 24.0,
+          "end": 24.2,
+          "probability": 0.9539
+        },
+        {
+          "word": " four",
+          "start": 24.2,
+          "end": 24.5,
+          "probability": 0.2635
+        },
+        {
+          "word": ",",
+          "start": 24.5,
+          "end": 24.6,
+          "probability": 0.2066
+        },
+        {
+          "word": " then",
+          "start": 24.6,
+          "end": 24.76,
+          "probability": 0.9918
+        },
+        {
+          "word": " two",
+          "start": 24.76,
+          "end": 24.96,
+          "probability": 0.9579
+        },
+        {
+          "word": ".",
+          "start": 24.96,
+          "end": 25.54,
+          "probability": 0.9014
+        },
+        {
+          "word": " You've",
+          "start": 25.54,
+          "end": 25.62,
+          "probability": 0.99
+        },
+        {
+          "word": " reached",
+          "start": 25.62,
+          "end": 25.76,
+          "probability": 0.9981
+        },
+        {
+          "word": " zero",
+          "start": 25.76,
+          "end": 26.18,
+          "probability": 0.9912
+        },
+        {
+          "word": ",",
+          "start": 26.18,
+          "end": 26.5,
+          "probability": 0.788
+        },
+        {
+          "word": " so",
+          "start": 26.5,
+          "end": 26.62,
+          "probability": 0.9978
+        },
+        {
+          "word": " leave",
+          "start": 26.62,
+          "end": 26.86,
+          "probability": 0.9987
+        },
+        {
+          "word": " the",
+          "start": 26.86,
+          "end": 27.02,
+          "probability": 0.9979
+        },
+        {
+          "word": " ones",
+          "start": 27.02,
+          "end": 27.16,
+          "probability": 0.6738
+        },
+        {
+          "word": " column",
+          "start": 27.16,
+          "end": 27.46,
+          "probability": 0.9961
+        },
+        {
+          "word": " off",
+          "start": 27.46,
+          "end": 27.76,
+          "probability": 0.9922
+        },
+        {
+          "word": ".",
+          "start": 27.76,
+          "end": 28.32,
+          "probability": 0.9923
+        }
+      ]
+    },
+    {
+      "cue": 5,
+      "start": 32.0,
+      "end": 40.0,
+      "text": "Add your chosen columns back together. Do they make one hundred and fifty?",
+      "spoken_text": "Add your chosen columns back together. Do they make one hundred and fifty?",
+      "words": [
+        {
+          "word": " Add",
+          "start": 32.0,
+          "end": 32.14,
+          "probability": 0.0868
+        },
+        {
+          "word": " your",
+          "start": 32.14,
+          "end": 32.28,
+          "probability": 0.9966
+        },
+        {
+          "word": " chosen",
+          "start": 32.28,
+          "end": 32.68,
+          "probability": 0.9922
+        },
+        {
+          "word": " columns",
+          "start": 32.68,
+          "end": 33.04,
+          "probability": 0.9967
+        },
+        {
+          "word": " back",
+          "start": 33.04,
+          "end": 33.52,
+          "probability": 0.9924
+        },
+        {
+          "word": " together",
+          "start": 33.52,
+          "end": 33.94,
+          "probability": 0.9975
+        },
+        {
+          "word": ".",
+          "start": 33.94,
+          "end": 34.5,
+          "probability": 0.3025
+        },
+        {
+          "word": " Do",
+          "start": 34.5,
+          "end": 34.5,
+          "probability": 0.936
+        },
+        {
+          "word": " they",
+          "start": 34.5,
+          "end": 34.6,
+          "probability": 0.9973
+        },
+        {
+          "word": " make",
+          "start": 34.6,
+          "end": 34.76,
+          "probability": 0.9988
+        },
+        {
+          "word": " one",
+          "start": 34.76,
+          "end": 35.04,
+          "probability": 0.0325
+        },
+        {
+          "word": " hundred",
+          "start": 35.04,
+          "end": 35.38,
+          "probability": 0.972
+        },
+        {
+          "word": " and",
+          "start": 35.38,
+          "end": 35.56,
+          "probability": 0.974
+        },
+        {
+          "word": " fifty",
+          "start": 35.56,
+          "end": 35.78,
+          "probability": 0.9701
+        },
+        {
+          "word": "?",
+          "start": 35.78,
+          "end": 36.4,
+          "probability": 0.9554
+        }
+      ]
+    }
+  ],
+  "source_sha256": "687515eaa902319b3b2e5ac1cacd2beec84d686e41f39507794449ed53f71e6e"
+}

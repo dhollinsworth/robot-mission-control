@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:08.000
+Imagine you're tracking a journey. Here, distance stores the number fourteen.
+
+2
+00:00:08.000 --> 00:00:16.000
+What happens if you type fourteen yourself? Python reads your answer as text.
+
+3
+00:00:16.000 --> 00:00:24.000
+To calculate with that answer, convert it to a whole number first.
+
+4
+00:00:24.000 --> 00:00:32.000
+Now add fourteen and eight. Divide the total by two, and you get eleven.
+
+5
+00:00:32.000 --> 00:00:40.000
+Before you run the last example, predict the answer. Did you get twenty-one?

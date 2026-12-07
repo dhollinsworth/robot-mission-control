@@ -1,0 +1,497 @@
+{
+  "id": "sensors",
+  "method": "known-transcript Whisper base.en cross-attention DTW",
+  "source": "media/sensors.mp4",
+  "cues": [
+    {
+      "cue": 1,
+      "start": 0.0,
+      "end": 8.0,
+      "text": "Think of a sensor as a measuring device. Its reading goes into the computer.",
+      "spoken_text": "Think of a sensor as a measuring device. Its reading goes into the computer.",
+      "words": [
+        {
+          "word": " Think",
+          "start": 0.0,
+          "end": 0.12,
+          "probability": 0.7155
+        },
+        {
+          "word": " of",
+          "start": 0.12,
+          "end": 0.24,
+          "probability": 0.9984
+        },
+        {
+          "word": " a",
+          "start": 0.24,
+          "end": 0.3,
+          "probability": 0.9954
+        },
+        {
+          "word": " sensor",
+          "start": 0.3,
+          "end": 0.56,
+          "probability": 0.9832
+        },
+        {
+          "word": " as",
+          "start": 0.56,
+          "end": 1.14,
+          "probability": 0.9922
+        },
+        {
+          "word": " a",
+          "start": 1.14,
+          "end": 1.24,
+          "probability": 0.9985
+        },
+        {
+          "word": " measuring",
+          "start": 1.24,
+          "end": 1.48,
+          "probability": 0.995
+        },
+        {
+          "word": " device",
+          "start": 1.48,
+          "end": 2.1,
+          "probability": 0.9998
+        },
+        {
+          "word": ".",
+          "start": 2.1,
+          "end": 2.7,
+          "probability": 0.5558
+        },
+        {
+          "word": " Its",
+          "start": 2.7,
+          "end": 2.76,
+          "probability": 0.7843
+        },
+        {
+          "word": " reading",
+          "start": 2.76,
+          "end": 3.0,
+          "probability": 0.999
+        },
+        {
+          "word": " goes",
+          "start": 3.0,
+          "end": 3.42,
+          "probability": 0.9974
+        },
+        {
+          "word": " into",
+          "start": 3.42,
+          "end": 3.76,
+          "probability": 0.9966
+        },
+        {
+          "word": " the",
+          "start": 3.76,
+          "end": 3.88,
+          "probability": 0.999
+        },
+        {
+          "word": " computer",
+          "start": 3.88,
+          "end": 4.36,
+          "probability": 0.9985
+        },
+        {
+          "word": ".",
+          "start": 4.36,
+          "end": 4.86,
+          "probability": 0.9916
+        }
+      ]
+    },
+    {
+      "cue": 2,
+      "start": 8.0,
+      "end": 16.0,
+      "text": "Inside a fridge, a temperature sensor measures how warm the air is.",
+      "spoken_text": "Inside a fridge, a temperature sensor measures how warm the air is.",
+      "words": [
+        {
+          "word": " Inside",
+          "start": 8.0,
+          "end": 8.34,
+          "probability": 0.8322
+        },
+        {
+          "word": " a",
+          "start": 8.34,
+          "end": 8.46,
+          "probability": 0.963
+        },
+        {
+          "word": " fridge",
+          "start": 8.46,
+          "end": 8.66,
+          "probability": 0.9951
+        },
+        {
+          "word": ",",
+          "start": 8.66,
+          "end": 9.14,
+          "probability": 0.8485
+        },
+        {
+          "word": " a",
+          "start": 9.14,
+          "end": 9.26,
+          "probability": 0.9951
+        },
+        {
+          "word": " temperature",
+          "start": 9.26,
+          "end": 9.52,
+          "probability": 0.9939
+        },
+        {
+          "word": " sensor",
+          "start": 9.52,
+          "end": 9.98,
+          "probability": 0.9953
+        },
+        {
+          "word": " measures",
+          "start": 9.98,
+          "end": 10.6,
+          "probability": 0.9943
+        },
+        {
+          "word": " how",
+          "start": 10.6,
+          "end": 10.9,
+          "probability": 0.9985
+        },
+        {
+          "word": " warm",
+          "start": 10.9,
+          "end": 11.22,
+          "probability": 0.996
+        },
+        {
+          "word": " the",
+          "start": 11.22,
+          "end": 11.46,
+          "probability": 0.999
+        },
+        {
+          "word": " air",
+          "start": 11.46,
+          "end": 11.64,
+          "probability": 0.9993
+        },
+        {
+          "word": " is",
+          "start": 11.64,
+          "end": 12.06,
+          "probability": 0.9996
+        },
+        {
+          "word": ".",
+          "start": 12.06,
+          "end": 12.3,
+          "probability": 0.9952
+        }
+      ]
+    },
+    {
+      "cue": 3,
+      "start": 16.0,
+      "end": 24.0,
+      "text": "In a greenhouse, a humidity sensor measures water vapour in the air.",
+      "spoken_text": "In a greenhouse, a humidity sensor measures water vapour in the air.",
+      "words": [
+        {
+          "word": " In",
+          "start": 16.0,
+          "end": 16.08,
+          "probability": 0.1301
+        },
+        {
+          "word": " a",
+          "start": 16.08,
+          "end": 16.12,
+          "probability": 0.9949
+        },
+        {
+          "word": " greenhouse",
+          "start": 16.12,
+          "end": 16.44,
+          "probability": 0.9559
+        },
+        {
+          "word": ",",
+          "start": 16.44,
+          "end": 17.04,
+          "probability": 0.8857
+        },
+        {
+          "word": " a",
+          "start": 17.04,
+          "end": 17.1,
+          "probability": 0.9961
+        },
+        {
+          "word": " humidity",
+          "start": 17.1,
+          "end": 17.36,
+          "probability": 0.997
+        },
+        {
+          "word": " sensor",
+          "start": 17.36,
+          "end": 17.86,
+          "probability": 0.9868
+        },
+        {
+          "word": " measures",
+          "start": 17.86,
+          "end": 18.46,
+          "probability": 0.9954
+        },
+        {
+          "word": " water",
+          "start": 18.46,
+          "end": 18.82,
+          "probability": 0.9969
+        },
+        {
+          "word": " vapour",
+          "start": 18.82,
+          "end": 19.3,
+          "probability": 0.5899
+        },
+        {
+          "word": " in",
+          "start": 19.3,
+          "end": 19.52,
+          "probability": 0.9981
+        },
+        {
+          "word": " the",
+          "start": 19.52,
+          "end": 19.64,
+          "probability": 0.9991
+        },
+        {
+          "word": " air",
+          "start": 19.64,
+          "end": 19.88,
+          "probability": 0.9994
+        },
+        {
+          "word": ".",
+          "start": 19.88,
+          "end": 20.38,
+          "probability": 0.9963
+        }
+      ]
+    },
+    {
+      "cue": 4,
+      "start": 24.0,
+      "end": 32.0,
+      "text": "A passive infrared sensor detects changes as a warm person moves past.",
+      "spoken_text": "A passive infrared sensor detects changes as a warm person moves past.",
+      "words": [
+        {
+          "word": " A",
+          "start": 24.0,
+          "end": 24.08,
+          "probability": 0.7583
+        },
+        {
+          "word": " passive",
+          "start": 24.08,
+          "end": 24.42,
+          "probability": 0.9885
+        },
+        {
+          "word": " infrared",
+          "start": 24.42,
+          "end": 24.66,
+          "probability": 0.9721
+        },
+        {
+          "word": " sensor",
+          "start": 24.66,
+          "end": 25.36,
+          "probability": 0.9954
+        },
+        {
+          "word": " detects",
+          "start": 25.36,
+          "end": 25.92,
+          "probability": 0.994
+        },
+        {
+          "word": " changes",
+          "start": 25.92,
+          "end": 26.6,
+          "probability": 0.9969
+        },
+        {
+          "word": " as",
+          "start": 26.6,
+          "end": 27.14,
+          "probability": 0.9682
+        },
+        {
+          "word": " a",
+          "start": 27.14,
+          "end": 27.24,
+          "probability": 0.9968
+        },
+        {
+          "word": " warm",
+          "start": 27.24,
+          "end": 27.44,
+          "probability": 0.9878
+        },
+        {
+          "word": " person",
+          "start": 27.44,
+          "end": 27.86,
+          "probability": 0.9891
+        },
+        {
+          "word": " moves",
+          "start": 27.86,
+          "end": 28.24,
+          "probability": 0.9974
+        },
+        {
+          "word": " past",
+          "start": 28.24,
+          "end": 28.64,
+          "probability": 0.9902
+        },
+        {
+          "word": ".",
+          "start": 28.64,
+          "end": 29.08,
+          "probability": 0.9925
+        }
+      ]
+    },
+    {
+      "cue": 5,
+      "start": 32.0,
+      "end": 40.0,
+      "text": "When explaining a sensor, say what it measures and how the system uses that reading.",
+      "spoken_text": "When explaining a sensor, say what it measures and how the system uses that reading.",
+      "words": [
+        {
+          "word": " When",
+          "start": 32.0,
+          "end": 32.08,
+          "probability": 0.1061
+        },
+        {
+          "word": " explaining",
+          "start": 32.08,
+          "end": 32.52,
+          "probability": 0.9962
+        },
+        {
+          "word": " a",
+          "start": 32.52,
+          "end": 32.76,
+          "probability": 0.992
+        },
+        {
+          "word": " sensor",
+          "start": 32.76,
+          "end": 33.06,
+          "probability": 0.9095
+        },
+        {
+          "word": ",",
+          "start": 33.06,
+          "end": 33.48,
+          "probability": 0.8383
+        },
+        {
+          "word": " say",
+          "start": 33.48,
+          "end": 33.74,
+          "probability": 0.9948
+        },
+        {
+          "word": " what",
+          "start": 33.74,
+          "end": 33.94,
+          "probability": 0.9865
+        },
+        {
+          "word": " it",
+          "start": 33.94,
+          "end": 34.04,
+          "probability": 0.9966
+        },
+        {
+          "word": " measures",
+          "start": 34.04,
+          "end": 34.3,
+          "probability": 0.9974
+        },
+        {
+          "word": " and",
+          "start": 34.3,
+          "end": 34.92,
+          "probability": 0.7892
+        },
+        {
+          "word": " how",
+          "start": 34.92,
+          "end": 35.1,
+          "probability": 0.9988
+        },
+        {
+          "word": " the",
+          "start": 35.1,
+          "end": 35.26,
+          "probability": 0.9974
+        },
+        {
+          "word": " system",
+          "start": 35.26,
+          "end": 35.62,
+          "probability": 0.9968
+        },
+        {
+          "word": " uses",
+          "start": 35.62,
+          "end": 35.96,
+          "probability": 0.9987
+        },
+        {
+          "word": " that",
+          "start": 35.96,
+          "end": 36.28,
+          "probability": 0.9967
+        },
+        {
+          "word": " reading",
+          "start": 36.28,
+          "end": 36.54,
+          "probability": 0.998
+        },
+        {
+          "word": ".",
+          "start": 36.54,
+          "end": 37.08,
+          "probability": 0.9729
+        }
+      ]
+    }
+  ],
+  "source_sha256": "f0d7b78e7b85ea76090f54268b2aa92d1bd5ecbf9c7d15dc81449d1951bb4e24"
+}
