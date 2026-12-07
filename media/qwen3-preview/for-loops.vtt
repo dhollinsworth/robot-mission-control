@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:08.000
+When you know how many turns you need, try a for loop.
+
+2
+00:00:08.000 --> 00:00:16.000
+Start at two and stop before six. Which numbers will we visit?
+
+3
+00:00:16.000 --> 00:00:24.000
+Follow the lap number as it changes. Two, three, four, then five.
+
+4
+00:00:24.000 --> 00:00:32.000
+Look at the indentation. Move repeats inside the loop. Done appears once, afterwards.
+
+5
+00:00:32.000 --> 00:00:40.000
+What if the range just says six? Start at zero and finish at five.
