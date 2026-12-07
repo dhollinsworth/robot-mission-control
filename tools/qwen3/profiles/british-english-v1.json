@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "profile_id": "british-english-v1",
+  "prepared_on": "2026-12-07",
+  "status": "prepared_not_generated",
+  "requested_locale": "en-GB",
+  "qwen_language_argument": "English",
+  "user_preference": "Keep the calm natural teaching delivery approved in the two Ryan previews, with a clearly British English accent.",
+  "accent_verification": {
+    "status": "pending_listening",
+    "note": "The language selection is English. This profile requests a British accent through instructions; a prompt or profile label does not verify the resulting accent."
+  },
+  "recommended_sequence": [
+    "Generate one short Ryan comparison with custom_voice below; preserve the approved preview files.",
+    "Listen for a clear neutral British accent and retain the liked tone and pacing.",
+    "If the Ryan result does not establish the required accent, generate one original British male voice reference with voice_design below and reuse it through the Base model for all 13 clips.",
+    "Regenerate and align the complete 13-clip set with one chosen profile, including the first two if settings change; keep the previous previews available for comparison."
+  ],
+  "custom_voice": {
+    "model_id": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
+    "model_size": "1.7B",
+    "speaker": "Ryan",
+    "language": "English",
+    "instruct": "Speak in a clear, neutral standard British English accent, as a warm and encouraging UK secondary-school teacher. Use natural British vowel sounds and non-rhotic word endings, with clear consonants and relaxed conversational intonation. Keep Ryan's warm male tone and the calm, lightly expressive delivery. Speak at about 150 words per minute, with short natural pauses after questions and between the five teaching steps. Articulate programming keywords, individual numbers and letter names clearly. Read only the supplied text, exactly as written."
+  },
+  "voice_design": {
+    "model_id": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "language": "English",
+    "instruct": "An adult male teacher in his thirties, with a warm, clear mid-range voice and a neutral standard British English accent. The accent has natural standard southern British vowel sounds and non-rhotic word endings. His manner is friendly, calm and encouraging, with relaxed conversational intonation and clear consonants. The delivery is lightly expressive and suitable for thirteen-year-old pupils learning computer science. Speak at about 150 words per minute. Pause naturally after questions, at sentence boundaries and between the five teaching steps. Articulate programming keywords, individual numbers and letter names clearly. Read only the supplied text, exactly as written.",
+    "reference_text": "When you know how many turns you need, try a four loop.\n\nStart at two and stop before six. Which numbers will we visit?\n\nFollow the lap number as it changes. Two, three, four, then five.\n\nLook at the indentation. Move repeats inside the loop. Done appears once, afterwards.\n\nWhat if the range just says six? Start at zero and finish at five.",
+    "reference_text_sha256": "75b50baabb7e09d0a7c23cb26d5c43a0efbbcf67257a50b3ea5301979ca3ae42",
+    "reference_source_clip": "for-loops",
+    "reference_audio_sha256": null,
+    "clone_model_id": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+    "x_vector_only_mode": false,
+    "reuse_one_reference_for_all_clips": true,
+    "note": "Use a newly generated synthetic reference. Do not generate a new voice design independently for every lesson."
+  },
+  "pronunciation": {
+    "spoken_only_replacement": {
+      "clip_id": "for-loops",
+      "cue": 1,
+      "displayed": "for loop",
+      "spoken": "four loop"
+    },
+    "binary_digits": "Say zero and one clearly; retain the existing scripts.",
+    "hexadecimal_letters": "Use the spoken letter names A, B and C; preserve displayed code and values.",
+    "code_spelling": "Keep program for computer programs and preserve Python keywords and identifiers exactly."
+  },
+  "source_narration_sha256": "e6ade0e47034f47a8abd2fee2d59be5069c158c6ac4716e70e7675def1511513",
+  "sources": [
+    "https://github.com/QwenLM/Qwen3-TTS#custom-voice-generate",
+    "https://github.com/QwenLM/Qwen3-TTS#voice-design",
+    "https://github.com/QwenLM/Qwen3-TTS#voice-design-then-clone"
+  ]
+}

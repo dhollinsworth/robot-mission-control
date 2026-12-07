@@ -10,6 +10,7 @@ import hashlib
 import io
 import json
 from pathlib import Path
+import re
 import time
 import urllib.parse
 import urllib.request
@@ -51,19 +52,23 @@ def inspect_wav(audio):
             "sha256": hashlib.sha256(audio).hexdigest()}
 
 
-def generate(text, output, instruct=LESSON_INSTRUCT, speaker="Ryan", model_size="1.7B"):
+def generate(text, output, instruct=LESSON_INSTRUCT, speaker="Ryan", model_size="1.7B",
+             *, language="English", profile_id=None):
     """Submit one approved public lesson script and save validated WAV+metadata."""
     if not isinstance(text, str) or not 1 <= len(text) <= 5000:
         raise ValueError("Expected between 1 and 5,000 text characters.")
-    if speaker != "Ryan" or model_size != "1.7B":
-        raise ValueError("This reviewed pipeline is configured for Ryan / 1.7B only.")
-    if not isinstance(instruct, str) or len(instruct) > 2000:
+    if speaker != "Ryan" or model_size != "1.7B" or language != "English":
+        raise ValueError("This reviewed pipeline is configured for English / Ryan / 1.7B only.")
+    if profile_id is not None and (not isinstance(profile_id, str) or
+            re.fullmatch(r"[a-z0-9][a-z0-9-]{0,63}", profile_id) is None):
+        raise ValueError("Unexpected narration profile ID.")
+    if not isinstance(instruct, str) or not 1 <= len(instruct) <= 2000:
         raise ValueError("Unexpected narration instruction.")
     output = Path(output)
     if output.suffix.lower() != ".wav" or output.exists() or output.is_symlink():
         raise ValueError("Choose a new WAV output path; existing recordings are never overwritten.")
     started = time.monotonic()
-    payload = {"data": [text, "English", speaker, instruct, model_size]}
+    payload = {"data": [text, language, speaker, instruct, model_size]}
     request = urllib.request.Request(
         ENDPOINT, data=json.dumps(payload).encode("utf-8"),
         headers={"Content-Type": "application/json"},
@@ -100,11 +105,13 @@ def generate(text, output, instruct=LESSON_INSTRUCT, speaker="Ryan", model_size=
     metadata = inspect_wav(audio)
     metadata.update({
         "model_id": MODEL_ID, "model_size": model_size, "speaker": speaker,
-        "language": "English", "input_sha256": text_hash(text),
+        "language": language, "input_sha256": text_hash(text),
         "instruction_sha256": text_hash(instruct),
         "completed_at_utc": datetime.now(timezone.utc).isoformat(),
         "total_wall_seconds": time.monotonic() - started,
     })
+    if profile_id is not None:
+        metadata["profile_id"] = profile_id
     output.parent.mkdir(parents=True, exist_ok=True)
     temporary = output.with_suffix(".wav.partial")
     temporary.write_bytes(audio)

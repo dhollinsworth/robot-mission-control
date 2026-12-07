@@ -1,0 +1,102 @@
+{
+  "reviewed_on": "2026-12-07",
+  "clips_reviewed": 13,
+  "cues_reviewed": 65,
+  "wording_changes_required": false,
+  "conclusion": "The current 65 teaching cues already use wording suitable for British English. The requested change concerns spoken accent and delivery.",
+  "observations": [
+    {
+      "clip_id": "sensors",
+      "cue": 3,
+      "text": "In a greenhouse, a humidity sensor measures water vapour in the air.",
+      "decision": "Keep vapour; the existing spelling is British."
+    },
+    {
+      "clip_id": "for-loops",
+      "cue": 4,
+      "text": "Look at the indentation. Move repeats inside the loop. Done appears once, afterwards.",
+      "decision": "Keep afterwards and preserve Move/Done as the example's printed words."
+    },
+    {
+      "clip_id": "denary-binary",
+      "cue": 1,
+      "text": "Let's write one hundred and fifty in binary. Set out eight place values first.",
+      "decision": "Keep and in the spoken whole number, as already scripted."
+    },
+    {
+      "clip_id": "for-loops",
+      "cue": 1,
+      "text": "When you know how many turns you need, try a four loop.",
+      "decision": "Keep the existing spoken pronunciation fix, with for loop in the captions and code."
+    }
+  ],
+  "reviewed_clips": [
+    {
+      "id": "basics",
+      "cue_count": 5,
+      "wording": "retain"
+    },
+    {
+      "id": "for-loops",
+      "cue_count": 5,
+      "wording": "retain"
+    },
+    {
+      "id": "while-loops",
+      "cue_count": 5,
+      "wording": "retain"
+    },
+    {
+      "id": "selection",
+      "cue_count": 5,
+      "wording": "retain"
+    },
+    {
+      "id": "data-types",
+      "cue_count": 5,
+      "wording": "retain"
+    },
+    {
+      "id": "operators",
+      "cue_count": 5,
+      "wording": "retain"
+    },
+    {
+      "id": "logic-gates",
+      "cue_count": 5,
+      "wording": "retain"
+    },
+    {
+      "id": "binary-denary",
+      "cue_count": 5,
+      "wording": "retain"
+    },
+    {
+      "id": "denary-binary",
+      "cue_count": 5,
+      "wording": "retain"
+    },
+    {
+      "id": "binary-hex",
+      "cue_count": 5,
+      "wording": "retain"
+    },
+    {
+      "id": "debugging",
+      "cue_count": 5,
+      "wording": "retain"
+    },
+    {
+      "id": "devices",
+      "cue_count": 5,
+      "wording": "retain"
+    },
+    {
+      "id": "sensors",
+      "cue_count": 5,
+      "wording": "retain"
+    }
+  ],
+  "caption_changes": [],
+  "source_narration_sha256": "e6ade0e47034f47a8abd2fee2d59be5069c158c6ac4716e70e7675def1511513"
+}

@@ -19,6 +19,27 @@ detail. Its cause was not supplied. The official ModelScope demo subsequently
 displayed a sign-in requirement. No additional recordings were claimed or
 generated after those blockers. Public-demo access and capacity can vary.
 
+### British English refinement
+
+The user approved the quality of the two Ryan previews and then requested British
+English. The more explicit profile is prepared at
+`profiles/british-english-v1.json`. **The original two previews are preserved;
+the new British profile has 0 of 13 recordings generated.** Its accent is a
+requested setting and has not yet been verified by listening to a new sample.
+
+Validate the new profile without contacting Qwen or creating output files:
+
+```bash
+python tools/qwen3/generate_batch.py --profile tools/qwen3/profiles/british-english-v1.json
+```
+
+Generation with this profile uses the separate, ignored
+`tools/qwen3/generated-british-english-v1/` folder. New metadata binds each WAV to
+the profile ID, exact instruction, script and model; it cannot inherit the old
+two recordings as completed British-profile output. The original default
+command still reports two available recordings and eleven pending.
+See `profiles/README.md` for the comparison and voice-design fallback.
+
 Open the repository's `qwen3-preview.html` to review the two clips. The unchanged
 revision site is `revision.html`. Raw successful recordings are preserved at
 `media/qwen3-preview/source/{basics,for-loops}.wav`; the preview MP4/VTT files are
